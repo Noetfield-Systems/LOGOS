@@ -8,3 +8,6 @@ G11: 160 simulated frequency estimates; [{"chirp":false,"mode":"whole-bin","mean
 
 G12: revealed quadratic optimum and algorithm semantic fingerprints: {"inverseCases":40,"parameterRecovered":40,"offsetIdentified":0,"falseSmallMatches":2}. Identifies coefficients only within supplied family, not the unique objective. All raw outcomes and limitations retained. [Source](next-lab.mjs). Reproduce via node experiments/test.mjs.
 
+
+## Numerical replay note
+G10 normal-equation fits with nonlinear inverse maps amplify floating-point rounding differences between JavaScript runtimes. The first CI replay found coefficient 6.925244598326389 versus archive 6.925244603846269 (relative difference about 8e-10). G10 numeric fields now use an explicit 1e-7 absolute/relative replay tolerance, with discrete candidate selection, classifications and all structure still required to match exactly. Other studies retain 1e-10. This is a numerical portability correction, not a new experimental result or a relaxation of the scientific validation thresholds. For future noisy nonlinear law recovery use a better-conditioned QR/SVD fitting method.
