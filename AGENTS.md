@@ -5,3 +5,5 @@ Preserve the founding mandate: approximately 80% mathematical, computational and
 Use existing issues before creating new ones. Develop questions before prematurely narrowing them. Add actual mathematical derivations, new sources, executable experiments or substantive philosophical arguments. Keep claims, observations, formal deductions and empirical findings distinct. Preserve original formulations, raw results, negative findings and independent research streams.
 
 For experiments declare assumptions, controls, baselines, data and resource costs. Record actual execution and distinguish it from planned work. Run node experiments/test.mjs and state what was not verified. Use focused branches or forks for external contributions. Disclose material AI assistance. No private identity, recordings, credentials or private research artifacts may be published without authorization. Public visibility does not imply an open-source license; licensing remains an owner decision.
+
+Publication changes must preserve the canonical research corpus, data and provenance. Follow [editorial method](docs/editorial.md); run `node site/test.mjs` before submitting changes.

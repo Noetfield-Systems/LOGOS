@@ -28,6 +28,10 @@ Approximately 80% mathematical, computational and empirical inquiry; 20% philoso
 | [Consciousness and reception](research/08-consciousness.md) | How do cognition, information access and neural dynamics relate? |
 | [God, cosmos and fundamental order](research/09-fundamental-order.md) | What interpretations of intelligible order are compatible with different accounts of reality? |
 
+## Public research journal
+
+[Publications](publications/README.md) · [Editorial method](docs/editorial.md) · [Portal source and build](site/README.md) · [Laboratory data](experiments/README.md) · [Citation](CITATION.md)
+
 ## Explore
 
 - [Founding research statement](MANIFESTO.md)
