@@ -1,0 +1,85 @@
+{
+  "title": "LOGOS — The Mathematical Architecture of Reality",
+  "version": "0.1.0",
+  "registration": {
+    "doi": null,
+    "osf": null,
+    "status": "not-registered"
+  },
+  "research": [
+    {
+      "id": "01",
+      "title": "Mathematical reality",
+      "file": "research/01-mathematical-reality.md"
+    },
+    {
+      "id": "02",
+      "title": "Law and algorithm discovery",
+      "file": "research/02-law-discovery.md"
+    },
+    {
+      "id": "03",
+      "title": "Frequency, resonance and dynamics",
+      "file": "research/03-frequency-dynamics.md"
+    },
+    {
+      "id": "04",
+      "title": "Founder DNA and generative signatures",
+      "file": "research/04-founder-dna.md"
+    },
+    {
+      "id": "05",
+      "title": "Recurrence and cross-domain patterns",
+      "file": "research/05-recurrence.md"
+    },
+    {
+      "id": "06",
+      "title": "Ocean of Information",
+      "file": "research/06-information-ocean.md"
+    },
+    {
+      "id": "07",
+      "title": "Computational intelligence",
+      "file": "research/07-computational-intelligence.md"
+    },
+    {
+      "id": "08",
+      "title": "Consciousness and reception",
+      "file": "research/08-consciousness.md"
+    },
+    {
+      "id": "09",
+      "title": "God, cosmos and fundamental order",
+      "file": "research/09-fundamental-order.md"
+    }
+  ],
+  "publications": [
+    {
+      "id": "P001",
+      "title": "When different phenomena share a law",
+      "file": "publications/P001-generative-order.md"
+    },
+    {
+      "id": "D001",
+      "title": "When is a pattern evidence of a law?",
+      "file": "publications/D001-pattern-and-law.md"
+    }
+  ],
+  "experiments": [
+    {
+      "id": "G01",
+      "status": "executed",
+      "data": "experiments/G01-results.json"
+    },
+    {
+      "id": "G02",
+      "status": "executed",
+      "data": "experiments/G02-results.json"
+    },
+    {
+      "id": "G03",
+      "status": "executed",
+      "data": "experiments/G03-results.json"
+    }
+  ]
+}

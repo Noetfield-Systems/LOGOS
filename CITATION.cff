@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite the exact commit or release used, and cite original sources independently."
+title: "LOGOS: The Mathematical Architecture of Reality"
+authors:
+  - name: "LOGOS contributors"
+type: software
+repository-code: "https://github.com/Noetfield-Systems/LOGOS"
+url: "https://github.com/Noetfield-Systems/LOGOS"
+abstract: "Interdisciplinary research corpus on mathematical laws, generative processes, information and computational discovery; includes bounded synthetic experiments."

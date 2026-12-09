@@ -28,6 +28,12 @@ Approximately 80% mathematical, computational and empirical inquiry; 20% philoso
 | [Consciousness and reception](research/08-consciousness.md) | How do cognition, information access and neural dynamics relate? |
 | [God, cosmos and fundamental order](research/09-fundamental-order.md) | What interpretations of intelligible order are compatible with different accounts of reality? |
 
+## Public research journal
+
+![Conceptual invariant diagram](assets/order.svg)
+
+[Position paper P001](publications/P001-generative-order.md) · [Dialogue D001](publications/D001-pattern-and-law.md) · [Editorial standard](docs/editorial.md) · [Citation](CITATION.cff) · [Registry status](docs/registration.md) · [Portal source](site/README.md)
+
 ## Explore
 
 - [Founding research statement](MANIFESTO.md)
