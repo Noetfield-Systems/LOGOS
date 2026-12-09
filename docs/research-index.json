@@ -157,6 +157,18 @@
       "status": "executed-historical-exploratory",
       "source": "experiments/real-atlas.mjs",
       "data": "experiments/G13-results.json"
+    },
+    {
+      "id": "G14",
+      "status": "executed-external-pilot",
+      "source": "experiments/G14-pmlb.py",
+      "data": "experiments/G14-ci-summary.json"
+    },
+    {
+      "id": "G15",
+      "status": "executed-exploratory",
+      "source": "experiments/G15-geometry.mjs",
+      "data": "experiments/G15-results.json"
     }
   ]
 }

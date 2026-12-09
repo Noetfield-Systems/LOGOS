@@ -23,3 +23,6 @@ const {runAtlas}=await import('./real-atlas.mjs');nextCompare(runAtlas(),await s
 
 execFileSync(process.execPath,['observatory/test.mjs'],{stdio:'inherit'});
 
+
+const {geometry}=await import('./G15-geometry.mjs');nextCompare(geometry(),await saved('G15'),'G15');console.log('PASS G15 geometry and finite counterexample replay');
+

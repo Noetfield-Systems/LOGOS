@@ -83,3 +83,7 @@ Preserve surprising observations, alternative explanations and negative results.
 
 [External PMLB benchmark G14](experiments/G14-method.md) · [Founder DNA prospective recorder](observatory/README.md) · [Mathematical ontology comparison](research/12-mathematical-theology.md).
 
+
+
+[G15 Geometry and counterexample engine](experiments/G15-method.md).
+

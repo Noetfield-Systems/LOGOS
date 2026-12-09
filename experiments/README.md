@@ -65,3 +65,7 @@ G06's high-scale failures motivated minimax selection across six scale/drift con
 
 [G13 real-data atlas](G13-method.md) executed with three provenance-pinned public historical datasets.
 
+
+
+[G14 external PMLB benchmark](G14-method.md) verified in CI · [G15 geometry and counterexamples](G15-method.md) executed.
+

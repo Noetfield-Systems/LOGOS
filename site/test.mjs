@@ -10,3 +10,6 @@ await access('dist/lab/next/index.html');await access('dist/law-atlas.json');
 
 await access('dist/lab/g13/index.html');
 
+
+for(const route of ['lab/g14/','lab/g15/','research/theology/','observatory/'])await access('dist/'+route+'index.html');
+
