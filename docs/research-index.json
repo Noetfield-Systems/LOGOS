@@ -151,6 +151,12 @@
       "status": "executed-exploratory",
       "source": "experiments/next-lab.mjs",
       "data": "experiments/G12-results.json"
+    },
+    {
+      "id": "G13",
+      "status": "executed-historical-exploratory",
+      "source": "experiments/real-atlas.mjs",
+      "data": "experiments/G13-results.json"
     }
   ]
 }

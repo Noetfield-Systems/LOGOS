@@ -17,3 +17,6 @@ const {runNext}=await import('./next-lab.mjs');function nextCompare(a,b,path){if
 
 
 
+
+const {runAtlas}=await import('./real-atlas.mjs');nextCompare(runAtlas(),await saved('G13'),'G13');const {createHash}=await import('node:crypto');const provenance=JSON.parse(await readFile('experiments/real-data/provenance.json','utf8'));for(const p of provenance.sources){const bytes=await readFile(p.local);assert.equal(createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex'),p.blob)}console.log('PASS G13 raw replay and upstream data blob identity');
+

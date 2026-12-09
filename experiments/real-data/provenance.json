@@ -1,0 +1,42 @@
+{
+  "schema": "logos.dataset-provenance.v1",
+  "sources": [
+    {
+      "id": "sunspots",
+      "path": "statsmodels/datasets/sunspots/sunspots.csv",
+      "blob": "bf1aec0ce46612fb472d08b66a43115538f405d5",
+      "col": 1,
+      "unit": "annual",
+      "commit": "058965c3c9abdd3563a36d6bc7831cb12334614b",
+      "local": "experiments/real-data/sunspots.csv",
+      "metadata": "https://github.com/statsmodels/statsmodels/blob/058965c3c9abdd3563a36d6bc7831cb12334614b/statsmodels/datasets/sunspots/data.py",
+      "rights": "Public domain per upstream dataset metadata"
+    },
+    {
+      "id": "unemployment",
+      "path": "statsmodels/datasets/macrodata/macrodata.csv",
+      "blob": "25175f7f706edeabe68d9791da0700fb60c93dbe",
+      "col": 10,
+      "unit": "quarterly",
+      "commit": "058965c3c9abdd3563a36d6bc7831cb12334614b",
+      "local": "experiments/real-data/unemployment.csv",
+      "metadata": "https://github.com/statsmodels/statsmodels/blob/058965c3c9abdd3563a36d6bc7831cb12334614b/statsmodels/datasets/macrodata/data.py",
+      "rights": "Public domain per upstream dataset metadata"
+    },
+    {
+      "id": "co2",
+      "path": "statsmodels/datasets/co2/co2.csv",
+      "blob": "506036d959f371d45926c7b73db297c3d73c7f90",
+      "col": 1,
+      "unit": "weekly",
+      "commit": "058965c3c9abdd3563a36d6bc7831cb12334614b",
+      "local": "experiments/real-data/co2.csv",
+      "metadata": "https://github.com/statsmodels/statsmodels/blob/058965c3c9abdd3563a36d6bc7831cb12334614b/statsmodels/datasets/co2/data.py",
+      "rights": "Public domain per upstream dataset metadata"
+    }
+  ],
+  "G04ProvenanceMatch": {
+    "sunspots": true,
+    "unemployment": true
+  }
+}

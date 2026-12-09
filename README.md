@@ -75,3 +75,7 @@ Preserve surprising observations, alternative explanations and negative results.
 
 [Law atlas](docs/law-atlas.json) · [G08/G10–G12 research](experiments/next-lab-method.md) · [Formal proof laboratory](formal/README.md).
 
+
+
+[Real-data atlas G13](experiments/G13-method.md).
+

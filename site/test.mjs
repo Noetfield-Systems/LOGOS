@@ -7,3 +7,6 @@ for(const route of ['architecture/','lab/g09/'])await access('dist/'+route+'inde
 
 await access('dist/lab/next/index.html');await access('dist/law-atlas.json');
 
+
+await access('dist/lab/g13/index.html');
+

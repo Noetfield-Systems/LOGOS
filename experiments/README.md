@@ -61,3 +61,7 @@ G06's high-scale failures motivated minimax selection across six scale/drift con
 
 [G08, G10–G12](next-lab-method.md) executed; historical G08 draft preserved, all raw results retained.
 
+
+
+[G13 real-data atlas](G13-method.md) executed with three provenance-pinned public historical datasets.
+
