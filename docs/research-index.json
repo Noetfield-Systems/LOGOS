@@ -125,6 +125,12 @@
       "id": "G08",
       "status": "prospective-draft",
       "protocol": "experiments/G08-protocol.md"
+    },
+    {
+      "id": "G09",
+      "status": "executed",
+      "source": "experiments/G09-discovery.mjs",
+      "data": "experiments/G09-results.json"
     }
   ]
 }

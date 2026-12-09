@@ -67,3 +67,7 @@ Preserve surprising observations, alternative explanations and negative results.
 
 [Position paper L001: Founder DNA](publications/L001-generative-signatures.md) · [Publication and registration](docs/registration.md) · [G08 prospective protocol](experiments/G08-protocol.md).
 
+
+
+[Research architecture](docs/research-architecture.md) · [G09 discovery and intervention](experiments/G09-method.md).
+

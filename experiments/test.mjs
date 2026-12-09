@@ -9,3 +9,6 @@ const {run}=await import('./G04-G07.mjs');const newer=run();for(const [id,output
 
 const {g06b}=await import('./G06b.mjs');const follow=g06b(),ref=await saved('G06b');assert.equal(follow.rows.length,600);function approx(a,b){if(typeof a==='number'&&typeof b==='number'){assert.ok(Math.abs(a-b)<=1e-10*Math.max(1,Math.abs(b)));return}if(a&&b&&typeof a==='object'&&typeof b==='object'){assert.deepEqual(Object.keys(a),Object.keys(b));for(const k of Object.keys(a))approx(a[k],b[k]);return}assert.deepEqual(a,b)}approx(follow,ref);console.log('PASS G06b reproduction');
 
+
+const {discovery}=await import('./G09-discovery.mjs');const g09=discovery();approx(g09,await saved('G09'));assert.equal(g09.phaseRows.length,120);assert(g09.lawRows.some(r=>r.target==='alias'&&r.accept));console.log('PASS G09 reproduction and alias negative control');
+

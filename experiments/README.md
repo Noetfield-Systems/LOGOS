@@ -53,3 +53,7 @@ G06's high-scale failures motivated minimax selection across six scale/drift con
 
 [G08 prospective protocol](G08-protocol.md) extends G01; not executed or registered.
 
+
+
+[G09 — Law transfer, intervention and learning-rule challenge](G09-method.md) executed; results and limits recorded. G08 remains prospective.
+

@@ -1,0 +1,47 @@
+{
+  "schema": "noetfield.research-evidence.v1",
+  "owner": "LOGOS",
+  "id": "G09",
+  "kind": "synthetic-exploratory",
+  "source": "experiments/G09-discovery.mjs",
+  "results": "experiments/G09-results.json",
+  "metrics": {
+    "law": {
+      "total": 240,
+      "sameAccepted": 96,
+      "sameTotal": 96,
+      "alienAccepted": 0,
+      "aliasAccepted": 48,
+      "aliasTotal": 48,
+      "transferWins": 75
+    },
+    "phase": {
+      "cases": 120,
+      "correct": 120,
+      "plvByKind": {
+        "coupled": 0.8841100751755275,
+        "common-driver": 0.7767024745622885,
+        "independent": 0.7767024745622557
+      }
+    },
+    "rules": [
+      {
+        "drift": false,
+        "nlms": 0.1404791532878405,
+        "g06b": 0.25682120096189487,
+        "adaptive-reset": 0.1404791532878405
+      },
+      {
+        "drift": true,
+        "nlms": 0.42875932037967024,
+        "g06b": 0.3919946484610085,
+        "adaptive-reset": 0.29153536566959076
+      }
+    ]
+  },
+  "limitations": [
+    "Synthetic known polynomial families and supplied affine calibration, not general unknown coordinate recovery; alias control deliberately indistinguishable inside support.",
+    "Phase intervention assumes exact simulator and no observation noise; observational PLV alone cannot identify cause.",
+    "Update-rule comparison uses new synthetic scalar episodes; reset threshold stipulated, not learned; no independent replication, physical or cosmic claim."
+  ]
+}
