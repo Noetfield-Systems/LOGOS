@@ -71,3 +71,7 @@ Preserve surprising observations, alternative explanations and negative results.
 
 [Research architecture](docs/research-architecture.md) · [G09 discovery and intervention](experiments/G09-method.md).
 
+
+
+[Law atlas](docs/law-atlas.json) · [G08/G10–G12 research](experiments/next-lab-method.md) · [Formal proof laboratory](formal/README.md).
+

@@ -1,0 +1,548 @@
+{
+  "id": "G12",
+  "synthetic": true,
+  "rows": [
+    {
+      "seed": 1,
+      "a": 0.8729110505431891,
+      "b": -0.2614586525596678,
+      "c": 5.042420323006809,
+      "estimatedA": 0.8729110505431891,
+      "estimatedB": -0.2614586525596678,
+      "testMaxError": 0,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 2,
+      "a": 0.873686155397445,
+      "b": -0.0800511222332716,
+      "c": 1.8895030464045703,
+      "estimatedA": 0.873686155397445,
+      "estimatedB": -0.08005112223327156,
+      "testMaxError": 8.881784197001252e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 3,
+      "a": 0.8744612602517009,
+      "b": 0.10135640809312463,
+      "c": 8.736585769802332,
+      "estimatedA": 0.8744612602517009,
+      "estimatedB": 0.10135640809312461,
+      "testMaxError": 0,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 4,
+      "a": 0.8752363651059568,
+      "b": 0.28276393841952085,
+      "c": 5.5836684932000935,
+      "estimatedA": 0.8752363651059568,
+      "estimatedB": 0.2827639384195208,
+      "testMaxError": 4.440892098500626e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 5,
+      "a": 0.8760114699602127,
+      "b": 0.4641714687459171,
+      "c": 2.430751216597855,
+      "estimatedA": 0.8760114699602127,
+      "estimatedB": 0.4641714687459171,
+      "testMaxError": 4.440892098500626e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 6,
+      "a": 0.8767865748144686,
+      "b": 0.6455789990723133,
+      "c": 9.277833939995617,
+      "estimatedA": 0.8767865748144688,
+      "estimatedB": 0.6455789990723132,
+      "testMaxError": 8.881784197001252e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 7,
+      "a": 0.8775616796687246,
+      "b": 0.8269865293987095,
+      "c": 6.124916663393378,
+      "estimatedA": 0.8775616796687246,
+      "estimatedB": 0.8269865293987096,
+      "testMaxError": 4.440892098500626e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 8,
+      "a": 0.8783367845229805,
+      "b": -0.9916059402748942,
+      "c": 2.97199938679114,
+      "estimatedA": 0.8783367845229806,
+      "estimatedB": -0.9916059402748942,
+      "testMaxError": 8.881784197001252e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 9,
+      "a": 0.8791118893772364,
+      "b": -0.810198409948498,
+      "c": 9.819082110188901,
+      "estimatedA": 0.8791118893772365,
+      "estimatedB": -0.8101984099484981,
+      "testMaxError": 4.440892098500626e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 10,
+      "a": 0.8798869942314923,
+      "b": -0.6287908796221018,
+      "c": 6.666164833586663,
+      "estimatedA": 0.8798869942314924,
+      "estimatedB": -0.6287908796221019,
+      "testMaxError": 8.881784197001252e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 11,
+      "a": 0.8806620990857482,
+      "b": -0.44738334929570556,
+      "c": 3.5132475569844246,
+      "estimatedA": 0.8806620990857483,
+      "estimatedB": -0.4473833492957056,
+      "testMaxError": 8.881784197001252e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 12,
+      "a": 0.8814372039400041,
+      "b": -0.26597581896930933,
+      "c": 0.3603302803821862,
+      "estimatedA": 0.8814372039400042,
+      "estimatedB": -0.2659758189693094,
+      "testMaxError": 8.881784197001252e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 13,
+      "a": 0.88221230879426,
+      "b": -0.0845682886429131,
+      "c": 7.207413003779948,
+      "estimatedA": 0.8822123087942599,
+      "estimatedB": -0.08456828864291312,
+      "testMaxError": 8.881784197001252e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 14,
+      "a": 0.882987413648516,
+      "b": 0.09683924168348312,
+      "c": 4.054495727177709,
+      "estimatedA": 0.882987413648516,
+      "estimatedB": 0.09683924168348304,
+      "testMaxError": 4.440892098500626e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 15,
+      "a": 0.8837625185027719,
+      "b": 0.27824677200987935,
+      "c": 0.9015784505754709,
+      "estimatedA": 0.8837625185027718,
+      "estimatedB": 0.27824677200987935,
+      "testMaxError": 8.881784197001252e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 16,
+      "a": 0.8845376233570278,
+      "b": 0.4596543023362756,
+      "c": 7.7486611739732325,
+      "estimatedA": 0.8845376233570279,
+      "estimatedB": 0.4596543023362757,
+      "testMaxError": 8.881784197001252e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 17,
+      "a": 0.8853127282112837,
+      "b": 0.6410618326626718,
+      "c": 4.595743897370994,
+      "estimatedA": 0.8853127282112838,
+      "estimatedB": 0.6410618326626719,
+      "testMaxError": 8.881784197001252e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 18,
+      "a": 0.8860878330655396,
+      "b": 0.822469362989068,
+      "c": 1.4428266207687557,
+      "estimatedA": 0.8860878330655394,
+      "estimatedB": 0.8224693629890678,
+      "testMaxError": 8.881784197001252e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 19,
+      "a": 0.8868629379197955,
+      "b": -0.9961231066845357,
+      "c": 8.289909344166517,
+      "estimatedA": 0.8868629379197954,
+      "estimatedB": -0.9961231066845359,
+      "testMaxError": 8.881784197001252e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 20,
+      "a": 0.8876380427740515,
+      "b": -0.8147155763581395,
+      "c": 5.136992067564279,
+      "estimatedA": 0.8876380427740513,
+      "estimatedB": -0.8147155763581394,
+      "testMaxError": 4.440892098500626e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 21,
+      "a": 0.8884131476283074,
+      "b": -0.6333080460317433,
+      "c": 1.9840747909620404,
+      "estimatedA": 0.8884131476283074,
+      "estimatedB": -0.6333080460317433,
+      "testMaxError": 8.881784197001252e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 22,
+      "a": 0.8891882524825633,
+      "b": -0.45190051570534706,
+      "c": 8.831157514359802,
+      "estimatedA": 0.8891882524825633,
+      "estimatedB": -0.451900515705347,
+      "testMaxError": 4.440892098500626e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 23,
+      "a": 0.8899633573368192,
+      "b": -0.27049298537895083,
+      "c": 5.678240237757564,
+      "estimatedA": 0.8899633573368191,
+      "estimatedB": -0.27049298537895083,
+      "testMaxError": 8.881784197001252e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 24,
+      "a": 0.8907384621910751,
+      "b": -0.08908545505255461,
+      "c": 2.525322961155325,
+      "estimatedA": 0.8907384621910751,
+      "estimatedB": -0.08908545505255458,
+      "testMaxError": 4.440892098500626e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 25,
+      "a": 0.891513567045331,
+      "b": 0.09232207527384162,
+      "c": 9.372405684553087,
+      "estimatedA": 0.891513567045331,
+      "estimatedB": 0.09232207527384159,
+      "testMaxError": 8.881784197001252e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 26,
+      "a": 0.8922886718995869,
+      "b": 0.27372960560023785,
+      "c": 6.219488407950848,
+      "estimatedA": 0.892288671899587,
+      "estimatedB": 0.27372960560023785,
+      "testMaxError": 8.881784197001252e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 27,
+      "a": 0.8930637767538429,
+      "b": 0.4551371359266341,
+      "c": 3.06657113134861,
+      "estimatedA": 0.8930637767538429,
+      "estimatedB": 0.455137135926634,
+      "testMaxError": 4.440892098500626e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 28,
+      "a": 0.8938388816080988,
+      "b": 0.6365446662530303,
+      "c": 9.913653854746372,
+      "estimatedA": 0.8938388816080987,
+      "estimatedB": 0.6365446662530304,
+      "testMaxError": 8.881784197001252e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 29,
+      "a": 0.8946139864623547,
+      "b": 0.8179521965794265,
+      "c": 6.760736578144133,
+      "estimatedA": 0.8946139864623547,
+      "estimatedB": 0.8179521965794264,
+      "testMaxError": 4.440892098500626e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 30,
+      "a": 0.8953890913166106,
+      "b": 0.9993597269058228,
+      "c": 3.6078193015418947,
+      "estimatedA": 0.8953890913166107,
+      "estimatedB": 0.999359726905823,
+      "testMaxError": 8.881784197001252e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 31,
+      "a": 0.8961641961708665,
+      "b": -0.819232742767781,
+      "c": 0.45490202493965626,
+      "estimatedA": 0.8961641961708664,
+      "estimatedB": -0.8192327427677808,
+      "testMaxError": 8.881784197001252e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 32,
+      "a": 0.8969393010251224,
+      "b": -0.6378252124413848,
+      "c": 7.301984748337418,
+      "estimatedA": 0.8969393010251224,
+      "estimatedB": -0.6378252124413848,
+      "testMaxError": 4.440892098500626e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 33,
+      "a": 0.8977144058793783,
+      "b": -0.45641768211498857,
+      "c": 4.149067471735179,
+      "estimatedA": 0.8977144058793786,
+      "estimatedB": -0.4564176821149888,
+      "testMaxError": 8.881784197001252e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 34,
+      "a": 0.8984895107336343,
+      "b": -0.27501015178859234,
+      "c": 0.996150195132941,
+      "estimatedA": 0.8984895107336343,
+      "estimatedB": -0.2750101517885924,
+      "testMaxError": 8.881784197001252e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 35,
+      "a": 0.8992646155878902,
+      "b": -0.09360262146219611,
+      "c": 7.843232918530703,
+      "estimatedA": 0.8992646155878902,
+      "estimatedB": -0.09360262146219615,
+      "testMaxError": 0,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 36,
+      "a": 0.9000397204421461,
+      "b": 0.08780490886420012,
+      "c": 4.690315641928464,
+      "estimatedA": 0.9000397204421461,
+      "estimatedB": 0.08780490886420003,
+      "testMaxError": 4.440892098500626e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 37,
+      "a": 0.900814825296402,
+      "b": 0.26921243919059634,
+      "c": 1.5373983653262258,
+      "estimatedA": 0.900814825296402,
+      "estimatedB": 0.26921243919059634,
+      "testMaxError": 4.440892098500626e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 38,
+      "a": 0.9015899301506579,
+      "b": 0.45061996951699257,
+      "c": 8.384481088723987,
+      "estimatedA": 0.9015899301506579,
+      "estimatedB": 0.4506199695169926,
+      "testMaxError": 4.440892098500626e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 39,
+      "a": 0.9023650350049138,
+      "b": 0.6320274998433888,
+      "c": 5.231563812121749,
+      "estimatedA": 0.9023650350049139,
+      "estimatedB": 0.6320274998433888,
+      "testMaxError": 8.881784197001252e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    },
+    {
+      "seed": 40,
+      "a": 0.9031401398591697,
+      "b": 0.813435030169785,
+      "c": 2.0786465355195105,
+      "estimatedA": 0.9031401398591697,
+      "estimatedB": 0.813435030169785,
+      "testMaxError": 4.440892098500626e-16,
+      "offsetIdentifiable": false,
+      "positiveScaleGauge": true
+    }
+  ],
+  "pairs": [
+    {
+      "a": "square",
+      "b": "multiply",
+      "small": true,
+      "extended": true
+    },
+    {
+      "a": "square",
+      "b": "alias",
+      "small": true,
+      "extended": false
+    },
+    {
+      "a": "square",
+      "b": "abs",
+      "small": false,
+      "extended": false
+    },
+    {
+      "a": "square",
+      "b": "cube",
+      "small": false,
+      "extended": false
+    },
+    {
+      "a": "square",
+      "b": "linear",
+      "small": false,
+      "extended": false
+    },
+    {
+      "a": "multiply",
+      "b": "alias",
+      "small": true,
+      "extended": false
+    },
+    {
+      "a": "multiply",
+      "b": "abs",
+      "small": false,
+      "extended": false
+    },
+    {
+      "a": "multiply",
+      "b": "cube",
+      "small": false,
+      "extended": false
+    },
+    {
+      "a": "multiply",
+      "b": "linear",
+      "small": false,
+      "extended": false
+    },
+    {
+      "a": "alias",
+      "b": "abs",
+      "small": false,
+      "extended": false
+    },
+    {
+      "a": "alias",
+      "b": "cube",
+      "small": false,
+      "extended": false
+    },
+    {
+      "a": "alias",
+      "b": "linear",
+      "small": false,
+      "extended": false
+    },
+    {
+      "a": "abs",
+      "b": "cube",
+      "small": false,
+      "extended": false
+    },
+    {
+      "a": "abs",
+      "b": "linear",
+      "small": false,
+      "extended": false
+    },
+    {
+      "a": "cube",
+      "b": "linear",
+      "small": false,
+      "extended": false
+    }
+  ],
+  "summary": {
+    "inverseCases": 40,
+    "parameterRecovered": 40,
+    "offsetIdentified": 0,
+    "falseSmallMatches": 2
+  },
+  "limits": [
+    "Revealed choice in a supplied quadratic family, known prices, exact observations; objective offset not identifiable; scaling whole objective including price preserves optimum.",
+    "Finite semantic agreement not program equivalence on arbitrary domain; no algorithm invention."
+  ]
+}

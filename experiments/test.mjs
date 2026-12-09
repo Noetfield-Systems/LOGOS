@@ -12,3 +12,6 @@ const {g06b}=await import('./G06b.mjs');const follow=g06b(),ref=await saved('G06
 
 const {discovery}=await import('./G09-discovery.mjs');const g09=discovery();approx(g09,await saved('G09'));assert.equal(g09.phaseRows.length,120);assert(g09.lawRows.some(r=>r.target==='alias'&&r.accept));console.log('PASS G09 reproduction and alias negative control');
 
+
+const {runNext}=await import('./next-lab.mjs');for(const item of runNext())approx(item,await saved(item.id));console.log('PASS G08/G10/G11/G12 complete raw replay');
+

@@ -4,3 +4,6 @@ for(const r of ['cite/','provenance/','dialogue/','lab/g08/'])await access('dist
 
 for(const route of ['architecture/','lab/g09/'])await access('dist/'+route+'index.html');
 
+
+await access('dist/lab/next/index.html');await access('dist/law-atlas.json');
+

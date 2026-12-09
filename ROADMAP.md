@@ -17,3 +17,7 @@ Do not duplicate existing research engines or migrate private research artifacts
 ## December 2026 continuation
 G04–G07 initial executions recorded in [laboratory](experiments/README.md). Advance the existing experiments rather than renumbering them: G04 stronger autocorrelation-preserving surrogates and more independent real domains; G05 mixed curricula, parameter-binding search and random retention; G06 independently specified update-rule grammar, tuned comparators and nonlinear tasks; G07 causal observation policies and independently designed environments. Initial outcomes do not close the broader research questions.
 
+
+
+G08/G10–G12 executed bounded studies. Open: unknown transforms beyond supplied dictionary, independent prospective Founder DNA, actual multi-domain datasets and external SRBench comparisons. Preserve all philosophical investigations and real hardware studies.
+

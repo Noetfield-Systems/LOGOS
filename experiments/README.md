@@ -57,3 +57,7 @@ G06's high-scale failures motivated minimax selection across six scale/drift con
 
 [G09 — Law transfer, intervention and learning-rule challenge](G09-method.md) executed; results and limits recorded. G08 remains prospective.
 
+
+
+[G08, G10–G12](next-lab-method.md) executed; historical G08 draft preserved, all raw results retained.
+

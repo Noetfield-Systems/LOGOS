@@ -123,14 +123,34 @@
     },
     {
       "id": "G08",
-      "status": "prospective-draft",
-      "protocol": "experiments/G08-protocol.md"
+      "status": "executed-synthetic-internally-frozen",
+      "protocol": "experiments/G08-protocol.md",
+      "data": "experiments/G08-results.json",
+      "source": "experiments/next-lab.mjs"
     },
     {
       "id": "G09",
       "status": "executed",
       "source": "experiments/G09-discovery.mjs",
       "data": "experiments/G09-results.json"
+    },
+    {
+      "id": "G10",
+      "status": "executed-exploratory",
+      "source": "experiments/next-lab.mjs",
+      "data": "experiments/G10-results.json"
+    },
+    {
+      "id": "G11",
+      "status": "executed-exploratory",
+      "source": "experiments/next-lab.mjs",
+      "data": "experiments/G11-results.json"
+    },
+    {
+      "id": "G12",
+      "status": "executed-exploratory",
+      "source": "experiments/next-lab.mjs",
+      "data": "experiments/G12-results.json"
     }
   ]
 }
