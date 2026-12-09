@@ -1,0 +1,49 @@
+# LOGOS
+
+**The Mathematical Architecture of Reality**
+
+*Discover Patterns. Reveal Laws. Derive Algorithms.*
+
+LOGOS is a public interdisciplinary research initiative investigating mathematical, informational and algorithmic principles underlying recurring patterns, relationships and generative processes across reality.
+
+Our starting question is not when intelligence will emerge, but **what laws organize phenomena, how those laws recur across apparently unrelated systems, and how they can be discovered, formulated and computationally applied.**
+
+A changing phenomenon may preserve a structural invariant. Different phenomena may share a generative law. A familiar sequence may conceal an unknown mechanism. LOGOS studies these possibilities across physical dynamics, biology, neural networks, social relationships, economic cycles, organizations and artificial intelligence.
+
+The name draws inspiration from the historical concept of logos as intelligible order; this is a research orientation, not a claim that one universal equation has been discovered.
+
+## Research emphasis
+
+Approximately 80% mathematical, computational and empirical inquiry; 20% philosophical, theological and ontological foundations. These are editorial priorities, not measured allocations or a restriction on discovery.
+
+| Research domain | Question |
+| --- | --- |
+| [Mathematical reality](research/01-mathematical-reality.md) | What structures persist across changes of scale and representation? |
+| [Law and algorithm discovery](research/02-law-discovery.md) | Can observations reveal reusable generative rules? |
+| [Frequency, resonance and dynamics](research/03-frequency-dynamics.md) | How do phase, coupling, oscillation and regime changes organize systems? |
+| [Founder DNA and generative signatures](research/04-founder-dna.md) | What recurring structures characterize an entire process of creation? |
+| [Recurrence and cross-domain patterns](research/05-recurrence.md) | When do repeated patterns indicate a shared law rather than similarity alone? |
+| [Ocean of Information](research/06-information-ocean.md) | Which latent relationships become accessible through new instruments of discovery? |
+| [Computational intelligence](research/07-computational-intelligence.md) | Can discovered mathematics change the capabilities and developmental laws of intelligence? |
+| [Consciousness and reception](research/08-consciousness.md) | How do cognition, information access and neural dynamics relate? |
+| [God, cosmos and fundamental order](research/09-fundamental-order.md) | What interpretations of intelligible order are compatible with different accounts of reality? |
+
+## Explore
+
+- [Founding research statement](MANIFESTO.md)
+- [Mathematical formulations](FORMALISM.md)
+- [Hypotheses and open questions](HYPOTHESES.md)
+- [Executable laboratory](experiments/README.md)
+- [Annotated reading atlas](REFERENCES.md)
+- [Research roadmap](ROADMAP.md)
+- [Contributing](CONTRIBUTING.md)
+
+LOGOS studies laws and discovery. [Singularity](https://github.com/Noetfield-Systems/Singularity) studies the future and horizons of intelligence. The projects are complementary, not duplicates.
+
+## Research practice
+
+Observe → identify candidate structure → formulate → derive computational mechanisms → test → revise → apply.
+
+Preserve surprising observations, alternative explanations and negative results. Distinguish mathematical equivalence, statistical association, physical coupling, philosophical interpretation and empirical findings. A discovery can be useful without explaining all reality.
+
+**Status:** initial research corpus; December 2026. Public visibility is not a declaration that all hypotheses are validated.
