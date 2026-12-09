@@ -1,0 +1,113 @@
+{
+  "schema": "logos.law-atlas.v1",
+  "families": [
+    {
+      "id": "oscillation",
+      "equation": "x''+2γx'+ω²x=0",
+      "invariants": [
+        "dimensionless damping ratio"
+      ],
+      "domains": [
+        "mechanics",
+        "electrical circuits"
+      ],
+      "counterexample": "forced nonlinear oscillator"
+    },
+    {
+      "id": "growth",
+      "equation": "x'=rx(1-x/K)",
+      "invariants": [
+        "normalized logistic curve"
+      ],
+      "domains": [
+        "population models",
+        "adoption models"
+      ],
+      "counterexample": "time-varying carrying capacity"
+    },
+    {
+      "id": "feedback",
+      "equation": "x[t+1]=Ax[t]+Bu[t]",
+      "invariants": [
+        "eigenvalues under similarity"
+      ],
+      "domains": [
+        "control",
+        "linearized learning"
+      ],
+      "counterexample": "unmodeled feedback delay"
+    },
+    {
+      "id": "power",
+      "equation": "y=Cx^α",
+      "invariants": [
+        "log-log slope"
+      ],
+      "domains": [
+        "scaling",
+        "network statistics"
+      ],
+      "counterexample": "lognormal or truncated power"
+    },
+    {
+      "id": "phase",
+      "equation": "θ'=ω+K sin(φ-θ)",
+      "invariants": [
+        "relative phase"
+      ],
+      "domains": [
+        "oscillator networks"
+      ],
+      "counterexample": "common driver without coupling"
+    },
+    {
+      "id": "diffusion",
+      "equation": "∂t u=DΔu",
+      "invariants": [
+        "mass under no-flux boundary"
+      ],
+      "domains": [
+        "heat",
+        "transport"
+      ],
+      "counterexample": "advection or anomalous diffusion"
+    },
+    {
+      "id": "network",
+      "equation": "x'=-Lx",
+      "invariants": [
+        "graph Laplacian spectrum"
+      ],
+      "domains": [
+        "consensus",
+        "network diffusion"
+      ],
+      "counterexample": "directed time-varying network"
+    },
+    {
+      "id": "recurrence",
+      "equation": "Rij=1[d(xi,xj)≤ε]",
+      "invariants": [
+        "recurrence under isometry"
+      ],
+      "domains": [
+        "time series",
+        "trajectory analysis"
+      ],
+      "counterexample": "autocorrelation or sampling artifact"
+    },
+    {
+      "id": "optimization",
+      "equation": "x*=argmin f(x)",
+      "invariants": [
+        "argmin under positive affine objective change"
+      ],
+      "domains": [
+        "economics",
+        "control"
+      ],
+      "counterexample": "different objective with same minimizer"
+    }
+  ],
+  "status": "candidate reference families; not established cross-domain matches"
+}

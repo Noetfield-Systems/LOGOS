@@ -1,0 +1,36 @@
+{
+  "id": "G08",
+  "version": "1.1",
+  "status": "internal-frozen-exploratory-not-externally-registered",
+  "classes": [
+    "loop",
+    "alternating",
+    "shuffle"
+  ],
+  "trainSeeds": [
+    1,
+    100
+  ],
+  "testSeeds": [
+    1001,
+    1100
+  ],
+  "trainCycles": [
+    3,
+    6
+  ],
+  "testCycles": [
+    7,
+    10
+  ],
+  "generator": "LCG; same four cardinal events each cycle, same seed chooses phase and cycle count; alternating flips traversal each cycle; shuffle Fisher-Yates",
+  "features": [
+    "count-endpoint (normalized counts and endpoint)",
+    "transition (16 normalized transition counts)",
+    "area (signed area/cycle and absolute area/cycle)",
+    "combined"
+  ],
+  "classifier": "multiclass softmax, zero weights, 400 full-batch epochs, learning rate .3, L2 .001 on coefficients, feature standardization on train only with SD floor .01",
+  "uncertainty": "paired test-seed cluster bootstrap, 500 replicates, percentile interval; exploratory",
+  "outcome": "balanced accuracy, confusion, all test predictions and train feature rows; no human data"
+}
