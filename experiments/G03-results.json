@@ -1,0 +1,6755 @@
+{
+  "id": "G03",
+  "synthetic": true,
+  "protocol": "One-dimensional quadratic maps under unknown invertible affine coordinates. Fit from first three training transitions, check remaining training and validation, then held-out tests. Designed independent state-transition samples, not contiguous trajectories; exact noiseless synthetic outputs and numerical tolerance 1e-8. No pretrained models.",
+  "rows": [
+    {
+      "family": "q-minus2",
+      "seed": 0,
+      "scale": -7,
+      "shift": -53,
+      "expectedInvariant": -2,
+      "training": [
+        [
+          -32,
+          -102
+        ],
+        [
+          -39,
+          -67
+        ],
+        [
+          -46,
+          -46
+        ],
+        [
+          -53,
+          -39
+        ],
+        [
+          -60,
+          -46
+        ],
+        [
+          -67,
+          -67
+        ],
+        [
+          -74,
+          -102
+        ]
+      ],
+      "validation": [
+        [
+          -18,
+          -214
+        ],
+        [
+          -25,
+          -151
+        ],
+        [
+          -81,
+          -151
+        ],
+        [
+          -88,
+          -214
+        ]
+      ],
+      "test": [
+        [
+          17,
+          -739
+        ],
+        [
+          3,
+          -487
+        ],
+        [
+          -11,
+          -291
+        ],
+        [
+          -95,
+          -291
+        ],
+        [
+          -109,
+          -487
+        ],
+        [
+          -123,
+          -739
+        ]
+      ],
+      "coefficients": {
+        "a": -0.14285714285714285,
+        "b": -15.142857142857142,
+        "c": -440.2857142857143
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 2.2737367544323206e-13,
+      "accepted": true,
+      "invariant": -2,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-minus2",
+      "seed": 1,
+      "scale": -3,
+      "shift": -42,
+      "expectedInvariant": -2,
+      "training": [
+        [
+          -33,
+          -63
+        ],
+        [
+          -36,
+          -48
+        ],
+        [
+          -39,
+          -39
+        ],
+        [
+          -42,
+          -36
+        ],
+        [
+          -45,
+          -39
+        ],
+        [
+          -48,
+          -48
+        ],
+        [
+          -51,
+          -63
+        ]
+      ],
+      "validation": [
+        [
+          -27,
+          -111
+        ],
+        [
+          -30,
+          -84
+        ],
+        [
+          -54,
+          -84
+        ],
+        [
+          -57,
+          -111
+        ]
+      ],
+      "test": [
+        [
+          -12,
+          -336
+        ],
+        [
+          -18,
+          -228
+        ],
+        [
+          -24,
+          -144
+        ],
+        [
+          -60,
+          -144
+        ],
+        [
+          -66,
+          -228
+        ],
+        [
+          -72,
+          -336
+        ]
+      ],
+      "coefficients": {
+        "a": -0.3333333333333333,
+        "b": -28,
+        "c": -624
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 0,
+      "accepted": true,
+      "invariant": -2,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-minus2",
+      "seed": 2,
+      "scale": 2,
+      "shift": -31,
+      "expectedInvariant": -2,
+      "training": [
+        [
+          -37,
+          -17
+        ],
+        [
+          -35,
+          -27
+        ],
+        [
+          -33,
+          -33
+        ],
+        [
+          -31,
+          -35
+        ],
+        [
+          -29,
+          -33
+        ],
+        [
+          -27,
+          -27
+        ],
+        [
+          -25,
+          -17
+        ]
+      ],
+      "validation": [
+        [
+          -41,
+          15
+        ],
+        [
+          -39,
+          -3
+        ],
+        [
+          -23,
+          -3
+        ],
+        [
+          -21,
+          15
+        ]
+      ],
+      "test": [
+        [
+          -51,
+          165
+        ],
+        [
+          -47,
+          93
+        ],
+        [
+          -43,
+          37
+        ],
+        [
+          -19,
+          37
+        ],
+        [
+          -15,
+          93
+        ],
+        [
+          -11,
+          165
+        ]
+      ],
+      "coefficients": {
+        "a": 0.5,
+        "b": 31,
+        "c": 445.5
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 0,
+      "accepted": true,
+      "invariant": -2,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-minus2",
+      "seed": 3,
+      "scale": 5,
+      "shift": -20,
+      "expectedInvariant": -2,
+      "training": [
+        [
+          -35,
+          15
+        ],
+        [
+          -30,
+          -10
+        ],
+        [
+          -25,
+          -25
+        ],
+        [
+          -20,
+          -30
+        ],
+        [
+          -15,
+          -25
+        ],
+        [
+          -10,
+          -10
+        ],
+        [
+          -5,
+          15
+        ]
+      ],
+      "validation": [
+        [
+          -45,
+          95
+        ],
+        [
+          -40,
+          50
+        ],
+        [
+          0,
+          50
+        ],
+        [
+          5,
+          95
+        ]
+      ],
+      "test": [
+        [
+          -70,
+          470
+        ],
+        [
+          -60,
+          290
+        ],
+        [
+          -50,
+          150
+        ],
+        [
+          10,
+          150
+        ],
+        [
+          20,
+          290
+        ],
+        [
+          30,
+          470
+        ]
+      ],
+      "coefficients": {
+        "a": 0.2,
+        "b": 8,
+        "c": 50
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 0,
+      "accepted": true,
+      "invariant": -2,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-minus2",
+      "seed": 4,
+      "scale": -7,
+      "shift": -9,
+      "expectedInvariant": -2,
+      "training": [
+        [
+          12,
+          -58
+        ],
+        [
+          5,
+          -23
+        ],
+        [
+          -2,
+          -2
+        ],
+        [
+          -9,
+          5
+        ],
+        [
+          -16,
+          -2
+        ],
+        [
+          -23,
+          -23
+        ],
+        [
+          -30,
+          -58
+        ]
+      ],
+      "validation": [
+        [
+          26,
+          -170
+        ],
+        [
+          19,
+          -107
+        ],
+        [
+          -37,
+          -107
+        ],
+        [
+          -44,
+          -170
+        ]
+      ],
+      "test": [
+        [
+          61,
+          -695
+        ],
+        [
+          47,
+          -443
+        ],
+        [
+          33,
+          -247
+        ],
+        [
+          -51,
+          -247
+        ],
+        [
+          -65,
+          -443
+        ],
+        [
+          -79,
+          -695
+        ]
+      ],
+      "coefficients": {
+        "a": -0.14285714285714285,
+        "b": -2.5714285714285716,
+        "c": -6.571428571428569
+      },
+      "trainingError": 1.4210854715202004e-14,
+      "validationError": 1.4210854715202004e-14,
+      "testError": 1.1368683772161603e-13,
+      "accepted": true,
+      "invariant": -2.000000000000001,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-minus2",
+      "seed": 5,
+      "scale": -3,
+      "shift": 2,
+      "expectedInvariant": -2,
+      "training": [
+        [
+          11,
+          -19
+        ],
+        [
+          8,
+          -4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          -1,
+          5
+        ],
+        [
+          -4,
+          -4
+        ],
+        [
+          -7,
+          -19
+        ]
+      ],
+      "validation": [
+        [
+          17,
+          -67
+        ],
+        [
+          14,
+          -40
+        ],
+        [
+          -10,
+          -40
+        ],
+        [
+          -13,
+          -67
+        ]
+      ],
+      "test": [
+        [
+          32,
+          -292
+        ],
+        [
+          26,
+          -184
+        ],
+        [
+          20,
+          -100
+        ],
+        [
+          -16,
+          -100
+        ],
+        [
+          -22,
+          -184
+        ],
+        [
+          -28,
+          -292
+        ]
+      ],
+      "coefficients": {
+        "a": -0.3333333333333333,
+        "b": 1.333333333333333,
+        "c": 6.666666666666664
+      },
+      "trainingError": 3.552713678800501e-15,
+      "validationError": 7.105427357601002e-15,
+      "testError": 5.684341886080802e-14,
+      "accepted": true,
+      "invariant": -1.9999999999999991,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-minus2",
+      "seed": 6,
+      "scale": 2,
+      "shift": 13,
+      "expectedInvariant": -2,
+      "training": [
+        [
+          7,
+          27
+        ],
+        [
+          9,
+          17
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          13,
+          9
+        ],
+        [
+          15,
+          11
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          19,
+          27
+        ]
+      ],
+      "validation": [
+        [
+          3,
+          59
+        ],
+        [
+          5,
+          41
+        ],
+        [
+          21,
+          41
+        ],
+        [
+          23,
+          59
+        ]
+      ],
+      "test": [
+        [
+          -7,
+          209
+        ],
+        [
+          -3,
+          137
+        ],
+        [
+          1,
+          81
+        ],
+        [
+          25,
+          81
+        ],
+        [
+          29,
+          137
+        ],
+        [
+          33,
+          209
+        ]
+      ],
+      "coefficients": {
+        "a": 0.5,
+        "b": -13,
+        "c": 93.5
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 0,
+      "accepted": true,
+      "invariant": -2,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-minus2",
+      "seed": 7,
+      "scale": 5,
+      "shift": 24,
+      "expectedInvariant": -2,
+      "training": [
+        [
+          9,
+          59
+        ],
+        [
+          14,
+          34
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          24,
+          14
+        ],
+        [
+          29,
+          19
+        ],
+        [
+          34,
+          34
+        ],
+        [
+          39,
+          59
+        ]
+      ],
+      "validation": [
+        [
+          -1,
+          139
+        ],
+        [
+          4,
+          94
+        ],
+        [
+          44,
+          94
+        ],
+        [
+          49,
+          139
+        ]
+      ],
+      "test": [
+        [
+          -26,
+          514
+        ],
+        [
+          -16,
+          334
+        ],
+        [
+          -6,
+          194
+        ],
+        [
+          54,
+          194
+        ],
+        [
+          64,
+          334
+        ],
+        [
+          74,
+          514
+        ]
+      ],
+      "coefficients": {
+        "a": 0.2,
+        "b": -9.600000000000001,
+        "c": 129.2
+      },
+      "trainingError": 4.263256414560601e-14,
+      "validationError": 5.684341886080802e-14,
+      "testError": 5.684341886080802e-14,
+      "accepted": true,
+      "invariant": -2.000000000000007,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-minus2",
+      "seed": 8,
+      "scale": -7,
+      "shift": 35,
+      "expectedInvariant": -2,
+      "training": [
+        [
+          56,
+          -14
+        ],
+        [
+          49,
+          21
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          35,
+          49
+        ],
+        [
+          28,
+          42
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          14,
+          -14
+        ]
+      ],
+      "validation": [
+        [
+          70,
+          -126
+        ],
+        [
+          63,
+          -63
+        ],
+        [
+          7,
+          -63
+        ],
+        [
+          0,
+          -126
+        ]
+      ],
+      "test": [
+        [
+          105,
+          -651
+        ],
+        [
+          91,
+          -399
+        ],
+        [
+          77,
+          -203
+        ],
+        [
+          -7,
+          -203
+        ],
+        [
+          -21,
+          -399
+        ],
+        [
+          -35,
+          -651
+        ]
+      ],
+      "coefficients": {
+        "a": -0.14285714285714285,
+        "b": 10,
+        "c": -126
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 0,
+      "accepted": true,
+      "invariant": -2,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-minus2",
+      "seed": 9,
+      "scale": -3,
+      "shift": 46,
+      "expectedInvariant": -2,
+      "training": [
+        [
+          55,
+          25
+        ],
+        [
+          52,
+          40
+        ],
+        [
+          49,
+          49
+        ],
+        [
+          46,
+          52
+        ],
+        [
+          43,
+          49
+        ],
+        [
+          40,
+          40
+        ],
+        [
+          37,
+          25
+        ]
+      ],
+      "validation": [
+        [
+          61,
+          -23
+        ],
+        [
+          58,
+          4
+        ],
+        [
+          34,
+          4
+        ],
+        [
+          31,
+          -23
+        ]
+      ],
+      "test": [
+        [
+          76,
+          -248
+        ],
+        [
+          70,
+          -140
+        ],
+        [
+          64,
+          -56
+        ],
+        [
+          28,
+          -56
+        ],
+        [
+          22,
+          -140
+        ],
+        [
+          16,
+          -248
+        ]
+      ],
+      "coefficients": {
+        "a": -0.3333333333333333,
+        "b": 30.666666666666664,
+        "c": -653.3333333333333
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 5.684341886080802e-14,
+      "accepted": true,
+      "invariant": -2,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-minus2",
+      "seed": 10,
+      "scale": 2,
+      "shift": 57,
+      "expectedInvariant": -2,
+      "training": [
+        [
+          51,
+          71
+        ],
+        [
+          53,
+          61
+        ],
+        [
+          55,
+          55
+        ],
+        [
+          57,
+          53
+        ],
+        [
+          59,
+          55
+        ],
+        [
+          61,
+          61
+        ],
+        [
+          63,
+          71
+        ]
+      ],
+      "validation": [
+        [
+          47,
+          103
+        ],
+        [
+          49,
+          85
+        ],
+        [
+          65,
+          85
+        ],
+        [
+          67,
+          103
+        ]
+      ],
+      "test": [
+        [
+          37,
+          253
+        ],
+        [
+          41,
+          181
+        ],
+        [
+          45,
+          125
+        ],
+        [
+          69,
+          125
+        ],
+        [
+          73,
+          181
+        ],
+        [
+          77,
+          253
+        ]
+      ],
+      "coefficients": {
+        "a": 0.5,
+        "b": -57,
+        "c": 1677.5
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 0,
+      "accepted": true,
+      "invariant": -2,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-minus2",
+      "seed": 11,
+      "scale": 5,
+      "shift": 68,
+      "expectedInvariant": -2,
+      "training": [
+        [
+          53,
+          103
+        ],
+        [
+          58,
+          78
+        ],
+        [
+          63,
+          63
+        ],
+        [
+          68,
+          58
+        ],
+        [
+          73,
+          63
+        ],
+        [
+          78,
+          78
+        ],
+        [
+          83,
+          103
+        ]
+      ],
+      "validation": [
+        [
+          43,
+          183
+        ],
+        [
+          48,
+          138
+        ],
+        [
+          88,
+          138
+        ],
+        [
+          93,
+          183
+        ]
+      ],
+      "test": [
+        [
+          18,
+          558
+        ],
+        [
+          28,
+          378
+        ],
+        [
+          38,
+          238
+        ],
+        [
+          98,
+          238
+        ],
+        [
+          108,
+          378
+        ],
+        [
+          118,
+          558
+        ]
+      ],
+      "coefficients": {
+        "a": 0.2,
+        "b": -27.200000000000003,
+        "c": 982.8000000000001
+      },
+      "trainingError": 0,
+      "validationError": 1.1368683772161603e-13,
+      "testError": 1.1368683772161603e-13,
+      "accepted": true,
+      "invariant": -2,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-zero",
+      "seed": 0,
+      "scale": -7,
+      "shift": -53,
+      "expectedInvariant": 0,
+      "training": [
+        [
+          -32,
+          -116
+        ],
+        [
+          -39,
+          -81
+        ],
+        [
+          -46,
+          -60
+        ],
+        [
+          -53,
+          -53
+        ],
+        [
+          -60,
+          -60
+        ],
+        [
+          -67,
+          -81
+        ],
+        [
+          -74,
+          -116
+        ]
+      ],
+      "validation": [
+        [
+          -18,
+          -228
+        ],
+        [
+          -25,
+          -165
+        ],
+        [
+          -81,
+          -165
+        ],
+        [
+          -88,
+          -228
+        ]
+      ],
+      "test": [
+        [
+          17,
+          -753
+        ],
+        [
+          3,
+          -501
+        ],
+        [
+          -11,
+          -305
+        ],
+        [
+          -95,
+          -305
+        ],
+        [
+          -109,
+          -501
+        ],
+        [
+          -123,
+          -753
+        ]
+      ],
+      "coefficients": {
+        "a": -0.14285714285714285,
+        "b": -15.142857142857142,
+        "c": -454.2857142857143
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 2.2737367544323206e-13,
+      "accepted": true,
+      "invariant": 0,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-zero",
+      "seed": 1,
+      "scale": -3,
+      "shift": -42,
+      "expectedInvariant": 0,
+      "training": [
+        [
+          -33,
+          -69
+        ],
+        [
+          -36,
+          -54
+        ],
+        [
+          -39,
+          -45
+        ],
+        [
+          -42,
+          -42
+        ],
+        [
+          -45,
+          -45
+        ],
+        [
+          -48,
+          -54
+        ],
+        [
+          -51,
+          -69
+        ]
+      ],
+      "validation": [
+        [
+          -27,
+          -117
+        ],
+        [
+          -30,
+          -90
+        ],
+        [
+          -54,
+          -90
+        ],
+        [
+          -57,
+          -117
+        ]
+      ],
+      "test": [
+        [
+          -12,
+          -342
+        ],
+        [
+          -18,
+          -234
+        ],
+        [
+          -24,
+          -150
+        ],
+        [
+          -60,
+          -150
+        ],
+        [
+          -66,
+          -234
+        ],
+        [
+          -72,
+          -342
+        ]
+      ],
+      "coefficients": {
+        "a": -0.3333333333333333,
+        "b": -28,
+        "c": -630
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 0,
+      "accepted": true,
+      "invariant": 0,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-zero",
+      "seed": 2,
+      "scale": 2,
+      "shift": -31,
+      "expectedInvariant": 0,
+      "training": [
+        [
+          -37,
+          -13
+        ],
+        [
+          -35,
+          -23
+        ],
+        [
+          -33,
+          -29
+        ],
+        [
+          -31,
+          -31
+        ],
+        [
+          -29,
+          -29
+        ],
+        [
+          -27,
+          -23
+        ],
+        [
+          -25,
+          -13
+        ]
+      ],
+      "validation": [
+        [
+          -41,
+          19
+        ],
+        [
+          -39,
+          1
+        ],
+        [
+          -23,
+          1
+        ],
+        [
+          -21,
+          19
+        ]
+      ],
+      "test": [
+        [
+          -51,
+          169
+        ],
+        [
+          -47,
+          97
+        ],
+        [
+          -43,
+          41
+        ],
+        [
+          -19,
+          41
+        ],
+        [
+          -15,
+          97
+        ],
+        [
+          -11,
+          169
+        ]
+      ],
+      "coefficients": {
+        "a": 0.5,
+        "b": 31,
+        "c": 449.5
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 0,
+      "accepted": true,
+      "invariant": 0,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-zero",
+      "seed": 3,
+      "scale": 5,
+      "shift": -20,
+      "expectedInvariant": 0,
+      "training": [
+        [
+          -35,
+          25
+        ],
+        [
+          -30,
+          0
+        ],
+        [
+          -25,
+          -15
+        ],
+        [
+          -20,
+          -20
+        ],
+        [
+          -15,
+          -15
+        ],
+        [
+          -10,
+          0
+        ],
+        [
+          -5,
+          25
+        ]
+      ],
+      "validation": [
+        [
+          -45,
+          105
+        ],
+        [
+          -40,
+          60
+        ],
+        [
+          0,
+          60
+        ],
+        [
+          5,
+          105
+        ]
+      ],
+      "test": [
+        [
+          -70,
+          480
+        ],
+        [
+          -60,
+          300
+        ],
+        [
+          -50,
+          160
+        ],
+        [
+          10,
+          160
+        ],
+        [
+          20,
+          300
+        ],
+        [
+          30,
+          480
+        ]
+      ],
+      "coefficients": {
+        "a": 0.2,
+        "b": 8,
+        "c": 60
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 0,
+      "accepted": true,
+      "invariant": 0,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-zero",
+      "seed": 4,
+      "scale": -7,
+      "shift": -9,
+      "expectedInvariant": 0,
+      "training": [
+        [
+          12,
+          -72
+        ],
+        [
+          5,
+          -37
+        ],
+        [
+          -2,
+          -16
+        ],
+        [
+          -9,
+          -9
+        ],
+        [
+          -16,
+          -16
+        ],
+        [
+          -23,
+          -37
+        ],
+        [
+          -30,
+          -72
+        ]
+      ],
+      "validation": [
+        [
+          26,
+          -184
+        ],
+        [
+          19,
+          -121
+        ],
+        [
+          -37,
+          -121
+        ],
+        [
+          -44,
+          -184
+        ]
+      ],
+      "test": [
+        [
+          61,
+          -709
+        ],
+        [
+          47,
+          -457
+        ],
+        [
+          33,
+          -261
+        ],
+        [
+          -51,
+          -261
+        ],
+        [
+          -65,
+          -457
+        ],
+        [
+          -79,
+          -709
+        ]
+      ],
+      "coefficients": {
+        "a": -0.14285714285714285,
+        "b": -2.5714285714285716,
+        "c": -20.57142857142857
+      },
+      "trainingError": 1.4210854715202004e-14,
+      "validationError": 1.4210854715202004e-14,
+      "testError": 1.1368683772161603e-13,
+      "accepted": true,
+      "invariant": -6.661338147750939e-16,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-zero",
+      "seed": 5,
+      "scale": -3,
+      "shift": 2,
+      "expectedInvariant": 0,
+      "training": [
+        [
+          11,
+          -25
+        ],
+        [
+          8,
+          -10
+        ],
+        [
+          5,
+          -1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          -4,
+          -10
+        ],
+        [
+          -7,
+          -25
+        ]
+      ],
+      "validation": [
+        [
+          17,
+          -73
+        ],
+        [
+          14,
+          -46
+        ],
+        [
+          -10,
+          -46
+        ],
+        [
+          -13,
+          -73
+        ]
+      ],
+      "test": [
+        [
+          32,
+          -298
+        ],
+        [
+          26,
+          -190
+        ],
+        [
+          20,
+          -106
+        ],
+        [
+          -16,
+          -106
+        ],
+        [
+          -22,
+          -190
+        ],
+        [
+          -28,
+          -298
+        ]
+      ],
+      "coefficients": {
+        "a": -0.3333333333333333,
+        "b": 1.333333333333333,
+        "c": 0.6666666666666643
+      },
+      "trainingError": 3.552713678800501e-15,
+      "validationError": 7.105427357601002e-15,
+      "testError": 5.684341886080802e-14,
+      "accepted": true,
+      "invariant": 8.326672684688674e-16,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-zero",
+      "seed": 6,
+      "scale": 2,
+      "shift": 13,
+      "expectedInvariant": 0,
+      "training": [
+        [
+          7,
+          31
+        ],
+        [
+          9,
+          21
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          17,
+          21
+        ],
+        [
+          19,
+          31
+        ]
+      ],
+      "validation": [
+        [
+          3,
+          63
+        ],
+        [
+          5,
+          45
+        ],
+        [
+          21,
+          45
+        ],
+        [
+          23,
+          63
+        ]
+      ],
+      "test": [
+        [
+          -7,
+          213
+        ],
+        [
+          -3,
+          141
+        ],
+        [
+          1,
+          85
+        ],
+        [
+          25,
+          85
+        ],
+        [
+          29,
+          141
+        ],
+        [
+          33,
+          213
+        ]
+      ],
+      "coefficients": {
+        "a": 0.5,
+        "b": -13,
+        "c": 97.5
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 0,
+      "accepted": true,
+      "invariant": 0,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-zero",
+      "seed": 7,
+      "scale": 5,
+      "shift": 24,
+      "expectedInvariant": 0,
+      "training": [
+        [
+          9,
+          69
+        ],
+        [
+          14,
+          44
+        ],
+        [
+          19,
+          29
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          29,
+          29
+        ],
+        [
+          34,
+          44
+        ],
+        [
+          39,
+          69
+        ]
+      ],
+      "validation": [
+        [
+          -1,
+          149
+        ],
+        [
+          4,
+          104
+        ],
+        [
+          44,
+          104
+        ],
+        [
+          49,
+          149
+        ]
+      ],
+      "test": [
+        [
+          -26,
+          524
+        ],
+        [
+          -16,
+          344
+        ],
+        [
+          -6,
+          204
+        ],
+        [
+          54,
+          204
+        ],
+        [
+          64,
+          344
+        ],
+        [
+          74,
+          524
+        ]
+      ],
+      "coefficients": {
+        "a": 0.2,
+        "b": -9.600000000000001,
+        "c": 139.2
+      },
+      "trainingError": 4.263256414560601e-14,
+      "validationError": 5.684341886080802e-14,
+      "testError": 5.684341886080802e-14,
+      "accepted": true,
+      "invariant": -7.105427357601002e-15,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-zero",
+      "seed": 8,
+      "scale": -7,
+      "shift": 35,
+      "expectedInvariant": 0,
+      "training": [
+        [
+          56,
+          -28
+        ],
+        [
+          49,
+          7
+        ],
+        [
+          42,
+          28
+        ],
+        [
+          35,
+          35
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          21,
+          7
+        ],
+        [
+          14,
+          -28
+        ]
+      ],
+      "validation": [
+        [
+          70,
+          -140
+        ],
+        [
+          63,
+          -77
+        ],
+        [
+          7,
+          -77
+        ],
+        [
+          0,
+          -140
+        ]
+      ],
+      "test": [
+        [
+          105,
+          -665
+        ],
+        [
+          91,
+          -413
+        ],
+        [
+          77,
+          -217
+        ],
+        [
+          -7,
+          -217
+        ],
+        [
+          -21,
+          -413
+        ],
+        [
+          -35,
+          -665
+        ]
+      ],
+      "coefficients": {
+        "a": -0.14285714285714285,
+        "b": 10,
+        "c": -140
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 0,
+      "accepted": true,
+      "invariant": 0,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-zero",
+      "seed": 9,
+      "scale": -3,
+      "shift": 46,
+      "expectedInvariant": 0,
+      "training": [
+        [
+          55,
+          19
+        ],
+        [
+          52,
+          34
+        ],
+        [
+          49,
+          43
+        ],
+        [
+          46,
+          46
+        ],
+        [
+          43,
+          43
+        ],
+        [
+          40,
+          34
+        ],
+        [
+          37,
+          19
+        ]
+      ],
+      "validation": [
+        [
+          61,
+          -29
+        ],
+        [
+          58,
+          -2
+        ],
+        [
+          34,
+          -2
+        ],
+        [
+          31,
+          -29
+        ]
+      ],
+      "test": [
+        [
+          76,
+          -254
+        ],
+        [
+          70,
+          -146
+        ],
+        [
+          64,
+          -62
+        ],
+        [
+          28,
+          -62
+        ],
+        [
+          22,
+          -146
+        ],
+        [
+          16,
+          -254
+        ]
+      ],
+      "coefficients": {
+        "a": -0.3333333333333333,
+        "b": 30.666666666666664,
+        "c": -659.3333333333333
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 5.684341886080802e-14,
+      "accepted": true,
+      "invariant": 0,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-zero",
+      "seed": 10,
+      "scale": 2,
+      "shift": 57,
+      "expectedInvariant": 0,
+      "training": [
+        [
+          51,
+          75
+        ],
+        [
+          53,
+          65
+        ],
+        [
+          55,
+          59
+        ],
+        [
+          57,
+          57
+        ],
+        [
+          59,
+          59
+        ],
+        [
+          61,
+          65
+        ],
+        [
+          63,
+          75
+        ]
+      ],
+      "validation": [
+        [
+          47,
+          107
+        ],
+        [
+          49,
+          89
+        ],
+        [
+          65,
+          89
+        ],
+        [
+          67,
+          107
+        ]
+      ],
+      "test": [
+        [
+          37,
+          257
+        ],
+        [
+          41,
+          185
+        ],
+        [
+          45,
+          129
+        ],
+        [
+          69,
+          129
+        ],
+        [
+          73,
+          185
+        ],
+        [
+          77,
+          257
+        ]
+      ],
+      "coefficients": {
+        "a": 0.5,
+        "b": -57,
+        "c": 1681.5
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 0,
+      "accepted": true,
+      "invariant": 0,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-zero",
+      "seed": 11,
+      "scale": 5,
+      "shift": 68,
+      "expectedInvariant": 0,
+      "training": [
+        [
+          53,
+          113
+        ],
+        [
+          58,
+          88
+        ],
+        [
+          63,
+          73
+        ],
+        [
+          68,
+          68
+        ],
+        [
+          73,
+          73
+        ],
+        [
+          78,
+          88
+        ],
+        [
+          83,
+          113
+        ]
+      ],
+      "validation": [
+        [
+          43,
+          193
+        ],
+        [
+          48,
+          148
+        ],
+        [
+          88,
+          148
+        ],
+        [
+          93,
+          193
+        ]
+      ],
+      "test": [
+        [
+          18,
+          568
+        ],
+        [
+          28,
+          388
+        ],
+        [
+          38,
+          248
+        ],
+        [
+          98,
+          248
+        ],
+        [
+          108,
+          388
+        ],
+        [
+          118,
+          568
+        ]
+      ],
+      "coefficients": {
+        "a": 0.2,
+        "b": -27.200000000000003,
+        "c": 992.8000000000001
+      },
+      "trainingError": 0,
+      "validationError": 1.1368683772161603e-13,
+      "testError": 1.1368683772161603e-13,
+      "accepted": true,
+      "invariant": 0,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-plus3",
+      "seed": 0,
+      "scale": -7,
+      "shift": -53,
+      "expectedInvariant": 3,
+      "training": [
+        [
+          -32,
+          -137
+        ],
+        [
+          -39,
+          -102
+        ],
+        [
+          -46,
+          -81
+        ],
+        [
+          -53,
+          -74
+        ],
+        [
+          -60,
+          -81
+        ],
+        [
+          -67,
+          -102
+        ],
+        [
+          -74,
+          -137
+        ]
+      ],
+      "validation": [
+        [
+          -18,
+          -249
+        ],
+        [
+          -25,
+          -186
+        ],
+        [
+          -81,
+          -186
+        ],
+        [
+          -88,
+          -249
+        ]
+      ],
+      "test": [
+        [
+          17,
+          -774
+        ],
+        [
+          3,
+          -522
+        ],
+        [
+          -11,
+          -326
+        ],
+        [
+          -95,
+          -326
+        ],
+        [
+          -109,
+          -522
+        ],
+        [
+          -123,
+          -774
+        ]
+      ],
+      "coefficients": {
+        "a": -0.14285714285714285,
+        "b": -15.142857142857142,
+        "c": -475.2857142857143
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 2.2737367544323206e-13,
+      "accepted": true,
+      "invariant": 3,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-plus3",
+      "seed": 1,
+      "scale": -3,
+      "shift": -42,
+      "expectedInvariant": 3,
+      "training": [
+        [
+          -33,
+          -78
+        ],
+        [
+          -36,
+          -63
+        ],
+        [
+          -39,
+          -54
+        ],
+        [
+          -42,
+          -51
+        ],
+        [
+          -45,
+          -54
+        ],
+        [
+          -48,
+          -63
+        ],
+        [
+          -51,
+          -78
+        ]
+      ],
+      "validation": [
+        [
+          -27,
+          -126
+        ],
+        [
+          -30,
+          -99
+        ],
+        [
+          -54,
+          -99
+        ],
+        [
+          -57,
+          -126
+        ]
+      ],
+      "test": [
+        [
+          -12,
+          -351
+        ],
+        [
+          -18,
+          -243
+        ],
+        [
+          -24,
+          -159
+        ],
+        [
+          -60,
+          -159
+        ],
+        [
+          -66,
+          -243
+        ],
+        [
+          -72,
+          -351
+        ]
+      ],
+      "coefficients": {
+        "a": -0.3333333333333333,
+        "b": -28,
+        "c": -639
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 0,
+      "accepted": true,
+      "invariant": 3,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-plus3",
+      "seed": 2,
+      "scale": 2,
+      "shift": -31,
+      "expectedInvariant": 3,
+      "training": [
+        [
+          -37,
+          -7
+        ],
+        [
+          -35,
+          -17
+        ],
+        [
+          -33,
+          -23
+        ],
+        [
+          -31,
+          -25
+        ],
+        [
+          -29,
+          -23
+        ],
+        [
+          -27,
+          -17
+        ],
+        [
+          -25,
+          -7
+        ]
+      ],
+      "validation": [
+        [
+          -41,
+          25
+        ],
+        [
+          -39,
+          7
+        ],
+        [
+          -23,
+          7
+        ],
+        [
+          -21,
+          25
+        ]
+      ],
+      "test": [
+        [
+          -51,
+          175
+        ],
+        [
+          -47,
+          103
+        ],
+        [
+          -43,
+          47
+        ],
+        [
+          -19,
+          47
+        ],
+        [
+          -15,
+          103
+        ],
+        [
+          -11,
+          175
+        ]
+      ],
+      "coefficients": {
+        "a": 0.5,
+        "b": 31,
+        "c": 455.5
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 0,
+      "accepted": true,
+      "invariant": 3,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-plus3",
+      "seed": 3,
+      "scale": 5,
+      "shift": -20,
+      "expectedInvariant": 3,
+      "training": [
+        [
+          -35,
+          40
+        ],
+        [
+          -30,
+          15
+        ],
+        [
+          -25,
+          0
+        ],
+        [
+          -20,
+          -5
+        ],
+        [
+          -15,
+          0
+        ],
+        [
+          -10,
+          15
+        ],
+        [
+          -5,
+          40
+        ]
+      ],
+      "validation": [
+        [
+          -45,
+          120
+        ],
+        [
+          -40,
+          75
+        ],
+        [
+          0,
+          75
+        ],
+        [
+          5,
+          120
+        ]
+      ],
+      "test": [
+        [
+          -70,
+          495
+        ],
+        [
+          -60,
+          315
+        ],
+        [
+          -50,
+          175
+        ],
+        [
+          10,
+          175
+        ],
+        [
+          20,
+          315
+        ],
+        [
+          30,
+          495
+        ]
+      ],
+      "coefficients": {
+        "a": 0.2,
+        "b": 8,
+        "c": 75
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 0,
+      "accepted": true,
+      "invariant": 3,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-plus3",
+      "seed": 4,
+      "scale": -7,
+      "shift": -9,
+      "expectedInvariant": 3,
+      "training": [
+        [
+          12,
+          -93
+        ],
+        [
+          5,
+          -58
+        ],
+        [
+          -2,
+          -37
+        ],
+        [
+          -9,
+          -30
+        ],
+        [
+          -16,
+          -37
+        ],
+        [
+          -23,
+          -58
+        ],
+        [
+          -30,
+          -93
+        ]
+      ],
+      "validation": [
+        [
+          26,
+          -205
+        ],
+        [
+          19,
+          -142
+        ],
+        [
+          -37,
+          -142
+        ],
+        [
+          -44,
+          -205
+        ]
+      ],
+      "test": [
+        [
+          61,
+          -730
+        ],
+        [
+          47,
+          -478
+        ],
+        [
+          33,
+          -282
+        ],
+        [
+          -51,
+          -282
+        ],
+        [
+          -65,
+          -478
+        ],
+        [
+          -79,
+          -730
+        ]
+      ],
+      "coefficients": {
+        "a": -0.14285714285714285,
+        "b": -2.5714285714285716,
+        "c": -41.57142857142857
+      },
+      "trainingError": 1.4210854715202004e-14,
+      "validationError": 0,
+      "testError": 1.1368683772161603e-13,
+      "accepted": true,
+      "invariant": 2.9999999999999996,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-plus3",
+      "seed": 5,
+      "scale": -3,
+      "shift": 2,
+      "expectedInvariant": 3,
+      "training": [
+        [
+          11,
+          -34
+        ],
+        [
+          8,
+          -19
+        ],
+        [
+          5,
+          -10
+        ],
+        [
+          2,
+          -7
+        ],
+        [
+          -1,
+          -10
+        ],
+        [
+          -4,
+          -19
+        ],
+        [
+          -7,
+          -34
+        ]
+      ],
+      "validation": [
+        [
+          17,
+          -82
+        ],
+        [
+          14,
+          -55
+        ],
+        [
+          -10,
+          -55
+        ],
+        [
+          -13,
+          -82
+        ]
+      ],
+      "test": [
+        [
+          32,
+          -307
+        ],
+        [
+          26,
+          -199
+        ],
+        [
+          20,
+          -115
+        ],
+        [
+          -16,
+          -115
+        ],
+        [
+          -22,
+          -199
+        ],
+        [
+          -28,
+          -307
+        ]
+      ],
+      "coefficients": {
+        "a": -0.3333333333333333,
+        "b": 1.333333333333333,
+        "c": -8.333333333333336
+      },
+      "trainingError": 3.552713678800501e-15,
+      "validationError": 7.105427357601002e-15,
+      "testError": 5.684341886080802e-14,
+      "accepted": true,
+      "invariant": 3.000000000000001,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-plus3",
+      "seed": 6,
+      "scale": 2,
+      "shift": 13,
+      "expectedInvariant": 3,
+      "training": [
+        [
+          7,
+          37
+        ],
+        [
+          9,
+          27
+        ],
+        [
+          11,
+          21
+        ],
+        [
+          13,
+          19
+        ],
+        [
+          15,
+          21
+        ],
+        [
+          17,
+          27
+        ],
+        [
+          19,
+          37
+        ]
+      ],
+      "validation": [
+        [
+          3,
+          69
+        ],
+        [
+          5,
+          51
+        ],
+        [
+          21,
+          51
+        ],
+        [
+          23,
+          69
+        ]
+      ],
+      "test": [
+        [
+          -7,
+          219
+        ],
+        [
+          -3,
+          147
+        ],
+        [
+          1,
+          91
+        ],
+        [
+          25,
+          91
+        ],
+        [
+          29,
+          147
+        ],
+        [
+          33,
+          219
+        ]
+      ],
+      "coefficients": {
+        "a": 0.5,
+        "b": -13,
+        "c": 103.5
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 0,
+      "accepted": true,
+      "invariant": 3,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-plus3",
+      "seed": 7,
+      "scale": 5,
+      "shift": 24,
+      "expectedInvariant": 3,
+      "training": [
+        [
+          9,
+          84
+        ],
+        [
+          14,
+          59
+        ],
+        [
+          19,
+          44
+        ],
+        [
+          24,
+          39
+        ],
+        [
+          29,
+          44
+        ],
+        [
+          34,
+          59
+        ],
+        [
+          39,
+          84
+        ]
+      ],
+      "validation": [
+        [
+          -1,
+          164
+        ],
+        [
+          4,
+          119
+        ],
+        [
+          44,
+          119
+        ],
+        [
+          49,
+          164
+        ]
+      ],
+      "test": [
+        [
+          -26,
+          539
+        ],
+        [
+          -16,
+          359
+        ],
+        [
+          -6,
+          219
+        ],
+        [
+          54,
+          219
+        ],
+        [
+          64,
+          359
+        ],
+        [
+          74,
+          539
+        ]
+      ],
+      "coefficients": {
+        "a": 0.2,
+        "b": -9.600000000000001,
+        "c": 154.2
+      },
+      "trainingError": 4.263256414560601e-14,
+      "validationError": 5.684341886080802e-14,
+      "testError": 5.684341886080802e-14,
+      "accepted": true,
+      "invariant": 2.999999999999993,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-plus3",
+      "seed": 8,
+      "scale": -7,
+      "shift": 35,
+      "expectedInvariant": 3,
+      "training": [
+        [
+          56,
+          -49
+        ],
+        [
+          49,
+          -14
+        ],
+        [
+          42,
+          7
+        ],
+        [
+          35,
+          14
+        ],
+        [
+          28,
+          7
+        ],
+        [
+          21,
+          -14
+        ],
+        [
+          14,
+          -49
+        ]
+      ],
+      "validation": [
+        [
+          70,
+          -161
+        ],
+        [
+          63,
+          -98
+        ],
+        [
+          7,
+          -98
+        ],
+        [
+          0,
+          -161
+        ]
+      ],
+      "test": [
+        [
+          105,
+          -686
+        ],
+        [
+          91,
+          -434
+        ],
+        [
+          77,
+          -238
+        ],
+        [
+          -7,
+          -238
+        ],
+        [
+          -21,
+          -434
+        ],
+        [
+          -35,
+          -686
+        ]
+      ],
+      "coefficients": {
+        "a": -0.14285714285714285,
+        "b": 10,
+        "c": -161
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 0,
+      "accepted": true,
+      "invariant": 3,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-plus3",
+      "seed": 9,
+      "scale": -3,
+      "shift": 46,
+      "expectedInvariant": 3,
+      "training": [
+        [
+          55,
+          10
+        ],
+        [
+          52,
+          25
+        ],
+        [
+          49,
+          34
+        ],
+        [
+          46,
+          37
+        ],
+        [
+          43,
+          34
+        ],
+        [
+          40,
+          25
+        ],
+        [
+          37,
+          10
+        ]
+      ],
+      "validation": [
+        [
+          61,
+          -38
+        ],
+        [
+          58,
+          -11
+        ],
+        [
+          34,
+          -11
+        ],
+        [
+          31,
+          -38
+        ]
+      ],
+      "test": [
+        [
+          76,
+          -263
+        ],
+        [
+          70,
+          -155
+        ],
+        [
+          64,
+          -71
+        ],
+        [
+          28,
+          -71
+        ],
+        [
+          22,
+          -155
+        ],
+        [
+          16,
+          -263
+        ]
+      ],
+      "coefficients": {
+        "a": -0.3333333333333333,
+        "b": 30.666666666666664,
+        "c": -668.3333333333333
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 5.684341886080802e-14,
+      "accepted": true,
+      "invariant": 3,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-plus3",
+      "seed": 10,
+      "scale": 2,
+      "shift": 57,
+      "expectedInvariant": 3,
+      "training": [
+        [
+          51,
+          81
+        ],
+        [
+          53,
+          71
+        ],
+        [
+          55,
+          65
+        ],
+        [
+          57,
+          63
+        ],
+        [
+          59,
+          65
+        ],
+        [
+          61,
+          71
+        ],
+        [
+          63,
+          81
+        ]
+      ],
+      "validation": [
+        [
+          47,
+          113
+        ],
+        [
+          49,
+          95
+        ],
+        [
+          65,
+          95
+        ],
+        [
+          67,
+          113
+        ]
+      ],
+      "test": [
+        [
+          37,
+          263
+        ],
+        [
+          41,
+          191
+        ],
+        [
+          45,
+          135
+        ],
+        [
+          69,
+          135
+        ],
+        [
+          73,
+          191
+        ],
+        [
+          77,
+          263
+        ]
+      ],
+      "coefficients": {
+        "a": 0.5,
+        "b": -57,
+        "c": 1687.5
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 0,
+      "accepted": true,
+      "invariant": 3,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "q-plus3",
+      "seed": 11,
+      "scale": 5,
+      "shift": 68,
+      "expectedInvariant": 3,
+      "training": [
+        [
+          53,
+          128
+        ],
+        [
+          58,
+          103
+        ],
+        [
+          63,
+          88
+        ],
+        [
+          68,
+          83
+        ],
+        [
+          73,
+          88
+        ],
+        [
+          78,
+          103
+        ],
+        [
+          83,
+          128
+        ]
+      ],
+      "validation": [
+        [
+          43,
+          208
+        ],
+        [
+          48,
+          163
+        ],
+        [
+          88,
+          163
+        ],
+        [
+          93,
+          208
+        ]
+      ],
+      "test": [
+        [
+          18,
+          583
+        ],
+        [
+          28,
+          403
+        ],
+        [
+          38,
+          263
+        ],
+        [
+          98,
+          263
+        ],
+        [
+          108,
+          403
+        ],
+        [
+          118,
+          583
+        ]
+      ],
+      "coefficients": {
+        "a": 0.2,
+        "b": -27.200000000000003,
+        "c": 1007.8000000000001
+      },
+      "trainingError": 0,
+      "validationError": 1.1368683772161603e-13,
+      "testError": 1.1368683772161603e-13,
+      "accepted": true,
+      "invariant": 3,
+      "verified": true,
+      "recovered": true
+    },
+    {
+      "family": "cubic",
+      "seed": 0,
+      "scale": -7,
+      "shift": -53,
+      "expectedInvariant": null,
+      "training": [
+        [
+          -32,
+          129
+        ],
+        [
+          -39,
+          -4
+        ],
+        [
+          -46,
+          -53
+        ],
+        [
+          -53,
+          -60
+        ],
+        [
+          -60,
+          -67
+        ],
+        [
+          -67,
+          -116
+        ],
+        [
+          -74,
+          -249
+        ]
+      ],
+      "validation": [
+        [
+          -18,
+          815
+        ],
+        [
+          -25,
+          388
+        ],
+        [
+          -81,
+          -508
+        ],
+        [
+          -88,
+          -935
+        ]
+      ],
+      "test": [
+        [
+          17,
+          6940
+        ],
+        [
+          3,
+          3524
+        ],
+        [
+          -11,
+          1452
+        ],
+        [
+          -95,
+          -1572
+        ],
+        [
+          -109,
+          -3644
+        ],
+        [
+          -123,
+          -7060
+        ]
+      ],
+      "coefficients": {
+        "a": 0.8571428571428571,
+        "b": 79.85714285714286,
+        "c": 1806.7142857142858
+      },
+      "trainingError": 839.9999999999993,
+      "validationError": 2352,
+      "testError": 12011.999999999998,
+      "accepted": false,
+      "invariant": null,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "cubic",
+      "seed": 1,
+      "scale": -3,
+      "shift": -42,
+      "expectedInvariant": null,
+      "training": [
+        [
+          -33,
+          36
+        ],
+        [
+          -36,
+          -21
+        ],
+        [
+          -39,
+          -42
+        ],
+        [
+          -42,
+          -45
+        ],
+        [
+          -45,
+          -48
+        ],
+        [
+          -48,
+          -69
+        ],
+        [
+          -51,
+          -126
+        ]
+      ],
+      "validation": [
+        [
+          -27,
+          330
+        ],
+        [
+          -30,
+          147
+        ],
+        [
+          -54,
+          -237
+        ],
+        [
+          -57,
+          -420
+        ]
+      ],
+      "test": [
+        [
+          -12,
+          2955
+        ],
+        [
+          -18,
+          1491
+        ],
+        [
+          -24,
+          603
+        ],
+        [
+          -60,
+          -693
+        ],
+        [
+          -66,
+          -1581
+        ],
+        [
+          -72,
+          -3045
+        ]
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": 157,
+        "c": 3039
+      },
+      "trainingError": 360,
+      "validationError": 1008,
+      "testError": 5148,
+      "accepted": false,
+      "invariant": null,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "cubic",
+      "seed": 2,
+      "scale": 2,
+      "shift": -31,
+      "expectedInvariant": null,
+      "training": [
+        [
+          -37,
+          -83
+        ],
+        [
+          -35,
+          -45
+        ],
+        [
+          -33,
+          -31
+        ],
+        [
+          -31,
+          -29
+        ],
+        [
+          -29,
+          -27
+        ],
+        [
+          -27,
+          -13
+        ],
+        [
+          -25,
+          25
+        ]
+      ],
+      "validation": [
+        [
+          -41,
+          -279
+        ],
+        [
+          -39,
+          -157
+        ],
+        [
+          -23,
+          99
+        ],
+        [
+          -21,
+          221
+        ]
+      ],
+      "test": [
+        [
+          -51,
+          -2029
+        ],
+        [
+          -47,
+          -1053
+        ],
+        [
+          -43,
+          -461
+        ],
+        [
+          -19,
+          403
+        ],
+        [
+          -15,
+          995
+        ],
+        [
+          -11,
+          1971
+        ]
+      ],
+      "coefficients": {
+        "a": -3,
+        "b": -197,
+        "c": -3265
+      },
+      "trainingError": 240,
+      "validationError": 672,
+      "testError": 3432,
+      "accepted": false,
+      "invariant": null,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "cubic",
+      "seed": 3,
+      "scale": 5,
+      "shift": -20,
+      "expectedInvariant": null,
+      "training": [
+        [
+          -35,
+          -150
+        ],
+        [
+          -30,
+          -55
+        ],
+        [
+          -25,
+          -20
+        ],
+        [
+          -20,
+          -15
+        ],
+        [
+          -15,
+          -10
+        ],
+        [
+          -10,
+          25
+        ],
+        [
+          -5,
+          120
+        ]
+      ],
+      "validation": [
+        [
+          -45,
+          -640
+        ],
+        [
+          -40,
+          -335
+        ],
+        [
+          0,
+          305
+        ],
+        [
+          5,
+          610
+        ]
+      ],
+      "test": [
+        [
+          -70,
+          -5015
+        ],
+        [
+          -60,
+          -2575
+        ],
+        [
+          -50,
+          -1095
+        ],
+        [
+          10,
+          1065
+        ],
+        [
+          20,
+          2545
+        ],
+        [
+          30,
+          4985
+        ]
+      ],
+      "coefficients": {
+        "a": -1.2,
+        "b": -59,
+        "c": -745
+      },
+      "trainingError": 600,
+      "validationError": 1680,
+      "testError": 8580,
+      "accepted": false,
+      "invariant": null,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "cubic",
+      "seed": 4,
+      "scale": -7,
+      "shift": -9,
+      "expectedInvariant": null,
+      "training": [
+        [
+          12,
+          173
+        ],
+        [
+          5,
+          40
+        ],
+        [
+          -2,
+          -9
+        ],
+        [
+          -9,
+          -16
+        ],
+        [
+          -16,
+          -23
+        ],
+        [
+          -23,
+          -72
+        ],
+        [
+          -30,
+          -205
+        ]
+      ],
+      "validation": [
+        [
+          26,
+          859
+        ],
+        [
+          19,
+          432
+        ],
+        [
+          -37,
+          -464
+        ],
+        [
+          -44,
+          -891
+        ]
+      ],
+      "test": [
+        [
+          61,
+          6984
+        ],
+        [
+          47,
+          3568
+        ],
+        [
+          33,
+          1496
+        ],
+        [
+          -51,
+          -1528
+        ],
+        [
+          -65,
+          -3600
+        ],
+        [
+          -79,
+          -7016
+        ]
+      ],
+      "coefficients": {
+        "a": 0.8571428571428571,
+        "b": 4.428571428571429,
+        "c": -3.5714285714285623
+      },
+      "trainingError": 840,
+      "validationError": 2352,
+      "testError": 12012,
+      "accepted": false,
+      "invariant": null,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "cubic",
+      "seed": 5,
+      "scale": -3,
+      "shift": 2,
+      "expectedInvariant": null,
+      "training": [
+        [
+          11,
+          80
+        ],
+        [
+          8,
+          23
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          -1,
+          -4
+        ],
+        [
+          -4,
+          -25
+        ],
+        [
+          -7,
+          -82
+        ]
+      ],
+      "validation": [
+        [
+          17,
+          374
+        ],
+        [
+          14,
+          191
+        ],
+        [
+          -10,
+          -193
+        ],
+        [
+          -13,
+          -376
+        ]
+      ],
+      "test": [
+        [
+          32,
+          2999
+        ],
+        [
+          26,
+          1535
+        ],
+        [
+          20,
+          647
+        ],
+        [
+          -16,
+          -649
+        ],
+        [
+          -22,
+          -1537
+        ],
+        [
+          -28,
+          -3001
+        ]
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": -19,
+        "c": 47
+      },
+      "trainingError": 360,
+      "validationError": 1008,
+      "testError": 5148,
+      "accepted": false,
+      "invariant": null,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "cubic",
+      "seed": 6,
+      "scale": 2,
+      "shift": 13,
+      "expectedInvariant": null,
+      "training": [
+        [
+          7,
+          -39
+        ],
+        [
+          9,
+          -1
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          17,
+          31
+        ],
+        [
+          19,
+          69
+        ]
+      ],
+      "validation": [
+        [
+          3,
+          -235
+        ],
+        [
+          5,
+          -113
+        ],
+        [
+          21,
+          143
+        ],
+        [
+          23,
+          265
+        ]
+      ],
+      "test": [
+        [
+          -7,
+          -1985
+        ],
+        [
+          -3,
+          -1009
+        ],
+        [
+          1,
+          -417
+        ],
+        [
+          25,
+          447
+        ],
+        [
+          29,
+          1039
+        ],
+        [
+          33,
+          2015
+        ]
+      ],
+      "coefficients": {
+        "a": -3,
+        "b": 67,
+        "c": -361
+      },
+      "trainingError": 240,
+      "validationError": 672,
+      "testError": 3432,
+      "accepted": false,
+      "invariant": null,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "cubic",
+      "seed": 7,
+      "scale": 5,
+      "shift": 24,
+      "expectedInvariant": null,
+      "training": [
+        [
+          9,
+          -106
+        ],
+        [
+          14,
+          -11
+        ],
+        [
+          19,
+          24
+        ],
+        [
+          24,
+          29
+        ],
+        [
+          29,
+          34
+        ],
+        [
+          34,
+          69
+        ],
+        [
+          39,
+          164
+        ]
+      ],
+      "validation": [
+        [
+          -1,
+          -596
+        ],
+        [
+          4,
+          -291
+        ],
+        [
+          44,
+          349
+        ],
+        [
+          49,
+          654
+        ]
+      ],
+      "test": [
+        [
+          -26,
+          -4971
+        ],
+        [
+          -16,
+          -2531
+        ],
+        [
+          -6,
+          -1051
+        ],
+        [
+          54,
+          1109
+        ],
+        [
+          64,
+          2589
+        ],
+        [
+          74,
+          5029
+        ]
+      ],
+      "coefficients": {
+        "a": -1.2,
+        "b": 46.599999999999994,
+        "c": -428.2
+      },
+      "trainingError": 600.0000000000001,
+      "validationError": 1680.0000000000002,
+      "testError": 8580,
+      "accepted": false,
+      "invariant": null,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "cubic",
+      "seed": 8,
+      "scale": -7,
+      "shift": 35,
+      "expectedInvariant": null,
+      "training": [
+        [
+          56,
+          217
+        ],
+        [
+          49,
+          84
+        ],
+        [
+          42,
+          35
+        ],
+        [
+          35,
+          28
+        ],
+        [
+          28,
+          21
+        ],
+        [
+          21,
+          -28
+        ],
+        [
+          14,
+          -161
+        ]
+      ],
+      "validation": [
+        [
+          70,
+          903
+        ],
+        [
+          63,
+          476
+        ],
+        [
+          7,
+          -420
+        ],
+        [
+          0,
+          -847
+        ]
+      ],
+      "test": [
+        [
+          105,
+          7028
+        ],
+        [
+          91,
+          3612
+        ],
+        [
+          77,
+          1540
+        ],
+        [
+          -7,
+          -1484
+        ],
+        [
+          -21,
+          -3556
+        ],
+        [
+          -35,
+          -6972
+        ]
+      ],
+      "coefficients": {
+        "a": 0.8571428571428571,
+        "b": -71,
+        "c": 1505
+      },
+      "trainingError": 840,
+      "validationError": 2352,
+      "testError": 12012,
+      "accepted": false,
+      "invariant": null,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "cubic",
+      "seed": 9,
+      "scale": -3,
+      "shift": 46,
+      "expectedInvariant": null,
+      "training": [
+        [
+          55,
+          124
+        ],
+        [
+          52,
+          67
+        ],
+        [
+          49,
+          46
+        ],
+        [
+          46,
+          43
+        ],
+        [
+          43,
+          40
+        ],
+        [
+          40,
+          19
+        ],
+        [
+          37,
+          -38
+        ]
+      ],
+      "validation": [
+        [
+          61,
+          418
+        ],
+        [
+          58,
+          235
+        ],
+        [
+          34,
+          -149
+        ],
+        [
+          31,
+          -332
+        ]
+      ],
+      "test": [
+        [
+          76,
+          3043
+        ],
+        [
+          70,
+          1579
+        ],
+        [
+          64,
+          691
+        ],
+        [
+          28,
+          -605
+        ],
+        [
+          22,
+          -1493
+        ],
+        [
+          16,
+          -2957
+        ]
+      ],
+      "coefficients": {
+        "a": 2,
+        "b": -195,
+        "c": 4799
+      },
+      "trainingError": 360,
+      "validationError": 1008,
+      "testError": 5148,
+      "accepted": false,
+      "invariant": null,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "cubic",
+      "seed": 10,
+      "scale": 2,
+      "shift": 57,
+      "expectedInvariant": null,
+      "training": [
+        [
+          51,
+          5
+        ],
+        [
+          53,
+          43
+        ],
+        [
+          55,
+          57
+        ],
+        [
+          57,
+          59
+        ],
+        [
+          59,
+          61
+        ],
+        [
+          61,
+          75
+        ],
+        [
+          63,
+          113
+        ]
+      ],
+      "validation": [
+        [
+          47,
+          -191
+        ],
+        [
+          49,
+          -69
+        ],
+        [
+          65,
+          187
+        ],
+        [
+          67,
+          309
+        ]
+      ],
+      "test": [
+        [
+          37,
+          -1941
+        ],
+        [
+          41,
+          -965
+        ],
+        [
+          45,
+          -373
+        ],
+        [
+          69,
+          491
+        ],
+        [
+          73,
+          1083
+        ],
+        [
+          77,
+          2059
+        ]
+      ],
+      "coefficients": {
+        "a": -3,
+        "b": 331,
+        "c": -9073
+      },
+      "trainingError": 240,
+      "validationError": 672,
+      "testError": 3432,
+      "accepted": false,
+      "invariant": null,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "cubic",
+      "seed": 11,
+      "scale": 5,
+      "shift": 68,
+      "expectedInvariant": null,
+      "training": [
+        [
+          53,
+          -62
+        ],
+        [
+          58,
+          33
+        ],
+        [
+          63,
+          68
+        ],
+        [
+          68,
+          73
+        ],
+        [
+          73,
+          78
+        ],
+        [
+          78,
+          113
+        ],
+        [
+          83,
+          208
+        ]
+      ],
+      "validation": [
+        [
+          43,
+          -552
+        ],
+        [
+          48,
+          -247
+        ],
+        [
+          88,
+          393
+        ],
+        [
+          93,
+          698
+        ]
+      ],
+      "test": [
+        [
+          18,
+          -4927
+        ],
+        [
+          28,
+          -2487
+        ],
+        [
+          38,
+          -1007
+        ],
+        [
+          98,
+          1153
+        ],
+        [
+          108,
+          2633
+        ],
+        [
+          118,
+          5073
+        ]
+      ],
+      "coefficients": {
+        "a": -1.2,
+        "b": 152.2,
+        "c": -4757.799999999999
+      },
+      "trainingError": 600,
+      "validationError": 1680,
+      "testError": 8580,
+      "accepted": false,
+      "invariant": null,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "absolute",
+      "seed": 0,
+      "scale": -7,
+      "shift": -53,
+      "expectedInvariant": null,
+      "training": [
+        [
+          -32,
+          -74
+        ],
+        [
+          -39,
+          -67
+        ],
+        [
+          -46,
+          -60
+        ],
+        [
+          -53,
+          -53
+        ],
+        [
+          -60,
+          -60
+        ],
+        [
+          -67,
+          -67
+        ],
+        [
+          -74,
+          -74
+        ]
+      ],
+      "validation": [
+        [
+          -18,
+          -88
+        ],
+        [
+          -25,
+          -81
+        ],
+        [
+          -81,
+          -81
+        ],
+        [
+          -88,
+          -88
+        ]
+      ],
+      "test": [
+        [
+          17,
+          -123
+        ],
+        [
+          3,
+          -109
+        ],
+        [
+          -11,
+          -95
+        ],
+        [
+          -95,
+          -95
+        ],
+        [
+          -109,
+          -109
+        ],
+        [
+          -123,
+          -123
+        ]
+      ],
+      "coefficients": {
+        "a": 0,
+        "b": -1,
+        "c": -106
+      },
+      "trainingError": 42,
+      "validationError": 70,
+      "testError": 140,
+      "accepted": false,
+      "invariant": null,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "absolute",
+      "seed": 1,
+      "scale": -3,
+      "shift": -42,
+      "expectedInvariant": null,
+      "training": [
+        [
+          -33,
+          -51
+        ],
+        [
+          -36,
+          -48
+        ],
+        [
+          -39,
+          -45
+        ],
+        [
+          -42,
+          -42
+        ],
+        [
+          -45,
+          -45
+        ],
+        [
+          -48,
+          -48
+        ],
+        [
+          -51,
+          -51
+        ]
+      ],
+      "validation": [
+        [
+          -27,
+          -57
+        ],
+        [
+          -30,
+          -54
+        ],
+        [
+          -54,
+          -54
+        ],
+        [
+          -57,
+          -57
+        ]
+      ],
+      "test": [
+        [
+          -12,
+          -72
+        ],
+        [
+          -18,
+          -66
+        ],
+        [
+          -24,
+          -60
+        ],
+        [
+          -60,
+          -60
+        ],
+        [
+          -66,
+          -66
+        ],
+        [
+          -72,
+          -72
+        ]
+      ],
+      "coefficients": {
+        "a": 0,
+        "b": -1,
+        "c": -84
+      },
+      "trainingError": 18,
+      "validationError": 30,
+      "testError": 60,
+      "accepted": false,
+      "invariant": null,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "absolute",
+      "seed": 2,
+      "scale": 2,
+      "shift": -31,
+      "expectedInvariant": null,
+      "training": [
+        [
+          -37,
+          -25
+        ],
+        [
+          -35,
+          -27
+        ],
+        [
+          -33,
+          -29
+        ],
+        [
+          -31,
+          -31
+        ],
+        [
+          -29,
+          -29
+        ],
+        [
+          -27,
+          -27
+        ],
+        [
+          -25,
+          -25
+        ]
+      ],
+      "validation": [
+        [
+          -41,
+          -21
+        ],
+        [
+          -39,
+          -23
+        ],
+        [
+          -23,
+          -23
+        ],
+        [
+          -21,
+          -21
+        ]
+      ],
+      "test": [
+        [
+          -51,
+          -11
+        ],
+        [
+          -47,
+          -15
+        ],
+        [
+          -43,
+          -19
+        ],
+        [
+          -19,
+          -19
+        ],
+        [
+          -15,
+          -15
+        ],
+        [
+          -11,
+          -11
+        ]
+      ],
+      "coefficients": {
+        "a": 0,
+        "b": -1,
+        "c": -62
+      },
+      "trainingError": 12,
+      "validationError": 20,
+      "testError": 40,
+      "accepted": false,
+      "invariant": null,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "absolute",
+      "seed": 3,
+      "scale": 5,
+      "shift": -20,
+      "expectedInvariant": null,
+      "training": [
+        [
+          -35,
+          -5
+        ],
+        [
+          -30,
+          -10
+        ],
+        [
+          -25,
+          -15
+        ],
+        [
+          -20,
+          -20
+        ],
+        [
+          -15,
+          -15
+        ],
+        [
+          -10,
+          -10
+        ],
+        [
+          -5,
+          -5
+        ]
+      ],
+      "validation": [
+        [
+          -45,
+          5
+        ],
+        [
+          -40,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "test": [
+        [
+          -70,
+          30
+        ],
+        [
+          -60,
+          20
+        ],
+        [
+          -50,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          30,
+          30
+        ]
+      ],
+      "coefficients": {
+        "a": 0,
+        "b": -1,
+        "c": -40
+      },
+      "trainingError": 30,
+      "validationError": 50,
+      "testError": 100,
+      "accepted": false,
+      "invariant": null,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "absolute",
+      "seed": 4,
+      "scale": -7,
+      "shift": -9,
+      "expectedInvariant": null,
+      "training": [
+        [
+          12,
+          -30
+        ],
+        [
+          5,
+          -23
+        ],
+        [
+          -2,
+          -16
+        ],
+        [
+          -9,
+          -9
+        ],
+        [
+          -16,
+          -16
+        ],
+        [
+          -23,
+          -23
+        ],
+        [
+          -30,
+          -30
+        ]
+      ],
+      "validation": [
+        [
+          26,
+          -44
+        ],
+        [
+          19,
+          -37
+        ],
+        [
+          -37,
+          -37
+        ],
+        [
+          -44,
+          -44
+        ]
+      ],
+      "test": [
+        [
+          61,
+          -79
+        ],
+        [
+          47,
+          -65
+        ],
+        [
+          33,
+          -51
+        ],
+        [
+          -51,
+          -51
+        ],
+        [
+          -65,
+          -65
+        ],
+        [
+          -79,
+          -79
+        ]
+      ],
+      "coefficients": {
+        "a": 0,
+        "b": -1,
+        "c": -18
+      },
+      "trainingError": 42,
+      "validationError": 70,
+      "testError": 140,
+      "accepted": false,
+      "invariant": null,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "absolute",
+      "seed": 5,
+      "scale": -3,
+      "shift": 2,
+      "expectedInvariant": null,
+      "training": [
+        [
+          11,
+          -7
+        ],
+        [
+          8,
+          -4
+        ],
+        [
+          5,
+          -1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          -4,
+          -4
+        ],
+        [
+          -7,
+          -7
+        ]
+      ],
+      "validation": [
+        [
+          17,
+          -13
+        ],
+        [
+          14,
+          -10
+        ],
+        [
+          -10,
+          -10
+        ],
+        [
+          -13,
+          -13
+        ]
+      ],
+      "test": [
+        [
+          32,
+          -28
+        ],
+        [
+          26,
+          -22
+        ],
+        [
+          20,
+          -16
+        ],
+        [
+          -16,
+          -16
+        ],
+        [
+          -22,
+          -22
+        ],
+        [
+          -28,
+          -28
+        ]
+      ],
+      "coefficients": {
+        "a": 0,
+        "b": -1,
+        "c": 4
+      },
+      "trainingError": 18,
+      "validationError": 30,
+      "testError": 60,
+      "accepted": false,
+      "invariant": null,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "absolute",
+      "seed": 6,
+      "scale": 2,
+      "shift": 13,
+      "expectedInvariant": null,
+      "training": [
+        [
+          7,
+          19
+        ],
+        [
+          9,
+          17
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          19,
+          19
+        ]
+      ],
+      "validation": [
+        [
+          3,
+          23
+        ],
+        [
+          5,
+          21
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          23,
+          23
+        ]
+      ],
+      "test": [
+        [
+          -7,
+          33
+        ],
+        [
+          -3,
+          29
+        ],
+        [
+          1,
+          25
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          29,
+          29
+        ],
+        [
+          33,
+          33
+        ]
+      ],
+      "coefficients": {
+        "a": 0,
+        "b": -1,
+        "c": 26
+      },
+      "trainingError": 12,
+      "validationError": 20,
+      "testError": 40,
+      "accepted": false,
+      "invariant": null,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "absolute",
+      "seed": 7,
+      "scale": 5,
+      "shift": 24,
+      "expectedInvariant": null,
+      "training": [
+        [
+          9,
+          39
+        ],
+        [
+          14,
+          34
+        ],
+        [
+          19,
+          29
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          29,
+          29
+        ],
+        [
+          34,
+          34
+        ],
+        [
+          39,
+          39
+        ]
+      ],
+      "validation": [
+        [
+          -1,
+          49
+        ],
+        [
+          4,
+          44
+        ],
+        [
+          44,
+          44
+        ],
+        [
+          49,
+          49
+        ]
+      ],
+      "test": [
+        [
+          -26,
+          74
+        ],
+        [
+          -16,
+          64
+        ],
+        [
+          -6,
+          54
+        ],
+        [
+          54,
+          54
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          74,
+          74
+        ]
+      ],
+      "coefficients": {
+        "a": 0,
+        "b": -1,
+        "c": 48
+      },
+      "trainingError": 30,
+      "validationError": 50,
+      "testError": 100,
+      "accepted": false,
+      "invariant": null,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "absolute",
+      "seed": 8,
+      "scale": -7,
+      "shift": 35,
+      "expectedInvariant": null,
+      "training": [
+        [
+          56,
+          14
+        ],
+        [
+          49,
+          21
+        ],
+        [
+          42,
+          28
+        ],
+        [
+          35,
+          35
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          14,
+          14
+        ]
+      ],
+      "validation": [
+        [
+          70,
+          0
+        ],
+        [
+          63,
+          7
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "test": [
+        [
+          105,
+          -35
+        ],
+        [
+          91,
+          -21
+        ],
+        [
+          77,
+          -7
+        ],
+        [
+          -7,
+          -7
+        ],
+        [
+          -21,
+          -21
+        ],
+        [
+          -35,
+          -35
+        ]
+      ],
+      "coefficients": {
+        "a": 0,
+        "b": -1,
+        "c": 70
+      },
+      "trainingError": 42,
+      "validationError": 70,
+      "testError": 140,
+      "accepted": false,
+      "invariant": null,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "absolute",
+      "seed": 9,
+      "scale": -3,
+      "shift": 46,
+      "expectedInvariant": null,
+      "training": [
+        [
+          55,
+          37
+        ],
+        [
+          52,
+          40
+        ],
+        [
+          49,
+          43
+        ],
+        [
+          46,
+          46
+        ],
+        [
+          43,
+          43
+        ],
+        [
+          40,
+          40
+        ],
+        [
+          37,
+          37
+        ]
+      ],
+      "validation": [
+        [
+          61,
+          31
+        ],
+        [
+          58,
+          34
+        ],
+        [
+          34,
+          34
+        ],
+        [
+          31,
+          31
+        ]
+      ],
+      "test": [
+        [
+          76,
+          16
+        ],
+        [
+          70,
+          22
+        ],
+        [
+          64,
+          28
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "coefficients": {
+        "a": 0,
+        "b": -1,
+        "c": 92
+      },
+      "trainingError": 18,
+      "validationError": 30,
+      "testError": 60,
+      "accepted": false,
+      "invariant": null,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "absolute",
+      "seed": 10,
+      "scale": 2,
+      "shift": 57,
+      "expectedInvariant": null,
+      "training": [
+        [
+          51,
+          63
+        ],
+        [
+          53,
+          61
+        ],
+        [
+          55,
+          59
+        ],
+        [
+          57,
+          57
+        ],
+        [
+          59,
+          59
+        ],
+        [
+          61,
+          61
+        ],
+        [
+          63,
+          63
+        ]
+      ],
+      "validation": [
+        [
+          47,
+          67
+        ],
+        [
+          49,
+          65
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          67,
+          67
+        ]
+      ],
+      "test": [
+        [
+          37,
+          77
+        ],
+        [
+          41,
+          73
+        ],
+        [
+          45,
+          69
+        ],
+        [
+          69,
+          69
+        ],
+        [
+          73,
+          73
+        ],
+        [
+          77,
+          77
+        ]
+      ],
+      "coefficients": {
+        "a": 0,
+        "b": -1,
+        "c": 114
+      },
+      "trainingError": 12,
+      "validationError": 20,
+      "testError": 40,
+      "accepted": false,
+      "invariant": null,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "absolute",
+      "seed": 11,
+      "scale": 5,
+      "shift": 68,
+      "expectedInvariant": null,
+      "training": [
+        [
+          53,
+          83
+        ],
+        [
+          58,
+          78
+        ],
+        [
+          63,
+          73
+        ],
+        [
+          68,
+          68
+        ],
+        [
+          73,
+          73
+        ],
+        [
+          78,
+          78
+        ],
+        [
+          83,
+          83
+        ]
+      ],
+      "validation": [
+        [
+          43,
+          93
+        ],
+        [
+          48,
+          88
+        ],
+        [
+          88,
+          88
+        ],
+        [
+          93,
+          93
+        ]
+      ],
+      "test": [
+        [
+          18,
+          118
+        ],
+        [
+          28,
+          108
+        ],
+        [
+          38,
+          98
+        ],
+        [
+          98,
+          98
+        ],
+        [
+          108,
+          108
+        ],
+        [
+          118,
+          118
+        ]
+      ],
+      "coefficients": {
+        "a": 0,
+        "b": -1,
+        "c": 136
+      },
+      "trainingError": 30,
+      "validationError": 50,
+      "testError": 100,
+      "accepted": false,
+      "invariant": null,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "alias",
+      "seed": 0,
+      "scale": -7,
+      "shift": -53,
+      "expectedInvariant": null,
+      "training": [
+        [
+          -32,
+          -116
+        ],
+        [
+          -39,
+          -81
+        ],
+        [
+          -46,
+          -60
+        ],
+        [
+          -53,
+          -53
+        ],
+        [
+          -60,
+          -60
+        ],
+        [
+          -67,
+          -81
+        ],
+        [
+          -74,
+          -116
+        ]
+      ],
+      "validation": [
+        [
+          -18,
+          -228
+        ],
+        [
+          -25,
+          -165
+        ],
+        [
+          -81,
+          -165
+        ],
+        [
+          -88,
+          -228
+        ]
+      ],
+      "test": [
+        [
+          17,
+          -760
+        ],
+        [
+          3,
+          -508
+        ],
+        [
+          -11,
+          -312
+        ],
+        [
+          -95,
+          -312
+        ],
+        [
+          -109,
+          -508
+        ],
+        [
+          -123,
+          -760
+        ]
+      ],
+      "coefficients": {
+        "a": -0.14285714285714285,
+        "b": -15.142857142857142,
+        "c": -454.2857142857143
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 7.000000000000227,
+      "accepted": true,
+      "invariant": 0,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "alias",
+      "seed": 1,
+      "scale": -3,
+      "shift": -42,
+      "expectedInvariant": null,
+      "training": [
+        [
+          -33,
+          -69
+        ],
+        [
+          -36,
+          -54
+        ],
+        [
+          -39,
+          -45
+        ],
+        [
+          -42,
+          -42
+        ],
+        [
+          -45,
+          -45
+        ],
+        [
+          -48,
+          -54
+        ],
+        [
+          -51,
+          -69
+        ]
+      ],
+      "validation": [
+        [
+          -27,
+          -117
+        ],
+        [
+          -30,
+          -90
+        ],
+        [
+          -54,
+          -90
+        ],
+        [
+          -57,
+          -117
+        ]
+      ],
+      "test": [
+        [
+          -12,
+          -345
+        ],
+        [
+          -18,
+          -237
+        ],
+        [
+          -24,
+          -153
+        ],
+        [
+          -60,
+          -153
+        ],
+        [
+          -66,
+          -237
+        ],
+        [
+          -72,
+          -345
+        ]
+      ],
+      "coefficients": {
+        "a": -0.3333333333333333,
+        "b": -28,
+        "c": -630
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 3,
+      "accepted": true,
+      "invariant": 0,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "alias",
+      "seed": 2,
+      "scale": 2,
+      "shift": -31,
+      "expectedInvariant": null,
+      "training": [
+        [
+          -37,
+          -13
+        ],
+        [
+          -35,
+          -23
+        ],
+        [
+          -33,
+          -29
+        ],
+        [
+          -31,
+          -31
+        ],
+        [
+          -29,
+          -29
+        ],
+        [
+          -27,
+          -23
+        ],
+        [
+          -25,
+          -13
+        ]
+      ],
+      "validation": [
+        [
+          -41,
+          19
+        ],
+        [
+          -39,
+          1
+        ],
+        [
+          -23,
+          1
+        ],
+        [
+          -21,
+          19
+        ]
+      ],
+      "test": [
+        [
+          -51,
+          171
+        ],
+        [
+          -47,
+          99
+        ],
+        [
+          -43,
+          43
+        ],
+        [
+          -19,
+          43
+        ],
+        [
+          -15,
+          99
+        ],
+        [
+          -11,
+          171
+        ]
+      ],
+      "coefficients": {
+        "a": 0.5,
+        "b": 31,
+        "c": 449.5
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 2,
+      "accepted": true,
+      "invariant": 0,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "alias",
+      "seed": 3,
+      "scale": 5,
+      "shift": -20,
+      "expectedInvariant": null,
+      "training": [
+        [
+          -35,
+          25
+        ],
+        [
+          -30,
+          0
+        ],
+        [
+          -25,
+          -15
+        ],
+        [
+          -20,
+          -20
+        ],
+        [
+          -15,
+          -15
+        ],
+        [
+          -10,
+          0
+        ],
+        [
+          -5,
+          25
+        ]
+      ],
+      "validation": [
+        [
+          -45,
+          105
+        ],
+        [
+          -40,
+          60
+        ],
+        [
+          0,
+          60
+        ],
+        [
+          5,
+          105
+        ]
+      ],
+      "test": [
+        [
+          -70,
+          485
+        ],
+        [
+          -60,
+          305
+        ],
+        [
+          -50,
+          165
+        ],
+        [
+          10,
+          165
+        ],
+        [
+          20,
+          305
+        ],
+        [
+          30,
+          485
+        ]
+      ],
+      "coefficients": {
+        "a": 0.2,
+        "b": 8,
+        "c": 60
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 5,
+      "accepted": true,
+      "invariant": 0,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "alias",
+      "seed": 4,
+      "scale": -7,
+      "shift": -9,
+      "expectedInvariant": null,
+      "training": [
+        [
+          12,
+          -72
+        ],
+        [
+          5,
+          -37
+        ],
+        [
+          -2,
+          -16
+        ],
+        [
+          -9,
+          -9
+        ],
+        [
+          -16,
+          -16
+        ],
+        [
+          -23,
+          -37
+        ],
+        [
+          -30,
+          -72
+        ]
+      ],
+      "validation": [
+        [
+          26,
+          -184
+        ],
+        [
+          19,
+          -121
+        ],
+        [
+          -37,
+          -121
+        ],
+        [
+          -44,
+          -184
+        ]
+      ],
+      "test": [
+        [
+          61,
+          -716
+        ],
+        [
+          47,
+          -464
+        ],
+        [
+          33,
+          -268
+        ],
+        [
+          -51,
+          -268
+        ],
+        [
+          -65,
+          -464
+        ],
+        [
+          -79,
+          -716
+        ]
+      ],
+      "coefficients": {
+        "a": -0.14285714285714285,
+        "b": -2.5714285714285716,
+        "c": -20.57142857142857
+      },
+      "trainingError": 1.4210854715202004e-14,
+      "validationError": 1.4210854715202004e-14,
+      "testError": 7.000000000000114,
+      "accepted": true,
+      "invariant": -6.661338147750939e-16,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "alias",
+      "seed": 5,
+      "scale": -3,
+      "shift": 2,
+      "expectedInvariant": null,
+      "training": [
+        [
+          11,
+          -25
+        ],
+        [
+          8,
+          -10
+        ],
+        [
+          5,
+          -1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          -4,
+          -10
+        ],
+        [
+          -7,
+          -25
+        ]
+      ],
+      "validation": [
+        [
+          17,
+          -73
+        ],
+        [
+          14,
+          -46
+        ],
+        [
+          -10,
+          -46
+        ],
+        [
+          -13,
+          -73
+        ]
+      ],
+      "test": [
+        [
+          32,
+          -301
+        ],
+        [
+          26,
+          -193
+        ],
+        [
+          20,
+          -109
+        ],
+        [
+          -16,
+          -109
+        ],
+        [
+          -22,
+          -193
+        ],
+        [
+          -28,
+          -301
+        ]
+      ],
+      "coefficients": {
+        "a": -0.3333333333333333,
+        "b": 1.333333333333333,
+        "c": 0.6666666666666643
+      },
+      "trainingError": 3.552713678800501e-15,
+      "validationError": 7.105427357601002e-15,
+      "testError": 3.000000000000057,
+      "accepted": true,
+      "invariant": 8.326672684688674e-16,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "alias",
+      "seed": 6,
+      "scale": 2,
+      "shift": 13,
+      "expectedInvariant": null,
+      "training": [
+        [
+          7,
+          31
+        ],
+        [
+          9,
+          21
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          17,
+          21
+        ],
+        [
+          19,
+          31
+        ]
+      ],
+      "validation": [
+        [
+          3,
+          63
+        ],
+        [
+          5,
+          45
+        ],
+        [
+          21,
+          45
+        ],
+        [
+          23,
+          63
+        ]
+      ],
+      "test": [
+        [
+          -7,
+          215
+        ],
+        [
+          -3,
+          143
+        ],
+        [
+          1,
+          87
+        ],
+        [
+          25,
+          87
+        ],
+        [
+          29,
+          143
+        ],
+        [
+          33,
+          215
+        ]
+      ],
+      "coefficients": {
+        "a": 0.5,
+        "b": -13,
+        "c": 97.5
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 2,
+      "accepted": true,
+      "invariant": 0,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "alias",
+      "seed": 7,
+      "scale": 5,
+      "shift": 24,
+      "expectedInvariant": null,
+      "training": [
+        [
+          9,
+          69
+        ],
+        [
+          14,
+          44
+        ],
+        [
+          19,
+          29
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          29,
+          29
+        ],
+        [
+          34,
+          44
+        ],
+        [
+          39,
+          69
+        ]
+      ],
+      "validation": [
+        [
+          -1,
+          149
+        ],
+        [
+          4,
+          104
+        ],
+        [
+          44,
+          104
+        ],
+        [
+          49,
+          149
+        ]
+      ],
+      "test": [
+        [
+          -26,
+          529
+        ],
+        [
+          -16,
+          349
+        ],
+        [
+          -6,
+          209
+        ],
+        [
+          54,
+          209
+        ],
+        [
+          64,
+          349
+        ],
+        [
+          74,
+          529
+        ]
+      ],
+      "coefficients": {
+        "a": 0.2,
+        "b": -9.600000000000001,
+        "c": 139.2
+      },
+      "trainingError": 4.263256414560601e-14,
+      "validationError": 5.684341886080802e-14,
+      "testError": 5.000000000000057,
+      "accepted": true,
+      "invariant": -7.105427357601002e-15,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "alias",
+      "seed": 8,
+      "scale": -7,
+      "shift": 35,
+      "expectedInvariant": null,
+      "training": [
+        [
+          56,
+          -28
+        ],
+        [
+          49,
+          7
+        ],
+        [
+          42,
+          28
+        ],
+        [
+          35,
+          35
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          21,
+          7
+        ],
+        [
+          14,
+          -28
+        ]
+      ],
+      "validation": [
+        [
+          70,
+          -140
+        ],
+        [
+          63,
+          -77
+        ],
+        [
+          7,
+          -77
+        ],
+        [
+          0,
+          -140
+        ]
+      ],
+      "test": [
+        [
+          105,
+          -672
+        ],
+        [
+          91,
+          -420
+        ],
+        [
+          77,
+          -224
+        ],
+        [
+          -7,
+          -224
+        ],
+        [
+          -21,
+          -420
+        ],
+        [
+          -35,
+          -672
+        ]
+      ],
+      "coefficients": {
+        "a": -0.14285714285714285,
+        "b": 10,
+        "c": -140
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 7,
+      "accepted": true,
+      "invariant": 0,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "alias",
+      "seed": 9,
+      "scale": -3,
+      "shift": 46,
+      "expectedInvariant": null,
+      "training": [
+        [
+          55,
+          19
+        ],
+        [
+          52,
+          34
+        ],
+        [
+          49,
+          43
+        ],
+        [
+          46,
+          46
+        ],
+        [
+          43,
+          43
+        ],
+        [
+          40,
+          34
+        ],
+        [
+          37,
+          19
+        ]
+      ],
+      "validation": [
+        [
+          61,
+          -29
+        ],
+        [
+          58,
+          -2
+        ],
+        [
+          34,
+          -2
+        ],
+        [
+          31,
+          -29
+        ]
+      ],
+      "test": [
+        [
+          76,
+          -257
+        ],
+        [
+          70,
+          -149
+        ],
+        [
+          64,
+          -65
+        ],
+        [
+          28,
+          -65
+        ],
+        [
+          22,
+          -149
+        ],
+        [
+          16,
+          -257
+        ]
+      ],
+      "coefficients": {
+        "a": -0.3333333333333333,
+        "b": 30.666666666666664,
+        "c": -659.3333333333333
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 3.000000000000057,
+      "accepted": true,
+      "invariant": 0,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "alias",
+      "seed": 10,
+      "scale": 2,
+      "shift": 57,
+      "expectedInvariant": null,
+      "training": [
+        [
+          51,
+          75
+        ],
+        [
+          53,
+          65
+        ],
+        [
+          55,
+          59
+        ],
+        [
+          57,
+          57
+        ],
+        [
+          59,
+          59
+        ],
+        [
+          61,
+          65
+        ],
+        [
+          63,
+          75
+        ]
+      ],
+      "validation": [
+        [
+          47,
+          107
+        ],
+        [
+          49,
+          89
+        ],
+        [
+          65,
+          89
+        ],
+        [
+          67,
+          107
+        ]
+      ],
+      "test": [
+        [
+          37,
+          259
+        ],
+        [
+          41,
+          187
+        ],
+        [
+          45,
+          131
+        ],
+        [
+          69,
+          131
+        ],
+        [
+          73,
+          187
+        ],
+        [
+          77,
+          259
+        ]
+      ],
+      "coefficients": {
+        "a": 0.5,
+        "b": -57,
+        "c": 1681.5
+      },
+      "trainingError": 0,
+      "validationError": 0,
+      "testError": 2,
+      "accepted": true,
+      "invariant": 0,
+      "verified": false,
+      "recovered": false
+    },
+    {
+      "family": "alias",
+      "seed": 11,
+      "scale": 5,
+      "shift": 68,
+      "expectedInvariant": null,
+      "training": [
+        [
+          53,
+          113
+        ],
+        [
+          58,
+          88
+        ],
+        [
+          63,
+          73
+        ],
+        [
+          68,
+          68
+        ],
+        [
+          73,
+          73
+        ],
+        [
+          78,
+          88
+        ],
+        [
+          83,
+          113
+        ]
+      ],
+      "validation": [
+        [
+          43,
+          193
+        ],
+        [
+          48,
+          148
+        ],
+        [
+          88,
+          148
+        ],
+        [
+          93,
+          193
+        ]
+      ],
+      "test": [
+        [
+          18,
+          573
+        ],
+        [
+          28,
+          393
+        ],
+        [
+          38,
+          253
+        ],
+        [
+          98,
+          253
+        ],
+        [
+          108,
+          393
+        ],
+        [
+          118,
+          573
+        ]
+      ],
+      "coefficients": {
+        "a": 0.2,
+        "b": -27.200000000000003,
+        "c": 992.8000000000001
+      },
+      "trainingError": 0,
+      "validationError": 1.1368683772161603e-13,
+      "testError": 5.000000000000114,
+      "accepted": true,
+      "invariant": 0,
+      "verified": false,
+      "recovered": false
+    }
+  ],
+  "summary": [
+    {
+      "family": "q-minus2",
+      "total": 12,
+      "accepted": 12,
+      "verified": 12,
+      "recovered": 12
+    },
+    {
+      "family": "q-zero",
+      "total": 12,
+      "accepted": 12,
+      "verified": 12,
+      "recovered": 12
+    },
+    {
+      "family": "q-plus3",
+      "total": 12,
+      "accepted": 12,
+      "verified": 12,
+      "recovered": 12
+    },
+    {
+      "family": "cubic",
+      "total": 12,
+      "accepted": 0,
+      "verified": 0,
+      "recovered": 0
+    },
+    {
+      "family": "absolute",
+      "total": 12,
+      "accepted": 0,
+      "verified": 0,
+      "recovered": 0
+    },
+    {
+      "family": "alias",
+      "total": 12,
+      "accepted": 12,
+      "verified": 0,
+      "recovered": 0
+    }
+  ],
+  "pairs": {
+    "same": 198,
+    "different": 432,
+    "rawCorrect": 432,
+    "canonicalCorrect": 630,
+    "rawTruePositive": 0,
+    "canonicalTruePositive": 198
+  }
+}

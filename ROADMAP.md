@@ -4,7 +4,7 @@ Keep mathematical, empirical and computational research at approximately 80% of 
 
 1. Extend G01: compare higher-order path signatures, transition models, independent histories, shuffled controls and held-out trajectory families. Preserve Founder DNA as a hypothesis broader than conscious selection.
 2. Extend G02: off-grid and drifting frequencies, noise models, surrogate tests, coupled versus common-driver dynamics.
-3. G03: discover generating equations under unknown observation maps and compare unrelated law families.
+3. G03 executed: quadratic maps under unknown affine coordinates, with cubic, absolute-value and finite-observation alias controls. Extend to unknown nonlinear observation maps, partially observed state, noisy measurements and independently specified laws.
 4. G04: build a recurrence atlas across public scientific, economic and other consented data, avoiding false causal equivalence.
 5. G05: compare learned mathematical abstractions against strong fixed search methods, including out-of-grammar failures and search cost.
 6. G06: investigate independent learning laws and alternative computational substrates.

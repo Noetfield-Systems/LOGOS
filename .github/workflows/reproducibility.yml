@@ -1,0 +1,23 @@
+name: LOGOS reproducibility
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node experiments/test.mjs
+      - name: Validate internal Markdown links
+        run: |
+          python - <<'PY'
+          import pathlib,re
+          for p in pathlib.Path('.').rglob('*.md'):
+              for target in re.findall(r'\]\(([^ )]+)\)',p.read_text()):
+                  if '://' not in target and not target.startswith('#'):
+                      assert (p.parent / target.split('#')[0]).exists(), (str(p),target)
+          print('PASS internal Markdown links')
+          PY
