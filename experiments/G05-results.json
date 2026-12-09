@@ -1,0 +1,918 @@
+{
+  "id": "G05",
+  "grammarCandidates": 462,
+  "generated": 2364,
+  "rows": [
+    {
+      "family": "quadratic",
+      "task": 0,
+      "mode": "fixed",
+      "binding": [
+        1,
+        -1,
+        1,
+        2
+      ],
+      "expression": "(v+(u*u))",
+      "verified": true,
+      "work": 1361
+    },
+    {
+      "family": "quadratic",
+      "task": 0,
+      "mode": "adaptive",
+      "binding": [
+        1,
+        -1,
+        1,
+        2
+      ],
+      "expression": "(v+(u*u))",
+      "verified": true,
+      "work": 1366
+    },
+    {
+      "family": "quadratic",
+      "task": 1,
+      "mode": "fixed",
+      "binding": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "expression": "(v+(u*u))",
+      "verified": true,
+      "work": 1361
+    },
+    {
+      "family": "quadratic",
+      "task": 1,
+      "mode": "adaptive",
+      "binding": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "expression": "(v+(u*u))",
+      "verified": true,
+      "work": 65
+    },
+    {
+      "family": "quadratic",
+      "task": 2,
+      "mode": "fixed",
+      "binding": [
+        3,
+        1,
+        1,
+        0
+      ],
+      "expression": "(v+(u*u))",
+      "verified": true,
+      "work": 1361
+    },
+    {
+      "family": "quadratic",
+      "task": 2,
+      "mode": "adaptive",
+      "binding": [
+        3,
+        1,
+        1,
+        0
+      ],
+      "expression": "(v+(u*u))",
+      "verified": true,
+      "work": 65
+    },
+    {
+      "family": "quadratic",
+      "task": 3,
+      "mode": "fixed",
+      "binding": [
+        4,
+        -1,
+        2,
+        -1
+      ],
+      "expression": "(v+(u*u))",
+      "verified": true,
+      "work": 1361
+    },
+    {
+      "family": "quadratic",
+      "task": 3,
+      "mode": "adaptive",
+      "binding": [
+        4,
+        -1,
+        2,
+        -1
+      ],
+      "expression": "(v+(u*u))",
+      "verified": true,
+      "work": 65
+    },
+    {
+      "family": "quadratic",
+      "task": 4,
+      "mode": "fixed",
+      "binding": [
+        5,
+        0,
+        1,
+        -2
+      ],
+      "expression": "(v+(u*u))",
+      "verified": true,
+      "work": 1361
+    },
+    {
+      "family": "quadratic",
+      "task": 4,
+      "mode": "adaptive",
+      "binding": [
+        5,
+        0,
+        1,
+        -2
+      ],
+      "expression": "(v+(u*u))",
+      "verified": true,
+      "work": 65
+    },
+    {
+      "family": "quadratic",
+      "task": 5,
+      "mode": "fixed",
+      "binding": [
+        6,
+        1,
+        2,
+        -3
+      ],
+      "expression": "(v+(u*u))",
+      "verified": true,
+      "work": 1361
+    },
+    {
+      "family": "quadratic",
+      "task": 5,
+      "mode": "adaptive",
+      "binding": [
+        6,
+        1,
+        2,
+        -3
+      ],
+      "expression": "(v+(u*u))",
+      "verified": true,
+      "work": 65
+    },
+    {
+      "family": "quadratic",
+      "task": 6,
+      "mode": "fixed",
+      "binding": [
+        7,
+        -1,
+        1,
+        -4
+      ],
+      "expression": "(v+(u*u))",
+      "verified": true,
+      "work": 1361
+    },
+    {
+      "family": "quadratic",
+      "task": 6,
+      "mode": "adaptive",
+      "binding": [
+        7,
+        -1,
+        1,
+        -4
+      ],
+      "expression": "(v+(u*u))",
+      "verified": true,
+      "work": 65
+    },
+    {
+      "family": "quadratic",
+      "task": 7,
+      "mode": "fixed",
+      "binding": [
+        8,
+        0,
+        2,
+        -5
+      ],
+      "expression": "(v+(u*u))",
+      "verified": true,
+      "work": 1361
+    },
+    {
+      "family": "quadratic",
+      "task": 7,
+      "mode": "adaptive",
+      "binding": [
+        8,
+        0,
+        2,
+        -5
+      ],
+      "expression": "(v+(u*u))",
+      "verified": true,
+      "work": 65
+    },
+    {
+      "family": "bilinear",
+      "task": 0,
+      "mode": "fixed",
+      "binding": [
+        1,
+        -1,
+        1,
+        2
+      ],
+      "expression": "(u*(v-1))",
+      "verified": true,
+      "work": 1241
+    },
+    {
+      "family": "bilinear",
+      "task": 0,
+      "mode": "adaptive",
+      "binding": [
+        1,
+        -1,
+        1,
+        2
+      ],
+      "expression": "(u*(v-1))",
+      "verified": true,
+      "work": 1246
+    },
+    {
+      "family": "bilinear",
+      "task": 1,
+      "mode": "fixed",
+      "binding": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "expression": "(u*(v-1))",
+      "verified": true,
+      "work": 1241
+    },
+    {
+      "family": "bilinear",
+      "task": 1,
+      "mode": "adaptive",
+      "binding": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "expression": "(u*(v-1))",
+      "verified": true,
+      "work": 65
+    },
+    {
+      "family": "bilinear",
+      "task": 2,
+      "mode": "fixed",
+      "binding": [
+        3,
+        1,
+        1,
+        0
+      ],
+      "expression": "(u*(v-1))",
+      "verified": true,
+      "work": 1241
+    },
+    {
+      "family": "bilinear",
+      "task": 2,
+      "mode": "adaptive",
+      "binding": [
+        3,
+        1,
+        1,
+        0
+      ],
+      "expression": "(u*(v-1))",
+      "verified": true,
+      "work": 65
+    },
+    {
+      "family": "bilinear",
+      "task": 3,
+      "mode": "fixed",
+      "binding": [
+        4,
+        -1,
+        2,
+        -1
+      ],
+      "expression": "(u*(v-1))",
+      "verified": true,
+      "work": 1241
+    },
+    {
+      "family": "bilinear",
+      "task": 3,
+      "mode": "adaptive",
+      "binding": [
+        4,
+        -1,
+        2,
+        -1
+      ],
+      "expression": "(u*(v-1))",
+      "verified": true,
+      "work": 65
+    },
+    {
+      "family": "bilinear",
+      "task": 4,
+      "mode": "fixed",
+      "binding": [
+        5,
+        0,
+        1,
+        -2
+      ],
+      "expression": "(u*(v-1))",
+      "verified": true,
+      "work": 1241
+    },
+    {
+      "family": "bilinear",
+      "task": 4,
+      "mode": "adaptive",
+      "binding": [
+        5,
+        0,
+        1,
+        -2
+      ],
+      "expression": "(u*(v-1))",
+      "verified": true,
+      "work": 65
+    },
+    {
+      "family": "bilinear",
+      "task": 5,
+      "mode": "fixed",
+      "binding": [
+        6,
+        1,
+        2,
+        -3
+      ],
+      "expression": "(u*(v-1))",
+      "verified": true,
+      "work": 1241
+    },
+    {
+      "family": "bilinear",
+      "task": 5,
+      "mode": "adaptive",
+      "binding": [
+        6,
+        1,
+        2,
+        -3
+      ],
+      "expression": "(u*(v-1))",
+      "verified": true,
+      "work": 65
+    },
+    {
+      "family": "bilinear",
+      "task": 6,
+      "mode": "fixed",
+      "binding": [
+        7,
+        -1,
+        1,
+        -4
+      ],
+      "expression": "(u*(v-1))",
+      "verified": true,
+      "work": 1241
+    },
+    {
+      "family": "bilinear",
+      "task": 6,
+      "mode": "adaptive",
+      "binding": [
+        7,
+        -1,
+        1,
+        -4
+      ],
+      "expression": "(u*(v-1))",
+      "verified": true,
+      "work": 65
+    },
+    {
+      "family": "bilinear",
+      "task": 7,
+      "mode": "fixed",
+      "binding": [
+        8,
+        0,
+        2,
+        -5
+      ],
+      "expression": "(u*(v-1))",
+      "verified": true,
+      "work": 1241
+    },
+    {
+      "family": "bilinear",
+      "task": 7,
+      "mode": "adaptive",
+      "binding": [
+        8,
+        0,
+        2,
+        -5
+      ],
+      "expression": "(u*(v-1))",
+      "verified": true,
+      "work": 65
+    },
+    {
+      "family": "cubic",
+      "task": 0,
+      "mode": "fixed",
+      "binding": [
+        1,
+        -1,
+        1,
+        2
+      ],
+      "expression": "(v+(u*(u*u)))",
+      "verified": true,
+      "work": 8407
+    },
+    {
+      "family": "cubic",
+      "task": 0,
+      "mode": "adaptive",
+      "binding": [
+        1,
+        -1,
+        1,
+        2
+      ],
+      "expression": "(v+(u*(u*u)))",
+      "verified": true,
+      "work": 8414
+    },
+    {
+      "family": "cubic",
+      "task": 1,
+      "mode": "fixed",
+      "binding": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "expression": "(v+(u*(u*u)))",
+      "verified": true,
+      "work": 8407
+    },
+    {
+      "family": "cubic",
+      "task": 1,
+      "mode": "adaptive",
+      "binding": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "expression": "(v+(u*(u*u)))",
+      "verified": true,
+      "work": 91
+    },
+    {
+      "family": "cubic",
+      "task": 2,
+      "mode": "fixed",
+      "binding": [
+        3,
+        1,
+        1,
+        0
+      ],
+      "expression": "(v+(u*(u*u)))",
+      "verified": true,
+      "work": 8407
+    },
+    {
+      "family": "cubic",
+      "task": 2,
+      "mode": "adaptive",
+      "binding": [
+        3,
+        1,
+        1,
+        0
+      ],
+      "expression": "(v+(u*(u*u)))",
+      "verified": true,
+      "work": 91
+    },
+    {
+      "family": "cubic",
+      "task": 3,
+      "mode": "fixed",
+      "binding": [
+        4,
+        -1,
+        2,
+        -1
+      ],
+      "expression": "(v+(u*(u*u)))",
+      "verified": true,
+      "work": 8407
+    },
+    {
+      "family": "cubic",
+      "task": 3,
+      "mode": "adaptive",
+      "binding": [
+        4,
+        -1,
+        2,
+        -1
+      ],
+      "expression": "(v+(u*(u*u)))",
+      "verified": true,
+      "work": 91
+    },
+    {
+      "family": "cubic",
+      "task": 4,
+      "mode": "fixed",
+      "binding": [
+        5,
+        0,
+        1,
+        -2
+      ],
+      "expression": "(v+(u*(u*u)))",
+      "verified": true,
+      "work": 8407
+    },
+    {
+      "family": "cubic",
+      "task": 4,
+      "mode": "adaptive",
+      "binding": [
+        5,
+        0,
+        1,
+        -2
+      ],
+      "expression": "(v+(u*(u*u)))",
+      "verified": true,
+      "work": 91
+    },
+    {
+      "family": "cubic",
+      "task": 5,
+      "mode": "fixed",
+      "binding": [
+        6,
+        1,
+        2,
+        -3
+      ],
+      "expression": "(v+(u*(u*u)))",
+      "verified": true,
+      "work": 8407
+    },
+    {
+      "family": "cubic",
+      "task": 5,
+      "mode": "adaptive",
+      "binding": [
+        6,
+        1,
+        2,
+        -3
+      ],
+      "expression": "(v+(u*(u*u)))",
+      "verified": true,
+      "work": 91
+    },
+    {
+      "family": "cubic",
+      "task": 6,
+      "mode": "fixed",
+      "binding": [
+        7,
+        -1,
+        1,
+        -4
+      ],
+      "expression": "(v+(u*(u*u)))",
+      "verified": true,
+      "work": 8407
+    },
+    {
+      "family": "cubic",
+      "task": 6,
+      "mode": "adaptive",
+      "binding": [
+        7,
+        -1,
+        1,
+        -4
+      ],
+      "expression": "(v+(u*(u*u)))",
+      "verified": true,
+      "work": 91
+    },
+    {
+      "family": "cubic",
+      "task": 7,
+      "mode": "fixed",
+      "binding": [
+        8,
+        0,
+        2,
+        -5
+      ],
+      "expression": "(v+(u*(u*u)))",
+      "verified": true,
+      "work": 8407
+    },
+    {
+      "family": "cubic",
+      "task": 7,
+      "mode": "adaptive",
+      "binding": [
+        8,
+        0,
+        2,
+        -5
+      ],
+      "expression": "(v+(u*(u*u)))",
+      "verified": true,
+      "work": 91
+    },
+    {
+      "family": "absolute",
+      "task": 0,
+      "mode": "fixed",
+      "binding": [
+        1,
+        -1,
+        1,
+        2
+      ],
+      "expression": null,
+      "verified": false,
+      "work": 18069
+    },
+    {
+      "family": "absolute",
+      "task": 0,
+      "mode": "adaptive",
+      "binding": [
+        1,
+        -1,
+        1,
+        2
+      ],
+      "expression": null,
+      "verified": false,
+      "work": 18069
+    },
+    {
+      "family": "absolute",
+      "task": 1,
+      "mode": "fixed",
+      "binding": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "expression": null,
+      "verified": false,
+      "work": 18060
+    },
+    {
+      "family": "absolute",
+      "task": 1,
+      "mode": "adaptive",
+      "binding": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "expression": null,
+      "verified": false,
+      "work": 18060
+    },
+    {
+      "family": "absolute",
+      "task": 2,
+      "mode": "fixed",
+      "binding": [
+        3,
+        1,
+        1,
+        0
+      ],
+      "expression": null,
+      "verified": false,
+      "work": 18060
+    },
+    {
+      "family": "absolute",
+      "task": 2,
+      "mode": "adaptive",
+      "binding": [
+        3,
+        1,
+        1,
+        0
+      ],
+      "expression": null,
+      "verified": false,
+      "work": 18060
+    },
+    {
+      "family": "absolute",
+      "task": 3,
+      "mode": "fixed",
+      "binding": [
+        4,
+        -1,
+        2,
+        -1
+      ],
+      "expression": null,
+      "verified": false,
+      "work": 18060
+    },
+    {
+      "family": "absolute",
+      "task": 3,
+      "mode": "adaptive",
+      "binding": [
+        4,
+        -1,
+        2,
+        -1
+      ],
+      "expression": null,
+      "verified": false,
+      "work": 18060
+    },
+    {
+      "family": "absolute",
+      "task": 4,
+      "mode": "fixed",
+      "binding": [
+        5,
+        0,
+        1,
+        -2
+      ],
+      "expression": null,
+      "verified": false,
+      "work": 18060
+    },
+    {
+      "family": "absolute",
+      "task": 4,
+      "mode": "adaptive",
+      "binding": [
+        5,
+        0,
+        1,
+        -2
+      ],
+      "expression": null,
+      "verified": false,
+      "work": 18060
+    },
+    {
+      "family": "absolute",
+      "task": 5,
+      "mode": "fixed",
+      "binding": [
+        6,
+        1,
+        2,
+        -3
+      ],
+      "expression": null,
+      "verified": false,
+      "work": 18060
+    },
+    {
+      "family": "absolute",
+      "task": 5,
+      "mode": "adaptive",
+      "binding": [
+        6,
+        1,
+        2,
+        -3
+      ],
+      "expression": null,
+      "verified": false,
+      "work": 18060
+    },
+    {
+      "family": "absolute",
+      "task": 6,
+      "mode": "fixed",
+      "binding": [
+        7,
+        -1,
+        1,
+        -4
+      ],
+      "expression": null,
+      "verified": false,
+      "work": 18060
+    },
+    {
+      "family": "absolute",
+      "task": 6,
+      "mode": "adaptive",
+      "binding": [
+        7,
+        -1,
+        1,
+        -4
+      ],
+      "expression": null,
+      "verified": false,
+      "work": 18060
+    },
+    {
+      "family": "absolute",
+      "task": 7,
+      "mode": "fixed",
+      "binding": [
+        8,
+        0,
+        2,
+        -5
+      ],
+      "expression": null,
+      "verified": false,
+      "work": 18060
+    },
+    {
+      "family": "absolute",
+      "task": 7,
+      "mode": "adaptive",
+      "binding": [
+        8,
+        0,
+        2,
+        -5
+      ],
+      "expression": null,
+      "verified": false,
+      "work": 18060
+    }
+  ],
+  "summary": [
+    {
+      "mode": "fixed",
+      "total": 32,
+      "solved": 24,
+      "work": 232561
+    },
+    {
+      "mode": "adaptive",
+      "total": 32,
+      "solved": 24,
+      "work": 157062
+    }
+  ],
+  "limitations": "Supplied affine bindings, grouped curricula and fixed grammar; candidate generation shared by both methods and separately counted, not charged to per-task AST work. No random-retention or mixed curricula yet; this is abstraction reuse, not free-form algorithm invention."
+}

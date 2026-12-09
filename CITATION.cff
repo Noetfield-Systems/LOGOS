@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite the specific commit and individual original sources. Founder-originated concepts are documented in PROVENANCE.md."
+title: "LOGOS: The Mathematical Architecture of Reality"
+authors:
+  - name: "LOGOS contributors"
+type: software
+repository-code: "https://github.com/Noetfield-Systems/LOGOS"
+url: "https://github.com/Noetfield-Systems/LOGOS"
+keywords:
+  - mathematical reality
+  - law discovery
+  - frequency analysis
+  - generative signatures
+  - information theory
+

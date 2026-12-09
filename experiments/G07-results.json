@@ -1,0 +1,90 @@
+{
+  "id": "G07",
+  "rows": [
+    {
+      "model": "xor",
+      "noise": 0,
+      "Ix": 0,
+      "Iy": 0,
+      "Ixy": 1
+    },
+    {
+      "model": "xor",
+      "noise": 0.1,
+      "Ix": 0,
+      "Iy": 0,
+      "Ixy": 0.5310044064107189
+    },
+    {
+      "model": "xor",
+      "noise": 0.25,
+      "Ix": 0,
+      "Iy": 0,
+      "Ixy": 0.18872187554086717
+    },
+    {
+      "model": "xor",
+      "noise": 0.5,
+      "Ix": 0,
+      "Iy": 0,
+      "Ixy": 0
+    },
+    {
+      "model": "copy",
+      "noise": 0,
+      "Ix": 1,
+      "Iy": 0,
+      "Ixy": 1
+    },
+    {
+      "model": "copy",
+      "noise": 0.1,
+      "Ix": 0.5310044064107189,
+      "Iy": 0,
+      "Ixy": 0.5310044064107189
+    },
+    {
+      "model": "copy",
+      "noise": 0.25,
+      "Ix": 0.18872187554086717,
+      "Iy": 0,
+      "Ixy": 0.18872187554086717
+    },
+    {
+      "model": "copy",
+      "noise": 0.5,
+      "Ix": 0,
+      "Iy": 0,
+      "Ixy": 0
+    },
+    {
+      "model": "independent",
+      "noise": 0,
+      "Ix": 0,
+      "Iy": 0,
+      "Ixy": 0
+    },
+    {
+      "model": "independent",
+      "noise": 0.1,
+      "Ix": 0,
+      "Iy": 0,
+      "Ixy": 0
+    },
+    {
+      "model": "independent",
+      "noise": 0.25,
+      "Ix": 0,
+      "Iy": 0,
+      "Ixy": 0
+    },
+    {
+      "model": "independent",
+      "noise": 0.5,
+      "Ix": 0,
+      "Iy": 0,
+      "Ixy": 0
+    }
+  ],
+  "limitations": "Exact finite probability enumeration; no physical channel discovery, semantic information or cosmic intelligence inferred. This is joint access versus marginal access, not a new information theorem."
+}

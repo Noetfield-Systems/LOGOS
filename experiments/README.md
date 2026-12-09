@@ -28,3 +28,19 @@ Both studies are bounded demonstrations, not evidence for a universal generative
 Among 36 true quadratic instances there are 630 derived pair comparisons (198 same-class, 432 different-class). Raw coefficient equality correctly identifies 0/198 same-class pairs; canonical invariant equality identifies 198/198, and correctly separates all different-class pairs. These pairs are not independent trials. The exact quadratic family is supplied by the researcher; the unknown coefficients and invariant are recovered. This is ordinary affine normalization, not a novel mathematical theorem or recovery of arbitrary hidden physical laws. The alias controls fit all available training and validation transitions but fail extrapolation; finite observations alone cannot certify the global law. No noisy, nonlinear observation-map, real-world or cross-domain transfer benchmark has been run.
 
 [Source](G03.mjs) · [Raw results](G03-results.json) · [Research note](../research/10-generative-equivalence.md). Run `node experiments/G03.mjs` or `node experiments/test.mjs` to reproduce all three experiments.
+
+
+## G04 — Exploratory recurrence atlas (executed)
+64 annual sunspot observations 1945–2008 and 64 quarterly US unemployment observations 1993Q4–2009Q3 (historical statsmodels snapshots); also first differences of unemployment. Compare standardized recurrence and maximum autocorrelation over lags 5–20 against 199 point shuffles per series. Results: sunspots: peak lag 10, max autocorrelation 0.789, shuffle p=0.005; unemployment: peak lag 5, max autocorrelation 0.170, shuffle p=0.745; unemploymentDifference: peak lag 5, max autocorrelation 0.169, shuffle p=0.83. Different sampling units; no common causal law established. Shuffling is a weak null because it destroys serial dependence. [Data](G04-data.json) · [results](G04-results.json).
+
+## G05 — Parameterized operator reuse (executed)
+Enumerated 462 retained expressions from 2364 generated candidates. Four grouped families, eight tasks per family, two methods. fixed: 24/32, AST evaluation work 232561; adaptive: 24/32, AST evaluation work 157062. Affine bindings are given; grouped curricula favor reuse. Absolute-value family remains a negative control. Shared generation cost recorded separately; not a measured runtime advantage. [Results](G05-results.json).
+
+## G06 — Update-rule selection (executed)
+24 candidate update rules, 192 training episodes, 320 held-out evaluation episodes. Selected {"eta":0.8,"norm":0,"decay":0}. Compare against fixed SGD in eight scale/drift conditions; retain every loss including degradation. This is rule selection, not invention or a new intelligence; strong tuned SGD and more task families remain necessary. [Results](G06-results.json).
+
+## G07 — Relational information access (executed)
+Exact mutual information for XOR, copied bit and independent target at four binary noise levels. XOR at zero noise: single channels each 0 bits, jointly 1 bit; at 50% noise all zero. Negative and redundancy controls retained. This is information theory, not evidence for an external informational entity. [Results](G07-results.json).
+
+Source: [G04–G07](G04-G07.mjs). Reproduce all seven via `node experiments/test.mjs`. These new runs were executed in a JavaScript research environment; no native hardware, independent replication or energy measurements claimed.
+

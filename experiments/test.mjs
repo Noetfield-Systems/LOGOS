@@ -3,3 +3,6 @@ const saved=async id=>JSON.parse(await readFile(new URL('./'+id+'-results.json',
 const original=JSON.parse(execFileSync(process.execPath,['experiments/run.mjs'],{encoding:'utf8'}));
 for(const id of ['G01','G02'])assert.deepEqual(original[id],await saved(id),id+' reproduction');
 const r=g03();assert.deepEqual(r,await saved('G03'));assert.equal(r.rows.length,72);assert.deepEqual(r.summary.map(x=>x.recovered),[12,12,12,0,0,0]);assert.deepEqual(r.summary.map(x=>x.accepted),[12,12,12,0,0,12]);assert.deepEqual(r.summary.map(x=>x.verified),[12,12,12,0,0,0]);assert.equal(r.pairs.canonicalCorrect,r.pairs.same+r.pairs.different);console.log('PASS G01/G02/G03 full raw reproduction; 72 G03 cases and 630 derived pair comparisons; alias failures retained');
+
+const {run}=await import('./G04-G07.mjs');const newer=run();for(const [id,output] of Object.entries(newer)){const prior=await saved(id);function compare(a,b){if(typeof a==='number'&&typeof b==='number'){assert.ok(Math.abs(a-b)<=1e-10*Math.max(1,Math.abs(b)),id+' numeric mismatch');return}if(a&&b&&typeof a==='object'&&typeof b==='object'){assert.deepEqual(Object.keys(a),Object.keys(b));for(const k of Object.keys(a))compare(a[k],b[k]);return}assert.deepEqual(a,b)}compare(output,prior)}console.log('PASS G04–G07 raw reproduction (numeric tolerance 1e-10)');
+
