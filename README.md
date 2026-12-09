@@ -53,3 +53,12 @@ Observe → identify candidate structure → formulate → derive computational 
 Preserve surprising observations, alternative explanations and negative results. Distinguish mathematical equivalence, statistical association, physical coupling, philosophical interpretation and empirical findings. A discovery can be useful without explaining all reality.
 
 **Status:** initial research corpus; December 2026. Public visibility is not a declaration that all hypotheses are validated.
+
+## Research continuation
+
+[Generative equivalence](research/10-generative-equivalence.md) and [G03](experiments/README.md) extend the laboratory from pattern recognition to canonical law recovery. Reproduce G01–G03 with `node experiments/test.mjs`. All synthetic outcomes and failures are retained. The mathematical, computational and philosophical streams remain independent.
+
+
+## Research record
+[Provenance and founder-originated concepts](PROVENANCE.md) · [How to cite](CITATION.cff) · [Comparative research](research/11-comparative-research.md). [G04–G07](experiments/README.md) add a preliminary historical recurrence atlas, parameterized operator reuse, update-rule selection and exact relational information access. Existing G01–G03 remain unchanged. These are bounded research demonstrations, not claims of universal laws or an independent foundation model.
+

@@ -51,6 +51,16 @@
       "id": "09",
       "title": "God, cosmos and fundamental order",
       "file": "research/09-fundamental-order.md"
+    },
+    {
+      "id": "10",
+      "title": "Generative equivalence",
+      "file": "research/10-generative-equivalence.md"
+    },
+    {
+      "id": "11",
+      "title": "Distinct contributions and related methods",
+      "file": "research/11-comparative-research.md"
     }
   ],
   "publications": [
@@ -80,6 +90,31 @@
       "id": "G03",
       "status": "executed",
       "data": "experiments/G03-results.json"
+    },
+    {
+      "id": "G04",
+      "status": "executed",
+      "data": "experiments/G04-results.json"
+    },
+    {
+      "id": "G05",
+      "status": "executed",
+      "data": "experiments/G05-results.json"
+    },
+    {
+      "id": "G06",
+      "status": "executed",
+      "data": "experiments/G06-results.json"
+    },
+    {
+      "id": "G06b",
+      "status": "executed",
+      "data": "experiments/G06b-results.json"
+    },
+    {
+      "id": "G07",
+      "status": "executed",
+      "data": "experiments/G07-results.json"
     }
   ]
 }

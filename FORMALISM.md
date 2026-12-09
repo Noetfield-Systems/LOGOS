@@ -24,3 +24,7 @@ For a specified task distribution and resource budget B, define D(A,B) as the ta
 
 ## 7. Competing explanations
 Report the observed relationship, candidate law, scope, uncertainties and alternative generators. A model may predict accurately without identifying a unique underlying mechanism. Negative and inconclusive findings remain part of the record.
+
+## 8. Canonical law recovery
+
+For the restricted class of real quadratic maps f(y)=ay²+by+c with a≠0, the affine change z=ay+b/2 gives z'=z²+C, with C=ac+b/2−b²/4. Thus C classifies these maps up to invertible affine conjugacy. A fitted C is evidence about the fitted model, not an unrestricted identification of the unknown generator. G03 tests this distinction with exact synthetic transitions and alias controls. See [generative equivalence](research/10-generative-equivalence.md).

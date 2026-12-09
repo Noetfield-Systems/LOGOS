@@ -34,7 +34,7 @@ The stronger conjecture of an intrinsically intelligent informational reality be
 
 Discovering a useful representation can reduce search cost or enable a previously inaccessible operation. SINDy illustrates sparse inference of governing equations; symbolic synthesis and library learning explore reusable operators. An algorithm may also be an instrument for discovery of further algorithms.
 
-A law-discovery result should report its domain, parameters, alternative generators, validation and total discovery cost. A finite observation sequence does not in general identify a unique law. Our G03 exact demonstration makes this limitation explicit while also illustrating a genuine structural correspondence.
+A law-discovery result should report its domain, parameters, alternative generators, validation and total discovery cost. A finite observation sequence does not in general identify a unique law. The existing G03 canonical-law recovery experiment illustrates both structural correspondence and ambiguity: 36 transformed quadratic maps recover their invariant, while 12 alias controls pass training and validation but fail extrapolation.
 
 ## The strongest objections
 

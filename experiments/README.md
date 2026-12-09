@@ -14,6 +14,38 @@ Exact integer-bin sinusoidal mixtures (256 samples) and a fixed 32-bin search. B
 
 Both studies are bounded demonstrations, not evidence for a universal generative signature, anomalous transmission or physical intelligence. No energy, runtime advantage or commercial value is claimed. See [roadmap](../ROADMAP.md) for further work.
 
-## G03 — Structural equivalence versus finite-sample ambiguity (executed)
+## G03 — Same law, different coordinates (executed)
 
-The polynomial f(x)=x²+1 is transformed by h(x)=ax+b for three specified affine maps. All 33 exact conjugacy checks agree. Separately g(x)=f(x)+∏(x−z), for z in {−2,−1,0,1,2}, agrees with f at all five observed inputs but differs at all six other tested inputs. This establishes an explicit counterexample to unique inference from finite observations, not a discovery of a universal law. The transforms and alternative polynomial were supplied by the researcher, not learned. [Source](g03.mjs) · [Raw results](G03-results.json). Run `node experiments/g03.mjs`.
+72 synthetic map instances: three quadratic conjugacy classes and three controls, each with twelve affine coordinate changes. Fit a quadratic from three observed transitions and test on separate training, validation and extrapolation inputs. For a fitted map f(y)=ay²+by+c, a≠0, normalize using z=ay+b/2. The resulting map is z' = z² + C, with C=ac+b/2−b²/4. C is invariant under invertible real affine coordinate changes.
+
+- q-minus2: 12/12 selected after validation, 12/12 pass held-out tests, 12/12 recover the expected quadratic invariant.
+- q-zero: 12/12 selected after validation, 12/12 pass held-out tests, 12/12 recover the expected quadratic invariant.
+- q-plus3: 12/12 selected after validation, 12/12 pass held-out tests, 12/12 recover the expected quadratic invariant.
+- cubic: 0/12 selected after validation, 0/12 pass held-out tests, 0/12 recover the expected quadratic invariant.
+- absolute: 0/12 selected after validation, 0/12 pass held-out tests, 0/12 recover the expected quadratic invariant.
+- alias: 12/12 selected after validation, 0/12 pass held-out tests, 0/12 recover the expected quadratic invariant.
+
+Among 36 true quadratic instances there are 630 derived pair comparisons (198 same-class, 432 different-class). Raw coefficient equality correctly identifies 0/198 same-class pairs; canonical invariant equality identifies 198/198, and correctly separates all different-class pairs. These pairs are not independent trials. The exact quadratic family is supplied by the researcher; the unknown coefficients and invariant are recovered. This is ordinary affine normalization, not a novel mathematical theorem or recovery of arbitrary hidden physical laws. The alias controls fit all available training and validation transitions but fail extrapolation; finite observations alone cannot certify the global law. No noisy, nonlinear observation-map, real-world or cross-domain transfer benchmark has been run.
+
+[Source](G03.mjs) · [Raw results](G03-results.json) · [Research note](../research/10-generative-equivalence.md). Run `node experiments/G03.mjs` or `node experiments/test.mjs` to reproduce all three experiments.
+
+
+## G04 — Exploratory recurrence atlas (executed)
+64 annual sunspot observations 1945–2008 and 64 quarterly US unemployment observations 1993Q4–2009Q3 (historical statsmodels snapshots); also first differences of unemployment. Compare standardized recurrence and maximum autocorrelation over lags 5–20 against 199 point shuffles per series. Results: sunspots: peak lag 10, max autocorrelation 0.789, shuffle p=0.005; unemployment: peak lag 5, max autocorrelation 0.170, shuffle p=0.745; unemploymentDifference: peak lag 5, max autocorrelation 0.169, shuffle p=0.83. Different sampling units; no common causal law established. Shuffling is a weak null because it destroys serial dependence. [Data](G04-data.json) · [results](G04-results.json).
+
+## G05 — Parameterized operator reuse (executed)
+Enumerated 462 retained expressions from 2364 generated candidates. Four grouped families, eight tasks per family, two methods. fixed: 24/32, AST evaluation work 232561; adaptive: 24/32, AST evaluation work 157062. Affine bindings are given; grouped curricula favor reuse. Absolute-value family remains a negative control. Shared generation cost recorded separately; not a measured runtime advantage. [Results](G05-results.json).
+
+## G06 — Update-rule selection (executed)
+24 candidate update rules, 192 training episodes, 320 held-out evaluation episodes. Selected {"eta":0.8,"norm":0,"decay":0}. Compare against fixed SGD in eight scale/drift conditions; retain every loss including degradation. This is rule selection, not invention or a new intelligence; strong tuned SGD and more task families remain necessary. [Results](G06-results.json).
+
+## G07 — Relational information access (executed)
+Exact mutual information for XOR, copied bit and independent target at four binary noise levels. XOR at zero noise: single channels each 0 bits, jointly 1 bit; at 50% noise all zero. Negative and redundancy controls retained. This is information theory, not evidence for an external informational entity. [Results](G07-results.json).
+
+Source: [G04–G07](G04-G07.mjs). Reproduce all seven via `node experiments/test.mjs`. These new runs were executed in a JavaScript research environment; no native hardware, independent replication or energy measurements claimed.
+
+
+
+## G06b — Robust rule selection (post-hoc follow-up, executed)
+G06's high-scale failures motivated minimax selection across six scale/drift conditions using new training seeds and normalized squared error. Compare selected {"eta":0.8,"norm":1,"decay":0.05} to tuned plain SGD {"eta":0.2,"norm":0,"decay":0} and G06's original rule. 1152 selection episodes and 600 evaluation episodes. Robust selection had lower mean loss than tuned SGD in 10/10 evaluation conditions. Retain all raw results, including unfavorable outcomes. This is a post-hoc study on new synthetic episodes, not an independent preregistered validation. [Code](G06b.mjs) · [Results](G06b-results.json).
+

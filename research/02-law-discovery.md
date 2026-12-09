@@ -9,3 +9,6 @@ A candidate law may generate an algorithm for simulation, forecasting, compressi
 Applications include physical simulation, process optimization, data engineering and financial research. Economic usefulness requires domain-specific evidence; a synthetic result does not establish financial alpha.
 
 Initial direction: compare known-grammar equation discovery with learned reusable primitives, then examine out-of-grammar failures and independently changing learning laws.
+
+
+The first controlled law-normalization experiment is [G03 — Generative equivalence](10-generative-equivalence.md). It separates coordinate-dependent coefficients from affine-conjugacy invariants and retains cases indistinguishable on the available observations.
