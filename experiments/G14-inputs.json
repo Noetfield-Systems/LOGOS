@@ -1,0 +1,37 @@
+{
+  "source": "https://github.com/EpistasisLab/pmlb",
+  "commit": "7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68",
+  "protocol": "512/512/2048 random disjoint rows, seeds 202–204, common grammar; no ground-truth formulas supplied to solver",
+  "datasets": [
+    {
+      "id": "feynman_I_12_1",
+      "sha256": "9e1ec477e8af8356c3b731f8815f19b57bb404bd7c1629a2020bc9d90b0c028a",
+      "url": "https://media.githubusercontent.com/media/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/feynman_I_12_1/feynman_I_12_1.tsv.gz"
+    },
+    {
+      "id": "feynman_I_29_4",
+      "sha256": "e16f03ac7b43eaed3f92a56c21a3a9b72bb35565cb304dc92d9f3a10941962da",
+      "url": "https://media.githubusercontent.com/media/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/feynman_I_29_4/feynman_I_29_4.tsv.gz"
+    },
+    {
+      "id": "feynman_I_6_2a",
+      "sha256": "e6e54e08033d029d973fc68f3239a52e85d871b6beb720127fa1dc8e72da90d6",
+      "url": "https://media.githubusercontent.com/media/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/feynman_I_6_2a/feynman_I_6_2a.tsv.gz"
+    },
+    {
+      "id": "feynman_I_18_4",
+      "sha256": "a857a458b0621f46b60f326d5760f7d3d39d6ba1fe87db1a7f1114bdfeb99862",
+      "url": "https://media.githubusercontent.com/media/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/feynman_I_18_4/feynman_I_18_4.tsv.gz"
+    },
+    {
+      "id": "feynman_I_8_14",
+      "sha256": "3a159a1d1624773ccf0bc3aa1d3b242f40a6ebcf42e6af7eb331be11d182b15d",
+      "url": "https://media.githubusercontent.com/media/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/feynman_I_8_14/feynman_I_8_14.tsv.gz"
+    },
+    {
+      "id": "feynman_I_9_18",
+      "sha256": "840eff365b01eacb770f1e78f97bc889611362bd3bbf835f344a2792973c985a",
+      "url": "https://media.githubusercontent.com/media/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/feynman_I_9_18/feynman_I_9_18.tsv.gz"
+    }
+  ]
+}

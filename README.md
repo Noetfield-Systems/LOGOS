@@ -79,3 +79,7 @@ Preserve surprising observations, alternative explanations and negative results.
 
 [Real-data atlas G13](experiments/G13-method.md).
 
+
+
+[External PMLB benchmark G14](experiments/G14-method.md) · [Founder DNA prospective recorder](observatory/README.md) · [Mathematical ontology comparison](research/12-mathematical-theology.md).
+

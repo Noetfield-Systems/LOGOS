@@ -1,0 +1,24 @@
+name: G14 external PMLB benchmark
+on:
+  push:
+    branches: [main]
+    paths: ['experiments/G14*','.github/workflows/external-benchmark.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r experiments/G14-requirements.txt
+      - run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python experiments/G14-pmlb.py G14-results.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: G14-results
+          path: G14-results.json
+
