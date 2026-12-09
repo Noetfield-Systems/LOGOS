@@ -87,3 +87,7 @@ Preserve surprising observations, alternative explanations and negative results.
 
 [G15 Geometry and counterexample engine](experiments/G15-method.md).
 
+
+
+[Research corpus releases](https://github.com/Noetfield-Systems/LOGOS/releases) · [G14 archived execution](experiments/G14-ci-summary.json).
+

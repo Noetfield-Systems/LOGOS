@@ -4,7 +4,7 @@ title: "LOGOS: The Mathematical Architecture of Reality"
 authors:
   - name: "LOGOS contributors"
 type: software
-version: "0.1.0"
+version: "0.2.0"
 date-released: "2026-12-08"
 repository-code: "https://github.com/Noetfield-Systems/LOGOS"
 url: "https://github.com/Noetfield-Systems/LOGOS"
@@ -14,5 +14,6 @@ keywords:
   - frequency analysis
   - generative signatures
   - information theory
+
 
 
