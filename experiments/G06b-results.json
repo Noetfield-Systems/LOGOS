@@ -1,0 +1,4679 @@
+{
+  "id": "G06b",
+  "train": [
+    {
+      "rule": {
+        "eta": 0.8,
+        "norm": 1,
+        "decay": 0.05
+      },
+      "losses": [
+        0.5367337371200351,
+        0.8382416882298787,
+        0.07047510074762386,
+        0.2424338583425777,
+        0.03598985652401101,
+        0.1826971160440466
+      ],
+      "worst": 0.8382416882298787
+    },
+    {
+      "rule": {
+        "eta": 0.8,
+        "norm": 1,
+        "decay": 0
+      },
+      "losses": [
+        0.28303439578206935,
+        0.9829868693420715,
+        0.04493724254432216,
+        0.252298422839531,
+        0.0232125790322545,
+        0.18964292193938298
+      ],
+      "worst": 0.9829868693420715
+    },
+    {
+      "rule": {
+        "eta": 0.4,
+        "norm": 1,
+        "decay": 0.05
+      },
+      "losses": [
+        0.8614211459162292,
+        1.0750764215587905,
+        0.1628553583930531,
+        0.40128907841595196,
+        0.09319454783453619,
+        0.28812191136778054
+      ],
+      "worst": 1.0750764215587905
+    },
+    {
+      "rule": {
+        "eta": 0.2,
+        "norm": 0,
+        "decay": 0.05
+      },
+      "losses": [
+        1.106434436895675,
+        1.2054397879887366,
+        0.11681594301893995,
+        0.3216096542294433,
+        0.06070799923034504,
+        0.7783632593808468
+      ],
+      "worst": 1.2054397879887366
+    },
+    {
+      "rule": {
+        "eta": 0.2,
+        "norm": 1,
+        "decay": 0.05
+      },
+      "losses": [
+        1.1572424955986427,
+        1.229283925252077,
+        0.3520701828827532,
+        0.6552127427245596,
+        0.22190685649500794,
+        0.49192781057203117
+      ],
+      "worst": 1.229283925252077
+    },
+    {
+      "rule": {
+        "eta": 0.4,
+        "norm": 1,
+        "decay": 0
+      },
+      "losses": [
+        0.5297668886456173,
+        1.24548322799484,
+        0.08742662098980142,
+        0.43237925455597676,
+        0.05218412029049555,
+        0.30268033787945764
+      ],
+      "worst": 1.24548322799484
+    },
+    {
+      "rule": {
+        "eta": 0.1,
+        "norm": 0,
+        "decay": 0.05
+      },
+      "losses": [
+        1.3337111339664902,
+        1.3029537282718289,
+        0.24488449888392194,
+        0.5171509071617082,
+        0.06266696016502347,
+        0.23524105667841924
+      ],
+      "worst": 1.3337111339664902
+    },
+    {
+      "rule": {
+        "eta": 0.2,
+        "norm": 0,
+        "decay": 0
+      },
+      "losses": [
+        0.7955207847631448,
+        1.3453684882042747,
+        0.07461925433169046,
+        0.3398547937534435,
+        0.04872942409238294,
+        0.8375982902787658
+      ],
+      "worst": 1.3453684882042747
+    },
+    {
+      "rule": {
+        "eta": 0.2,
+        "norm": 1,
+        "decay": 0
+      },
+      "losses": [
+        0.8589690841274388,
+        1.359536098019503,
+        0.17322142125318057,
+        0.7505988464442146,
+        0.10861429381100471,
+        0.54359544494955
+      ],
+      "worst": 1.359536098019503
+    },
+    {
+      "rule": {
+        "eta": 0.1,
+        "norm": 1,
+        "decay": 0.05
+      },
+      "losses": [
+        1.3669297364441262,
+        1.3159287237078277,
+        0.6474630893246778,
+        0.9318172982380128,
+        0.46063353373529464,
+        0.7718115665103518
+      ],
+      "worst": 1.3669297364441262
+    },
+    {
+      "rule": {
+        "eta": 0.1,
+        "norm": 0,
+        "decay": 0
+      },
+      "losses": [
+        1.10960210723609,
+        1.3905768076799327,
+        0.13318246247330456,
+        0.5744196931421492,
+        0.048104705954117255,
+        0.24817869588207853
+      ],
+      "worst": 1.3905768076799327
+    },
+    {
+      "rule": {
+        "eta": 0.1,
+        "norm": 1,
+        "decay": 0
+      },
+      "losses": [
+        1.1606885134661065,
+        1.3949457888770758,
+        0.346195895885341,
+        1.0989587537484513,
+        0.2238248632087782,
+        0.904032422016903
+      ],
+      "worst": 1.3949457888770758
+    },
+    {
+      "rule": {
+        "eta": 0.05,
+        "norm": 0,
+        "decay": 0
+      },
+      "losses": [
+        1.338558680382304,
+        1.4032917538182519,
+        0.25168202764971465,
+        0.9185083824975202,
+        0.07461925433169046,
+        0.3398547937534435
+      ],
+      "worst": 1.4032917538182519
+    },
+    {
+      "rule": {
+        "eta": 0.05,
+        "norm": 1,
+        "decay": 0
+      },
+      "losses": [
+        1.3714000206885344,
+        1.404650014395075,
+        0.6366688268245513,
+        1.306745154862723,
+        0.44758456754040277,
+        1.2103998643701834
+      ],
+      "worst": 1.404650014395075
+    },
+    {
+      "rule": {
+        "eta": 0.05,
+        "norm": 0,
+        "decay": 0.05
+      },
+      "losses": [
+        1.4745081009182242,
+        1.3548025720196972,
+        0.4807112515437495,
+        0.7864333566734286,
+        0.11681594301893995,
+        0.3216096542294433
+      ],
+      "worst": 1.4745081009182242
+    },
+    {
+      "rule": {
+        "eta": 0.025,
+        "norm": 0,
+        "decay": 0
+      },
+      "losses": [
+        1.4782181544338742,
+        1.40686993095821,
+        0.475010808489974,
+        1.2074249142665279,
+        0.13318246247330456,
+        0.5744196931421492
+      ],
+      "worst": 1.4782181544338742
+    },
+    {
+      "rule": {
+        "eta": 0.05,
+        "norm": 1,
+        "decay": 0.05
+      },
+      "losses": [
+        1.4936372161748235,
+        1.3615455672099677,
+        0.975714270316012,
+        1.141545754551872,
+        0.7845289228997702,
+        1.029793311659934
+      ],
+      "worst": 1.4936372161748235
+    },
+    {
+      "rule": {
+        "eta": 0.025,
+        "norm": 1,
+        "decay": 0
+      },
+      "losses": [
+        1.496895035159916,
+        1.4073381771276412,
+        0.9723928805572402,
+        1.3818554220634853,
+        0.7737537446085182,
+        1.3529156755171923
+      ],
+      "worst": 1.496895035159916
+    },
+    {
+      "rule": {
+        "eta": 0.025,
+        "norm": 0,
+        "decay": 0.05
+      },
+      "losses": [
+        1.5532883478089659,
+        1.3814684468596456,
+        0.7988491804290684,
+        1.0356834198589986,
+        0.24488449888392194,
+        0.5171509071617082
+      ],
+      "worst": 1.5532883478089659
+    },
+    {
+      "rule": {
+        "eta": 0.025,
+        "norm": 1,
+        "decay": 0.05
+      },
+      "losses": [
+        1.5635721195329757,
+        1.3849021811789395,
+        1.2444068221838849,
+        1.2681422666152362,
+        1.0978276576952193,
+        1.2036454609033307
+      ],
+      "worst": 1.5635721195329757
+    },
+    {
+      "rule": {
+        "eta": 0.4,
+        "norm": 0,
+        "decay": 0
+      },
+      "losses": [
+        0.475010808489974,
+        1.2074249142665279,
+        0.048104705954117255,
+        0.24817869588207853,
+        702155383.4600494,
+        12992767173.877682
+      ],
+      "worst": 12992767173.877682
+    },
+    {
+      "rule": {
+        "eta": 0.4,
+        "norm": 0,
+        "decay": 0.05
+      },
+      "losses": [
+        0.7988491804290684,
+        1.0356834198589986,
+        0.06266696016502347,
+        0.23524105667841924,
+        11269216399.433126,
+        53323290939.40242
+      ],
+      "worst": 53323290939.40242
+    },
+    {
+      "rule": {
+        "eta": 0.8,
+        "norm": 0,
+        "decay": 0.05
+      },
+      "losses": [
+        0.4807112515437495,
+        0.7864333566734286,
+        0.06070799923034504,
+        0.7783632593808468,
+        4.642964194872781e+36,
+        4.6429716475590645e+36
+      ],
+      "worst": 4.6429716475590645e+36
+    },
+    {
+      "rule": {
+        "eta": 0.8,
+        "norm": 0,
+        "decay": 0
+      },
+      "losses": [
+        0.25168202764971465,
+        0.9185083824975202,
+        0.04872942409238294,
+        0.8375982902787658,
+        2.1091485293663943e+37,
+        2.1091528344148105e+37
+      ],
+      "worst": 2.1091528344148105e+37
+    }
+  ],
+  "robust": {
+    "eta": 0.8,
+    "norm": 1,
+    "decay": 0.05
+  },
+  "sgd": {
+    "eta": 0.2,
+    "norm": 0,
+    "decay": 0
+  },
+  "original": {
+    "eta": 0.8,
+    "norm": 0,
+    "decay": 0
+  },
+  "rows": [
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 301,
+      "mode": "robust",
+      "loss": 1.0914252857076825
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 301,
+      "mode": "tunedSGD",
+      "loss": 1.264548117153213
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 301,
+      "mode": "original",
+      "loss": 0.7821663949117524
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 302,
+      "mode": "robust",
+      "loss": 1.2091843550245722
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 302,
+      "mode": "tunedSGD",
+      "loss": 1.4248200272950349
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 302,
+      "mode": "original",
+      "loss": 0.906038564847889
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 303,
+      "mode": "robust",
+      "loss": 0.9879954162403373
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 303,
+      "mode": "tunedSGD",
+      "loss": 1.2103156357406017
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 303,
+      "mode": "original",
+      "loss": 0.6919396895298395
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 304,
+      "mode": "robust",
+      "loss": 1.3574919554041165
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 304,
+      "mode": "tunedSGD",
+      "loss": 1.6650030829690659
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 304,
+      "mode": "original",
+      "loss": 0.8817195459956487
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 305,
+      "mode": "robust",
+      "loss": 1.2997739815344806
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 305,
+      "mode": "tunedSGD",
+      "loss": 1.5292808119437242
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 305,
+      "mode": "original",
+      "loss": 0.9385759761962995
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 306,
+      "mode": "robust",
+      "loss": 0.9948350944590516
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 306,
+      "mode": "tunedSGD",
+      "loss": 1.203864723752602
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 306,
+      "mode": "original",
+      "loss": 0.6924790672557383
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 307,
+      "mode": "robust",
+      "loss": 1.3144004397725544
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 307,
+      "mode": "tunedSGD",
+      "loss": 1.6314875868608243
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 307,
+      "mode": "original",
+      "loss": 0.8765463772958475
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 308,
+      "mode": "robust",
+      "loss": 1.4313856877369953
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 308,
+      "mode": "tunedSGD",
+      "loss": 1.7149605434582458
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 308,
+      "mode": "original",
+      "loss": 0.9894565140259728
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 309,
+      "mode": "robust",
+      "loss": 0.8920549352484657
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 309,
+      "mode": "tunedSGD",
+      "loss": 1.0584312816027244
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 309,
+      "mode": "original",
+      "loss": 0.6519688574753796
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 310,
+      "mode": "robust",
+      "loss": 1.2072582851422364
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 310,
+      "mode": "tunedSGD",
+      "loss": 1.4618750827977072
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 310,
+      "mode": "original",
+      "loss": 0.8399825905131002
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 311,
+      "mode": "robust",
+      "loss": 1.2938789661828165
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 311,
+      "mode": "tunedSGD",
+      "loss": 1.5405843149085092
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 311,
+      "mode": "original",
+      "loss": 0.9424980601421724
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 312,
+      "mode": "robust",
+      "loss": 0.8866793572964755
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 312,
+      "mode": "tunedSGD",
+      "loss": 1.0457182201552677
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 312,
+      "mode": "original",
+      "loss": 0.6468253310076209
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 313,
+      "mode": "robust",
+      "loss": 0.9330908370104727
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 313,
+      "mode": "tunedSGD",
+      "loss": 1.0676371210215276
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 313,
+      "mode": "original",
+      "loss": 0.7129415825762101
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 314,
+      "mode": "robust",
+      "loss": 1.1748923671464009
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 314,
+      "mode": "tunedSGD",
+      "loss": 1.4063935946900405
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 314,
+      "mode": "original",
+      "loss": 0.8958900891174505
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 315,
+      "mode": "robust",
+      "loss": 0.9636390645422556
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 315,
+      "mode": "tunedSGD",
+      "loss": 1.1526198303397848
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 315,
+      "mode": "original",
+      "loss": 0.677066220848247
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 316,
+      "mode": "robust",
+      "loss": 1.2498803468979451
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 316,
+      "mode": "tunedSGD",
+      "loss": 1.552923512957068
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 316,
+      "mode": "original",
+      "loss": 0.8581421077712218
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 317,
+      "mode": "robust",
+      "loss": 1.4738871932195343
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 317,
+      "mode": "tunedSGD",
+      "loss": 1.7975275173727374
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 317,
+      "mode": "original",
+      "loss": 1.0108440201363853
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 318,
+      "mode": "robust",
+      "loss": 0.8592869306349029
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 318,
+      "mode": "tunedSGD",
+      "loss": 0.997112561181233
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 318,
+      "mode": "original",
+      "loss": 0.6318503832647455
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 319,
+      "mode": "robust",
+      "loss": 1.1434987942157984
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 319,
+      "mode": "tunedSGD",
+      "loss": 1.3698349414556747
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 319,
+      "mode": "original",
+      "loss": 0.812460502264344
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 320,
+      "mode": "robust",
+      "loss": 1.248264850502967
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 320,
+      "mode": "tunedSGD",
+      "loss": 1.4550075661244424
+    },
+    {
+      "scale": 0.25,
+      "drift": false,
+      "seed": 320,
+      "mode": "original",
+      "loss": 0.9148156678575345
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 301,
+      "mode": "robust",
+      "loss": 1.1165302555333811
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 301,
+      "mode": "tunedSGD",
+      "loss": 1.2783810086448497
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 301,
+      "mode": "original",
+      "loss": 1.2536231912660392
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 302,
+      "mode": "robust",
+      "loss": 1.066698473073948
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 302,
+      "mode": "tunedSGD",
+      "loss": 1.186198696102801
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 302,
+      "mode": "original",
+      "loss": 1.1715012844416541
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 303,
+      "mode": "robust",
+      "loss": 1.3052232126271133
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 303,
+      "mode": "tunedSGD",
+      "loss": 1.5119429746789255
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 303,
+      "mode": "original",
+      "loss": 1.4518098830473383
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 304,
+      "mode": "robust",
+      "loss": 1.4560200963599772
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 304,
+      "mode": "tunedSGD",
+      "loss": 1.7871067393357025
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 304,
+      "mode": "original",
+      "loss": 1.6919699273457576
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 305,
+      "mode": "robust",
+      "loss": 1.1864616458511714
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 305,
+      "mode": "tunedSGD",
+      "loss": 1.3449229732490664
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 305,
+      "mode": "original",
+      "loss": 1.312116687165873
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 306,
+      "mode": "robust",
+      "loss": 1.2852342517205932
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 306,
+      "mode": "tunedSGD",
+      "loss": 1.4978434789392128
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 306,
+      "mode": "original",
+      "loss": 1.4517428745622354
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 307,
+      "mode": "robust",
+      "loss": 1.5077262673004554
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 307,
+      "mode": "tunedSGD",
+      "loss": 1.7844328782660979
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 307,
+      "mode": "original",
+      "loss": 1.698499002576705
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 308,
+      "mode": "robust",
+      "loss": 1.29872915416011
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 308,
+      "mode": "tunedSGD",
+      "loss": 1.5258250876735904
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 308,
+      "mode": "original",
+      "loss": 1.4754656218619462
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 309,
+      "mode": "robust",
+      "loss": 1.112666461874356
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 309,
+      "mode": "tunedSGD",
+      "loss": 1.272684614779972
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 309,
+      "mode": "original",
+      "loss": 1.2227062419084191
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 310,
+      "mode": "robust",
+      "loss": 1.3003663447334484
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 310,
+      "mode": "tunedSGD",
+      "loss": 1.5477677415007474
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 310,
+      "mode": "original",
+      "loss": 1.4979323629992782
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 311,
+      "mode": "robust",
+      "loss": 1.0408662994972024
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 311,
+      "mode": "tunedSGD",
+      "loss": 1.199749060539995
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 311,
+      "mode": "original",
+      "loss": 1.1656683296735826
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 312,
+      "mode": "robust",
+      "loss": 1.101175714878199
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 312,
+      "mode": "tunedSGD",
+      "loss": 1.2428621957417407
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 312,
+      "mode": "original",
+      "loss": 1.1687654696525893
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 313,
+      "mode": "robust",
+      "loss": 0.9492158305870114
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 313,
+      "mode": "tunedSGD",
+      "loss": 1.0584709422906995
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 313,
+      "mode": "original",
+      "loss": 1.0448575543820415
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 314,
+      "mode": "robust",
+      "loss": 1.084917734520308
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 314,
+      "mode": "tunedSGD",
+      "loss": 1.1894973137757696
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 314,
+      "mode": "original",
+      "loss": 1.168127939752401
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 315,
+      "mode": "robust",
+      "loss": 1.2133657781179694
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 315,
+      "mode": "tunedSGD",
+      "loss": 1.4208635917751231
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 315,
+      "mode": "original",
+      "loss": 1.3679592612208582
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 316,
+      "mode": "robust",
+      "loss": 1.4144456654525646
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 316,
+      "mode": "tunedSGD",
+      "loss": 1.646886572109591
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 316,
+      "mode": "original",
+      "loss": 1.5801697792960823
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 317,
+      "mode": "robust",
+      "loss": 1.3926723914809818
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 317,
+      "mode": "tunedSGD",
+      "loss": 1.6153629783954921
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 317,
+      "mode": "original",
+      "loss": 1.5564292884494435
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 318,
+      "mode": "robust",
+      "loss": 1.0254440858899216
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 318,
+      "mode": "tunedSGD",
+      "loss": 1.1758252224433952
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 318,
+      "mode": "original",
+      "loss": 1.1170545710919644
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 319,
+      "mode": "robust",
+      "loss": 1.2205546973407997
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 319,
+      "mode": "tunedSGD",
+      "loss": 1.4075622971976662
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 319,
+      "mode": "original",
+      "loss": 1.3688667662705742
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 320,
+      "mode": "robust",
+      "loss": 1.1254796907730382
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 320,
+      "mode": "tunedSGD",
+      "loss": 1.3035446032701103
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "seed": 320,
+      "mode": "original",
+      "loss": 1.2622839148799407
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 301,
+      "mode": "robust",
+      "loss": 0.19440769947237546
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 301,
+      "mode": "tunedSGD",
+      "loss": 0.2577525283609398
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 301,
+      "mode": "original",
+      "loss": 0.08015995175065128
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 302,
+      "mode": "robust",
+      "loss": 0.20814011935474966
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 302,
+      "mode": "tunedSGD",
+      "loss": 0.30339318018871764
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 302,
+      "mode": "original",
+      "loss": 0.08401326549198411
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 303,
+      "mode": "robust",
+      "loss": 0.1371535700923982
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 303,
+      "mode": "tunedSGD",
+      "loss": 0.21098502559615895
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 303,
+      "mode": "original",
+      "loss": 0.058594699188937206
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 304,
+      "mode": "robust",
+      "loss": 0.18662751548190706
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 304,
+      "mode": "tunedSGD",
+      "loss": 0.26036896047560587
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 304,
+      "mode": "original",
+      "loss": 0.07937719690467933
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 305,
+      "mode": "robust",
+      "loss": 0.23304367855862723
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 305,
+      "mode": "tunedSGD",
+      "loss": 0.30729947655187007
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 305,
+      "mode": "original",
+      "loss": 0.10057363223934507
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 306,
+      "mode": "robust",
+      "loss": 0.16867580709933738
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 306,
+      "mode": "tunedSGD",
+      "loss": 0.21614995848744217
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 306,
+      "mode": "original",
+      "loss": 0.07340390557643507
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 307,
+      "mode": "robust",
+      "loss": 0.19212117613290322
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 307,
+      "mode": "tunedSGD",
+      "loss": 0.2613881952130012
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 307,
+      "mode": "original",
+      "loss": 0.08041887732038998
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 308,
+      "mode": "robust",
+      "loss": 0.20943022229520905
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 308,
+      "mode": "tunedSGD",
+      "loss": 0.3048155190810041
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 308,
+      "mode": "original",
+      "loss": 0.08753666956542724
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 309,
+      "mode": "robust",
+      "loss": 0.15027714886544277
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 309,
+      "mode": "tunedSGD",
+      "loss": 0.21309000594579963
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 309,
+      "mode": "original",
+      "loss": 0.06050390912828488
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 310,
+      "mode": "robust",
+      "loss": 0.19439073760167122
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 310,
+      "mode": "tunedSGD",
+      "loss": 0.2606504328578299
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 310,
+      "mode": "original",
+      "loss": 0.08015716463950018
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 311,
+      "mode": "robust",
+      "loss": 0.20859807173145992
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 311,
+      "mode": "tunedSGD",
+      "loss": 0.3029117301907779
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 311,
+      "mode": "original",
+      "loss": 0.08301226036676504
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 312,
+      "mode": "robust",
+      "loss": 0.1477370351984532
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 312,
+      "mode": "tunedSGD",
+      "loss": 0.2101505273261105
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 312,
+      "mode": "original",
+      "loss": 0.05917554802005722
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 313,
+      "mode": "robust",
+      "loss": 0.18142403662791426
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 313,
+      "mode": "tunedSGD",
+      "loss": 0.254805897002706
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 313,
+      "mode": "original",
+      "loss": 0.07524498319889263
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 314,
+      "mode": "robust",
+      "loss": 0.18627204387568752
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 314,
+      "mode": "tunedSGD",
+      "loss": 0.29786525246412
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 314,
+      "mode": "original",
+      "loss": 0.08074298932473584
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 315,
+      "mode": "robust",
+      "loss": 0.1460053801427923
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 315,
+      "mode": "tunedSGD",
+      "loss": 0.20994850914926844
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 315,
+      "mode": "original",
+      "loss": 0.05987494623258275
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 316,
+      "mode": "robust",
+      "loss": 0.1861361741909343
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 316,
+      "mode": "tunedSGD",
+      "loss": 0.2585177342952366
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 316,
+      "mode": "original",
+      "loss": 0.0839065287050658
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 317,
+      "mode": "robust",
+      "loss": 0.23553377610632423
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 317,
+      "mode": "tunedSGD",
+      "loss": 0.3092412359071331
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 317,
+      "mode": "original",
+      "loss": 0.10521161588923557
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 318,
+      "mode": "robust",
+      "loss": 0.16377821387545466
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 318,
+      "mode": "tunedSGD",
+      "loss": 0.2120418506781698
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 318,
+      "mode": "original",
+      "loss": 0.06430352163227131
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 319,
+      "mode": "robust",
+      "loss": 0.17687226192146369
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 319,
+      "mode": "tunedSGD",
+      "loss": 0.2568009845740328
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 319,
+      "mode": "original",
+      "loss": 0.07621871329913865
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 320,
+      "mode": "robust",
+      "loss": 0.21879832735039215
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 320,
+      "mode": "tunedSGD",
+      "loss": 0.30561765859092527
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "seed": 320,
+      "mode": "original",
+      "loss": 0.09188716088556864
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 301,
+      "mode": "robust",
+      "loss": 0.3929166798954394
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 301,
+      "mode": "tunedSGD",
+      "loss": 0.908341078120746
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 301,
+      "mode": "original",
+      "loss": 0.323526257123178
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 302,
+      "mode": "robust",
+      "loss": 0.44105544218417775
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 302,
+      "mode": "tunedSGD",
+      "loss": 0.8976783755057299
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 302,
+      "mode": "original",
+      "loss": 0.37549160486403144
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 303,
+      "mode": "robust",
+      "loss": 0.4276365534177552
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 303,
+      "mode": "tunedSGD",
+      "loss": 0.9366049220673882
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 303,
+      "mode": "original",
+      "loss": 0.3267022157215087
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 304,
+      "mode": "robust",
+      "loss": 0.39950373778148124
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 304,
+      "mode": "tunedSGD",
+      "loss": 1.0069306842671966
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 304,
+      "mode": "original",
+      "loss": 0.3213387811372562
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 305,
+      "mode": "robust",
+      "loss": 0.5137001115431531
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 305,
+      "mode": "tunedSGD",
+      "loss": 0.9611820634878692
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 305,
+      "mode": "original",
+      "loss": 0.41330951638169755
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 306,
+      "mode": "robust",
+      "loss": 0.40911874948984756
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 306,
+      "mode": "tunedSGD",
+      "loss": 0.9594765567749967
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 306,
+      "mode": "original",
+      "loss": 0.3330568884546859
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 307,
+      "mode": "robust",
+      "loss": 0.5029856198883106
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 307,
+      "mode": "tunedSGD",
+      "loss": 1.0404466018297223
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 307,
+      "mode": "original",
+      "loss": 0.35965353170672054
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 308,
+      "mode": "robust",
+      "loss": 0.4032902721974914
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 308,
+      "mode": "tunedSGD",
+      "loss": 0.989613730934215
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 308,
+      "mode": "original",
+      "loss": 0.3351237659139163
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 309,
+      "mode": "robust",
+      "loss": 0.3609487143863675
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 309,
+      "mode": "tunedSGD",
+      "loss": 0.8483672322213297
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 309,
+      "mode": "original",
+      "loss": 0.2980673864659058
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 310,
+      "mode": "robust",
+      "loss": 0.3972124216800873
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 310,
+      "mode": "tunedSGD",
+      "loss": 0.9963220375301464
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 310,
+      "mode": "original",
+      "loss": 0.3238384527507376
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 311,
+      "mode": "robust",
+      "loss": 0.3448713780901741
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 311,
+      "mode": "tunedSGD",
+      "loss": 0.8489896080393003
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 311,
+      "mode": "original",
+      "loss": 0.3195912188999765
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 312,
+      "mode": "robust",
+      "loss": 0.4267853448483866
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 312,
+      "mode": "tunedSGD",
+      "loss": 0.805240737148588
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 312,
+      "mode": "original",
+      "loss": 0.3347180029816083
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 313,
+      "mode": "robust",
+      "loss": 0.38225106089107563
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 313,
+      "mode": "tunedSGD",
+      "loss": 0.8366605113591367
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 313,
+      "mode": "original",
+      "loss": 0.33573132827996083
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 314,
+      "mode": "robust",
+      "loss": 0.49557481894055483
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 314,
+      "mode": "tunedSGD",
+      "loss": 0.893200842291021
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 314,
+      "mode": "original",
+      "loss": 0.4051063436725174
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 315,
+      "mode": "robust",
+      "loss": 0.36660188543201494
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 315,
+      "mode": "tunedSGD",
+      "loss": 0.9010808590384299
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 315,
+      "mode": "original",
+      "loss": 0.2942021865256919
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 316,
+      "mode": "robust",
+      "loss": 0.4831663032912388
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 316,
+      "mode": "tunedSGD",
+      "loss": 1.0043885631983611
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 316,
+      "mode": "original",
+      "loss": 0.3584103402613117
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 317,
+      "mode": "robust",
+      "loss": 0.49207447831889684
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 317,
+      "mode": "tunedSGD",
+      "loss": 1.0205302005205708
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 317,
+      "mode": "original",
+      "loss": 0.3901588393514288
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 318,
+      "mode": "robust",
+      "loss": 0.3986580921221984
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 318,
+      "mode": "tunedSGD",
+      "loss": 0.7922054262196575
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 318,
+      "mode": "original",
+      "loss": 0.34160243004543817
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 319,
+      "mode": "robust",
+      "loss": 0.3953169294168001
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 319,
+      "mode": "tunedSGD",
+      "loss": 0.9386292856021967
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 319,
+      "mode": "original",
+      "loss": 0.3155217706412123
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 320,
+      "mode": "robust",
+      "loss": 0.3899418307473851
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 320,
+      "mode": "tunedSGD",
+      "loss": 0.9385519961378747
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "seed": 320,
+      "mode": "original",
+      "loss": 0.3388454113051329
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 301,
+      "mode": "robust",
+      "loss": 0.047163555203106756
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 301,
+      "mode": "tunedSGD",
+      "loss": 0.055683461498052526
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 301,
+      "mode": "original",
+      "loss": 371.45736485927796
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 302,
+      "mode": "robust",
+      "loss": 0.042285570237341134
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 302,
+      "mode": "tunedSGD",
+      "loss": 0.04309236222717777
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 302,
+      "mode": "original",
+      "loss": 0.9942000431136095
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 303,
+      "mode": "robust",
+      "loss": 0.03104148796496689
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 303,
+      "mode": "tunedSGD",
+      "loss": 0.02912916532895412
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 303,
+      "mode": "original",
+      "loss": 5678726002945.19
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 304,
+      "mode": "robust",
+      "loss": 0.047885295350188505
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 304,
+      "mode": "tunedSGD",
+      "loss": 0.04362981581636581
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 304,
+      "mode": "original",
+      "loss": 31266651968201580000
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 305,
+      "mode": "robust",
+      "loss": 0.06714169976031129
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 305,
+      "mode": "tunedSGD",
+      "loss": 0.08516339538652314
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 305,
+      "mode": "original",
+      "loss": 518.8605815607881
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 306,
+      "mode": "robust",
+      "loss": 0.05174153309053816
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 306,
+      "mode": "tunedSGD",
+      "loss": 0.07377292587619375
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 306,
+      "mode": "original",
+      "loss": 21884556730.213284
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 307,
+      "mode": "robust",
+      "loss": 0.0527914778947426
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 307,
+      "mode": "tunedSGD",
+      "loss": 0.047456707963821315
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 307,
+      "mode": "original",
+      "loss": 41091454503066.01
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 308,
+      "mode": "robust",
+      "loss": 0.046807810615882926
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 308,
+      "mode": "tunedSGD",
+      "loss": 0.044585334679442826
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 308,
+      "mode": "original",
+      "loss": 62992.99521240797
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 309,
+      "mode": "robust",
+      "loss": 0.03080367512526898
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 309,
+      "mode": "tunedSGD",
+      "loss": 0.033026648391304175
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 309,
+      "mode": "original",
+      "loss": 0.010243521609830705
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 310,
+      "mode": "robust",
+      "loss": 0.04978067611836241
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 310,
+      "mode": "tunedSGD",
+      "loss": 0.0557097398670627
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 310,
+      "mode": "original",
+      "loss": 5547573990742839
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 311,
+      "mode": "robust",
+      "loss": 0.048102987080641216
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 311,
+      "mode": "tunedSGD",
+      "loss": 0.04186172507538579
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 311,
+      "mode": "original",
+      "loss": 90261399.94848981
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 312,
+      "mode": "robust",
+      "loss": 0.03115267957860522
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 312,
+      "mode": "tunedSGD",
+      "loss": 0.029801312164881324
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 312,
+      "mode": "original",
+      "loss": 33830.403073720234
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 313,
+      "mode": "robust",
+      "loss": 0.03650470147509462
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 313,
+      "mode": "tunedSGD",
+      "loss": 0.03991261024478883
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 313,
+      "mode": "original",
+      "loss": 0.6492367635681424
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 314,
+      "mode": "robust",
+      "loss": 0.04120489548233999
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 314,
+      "mode": "tunedSGD",
+      "loss": 0.04153122097930338
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 314,
+      "mode": "original",
+      "loss": 0.034141741474929724
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 315,
+      "mode": "robust",
+      "loss": 0.037683710656032876
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 315,
+      "mode": "tunedSGD",
+      "loss": 0.035447391302672625
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 315,
+      "mode": "original",
+      "loss": 42.18681889577007
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 316,
+      "mode": "robust",
+      "loss": 0.056914457270800495
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 316,
+      "mode": "tunedSGD",
+      "loss": 0.06837116873772348
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 316,
+      "mode": "original",
+      "loss": 8547098080053453
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 317,
+      "mode": "robust",
+      "loss": 0.07379505295810214
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 317,
+      "mode": "tunedSGD",
+      "loss": 0.09906061510698226
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 317,
+      "mode": "original",
+      "loss": 57146621936188.22
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 318,
+      "mode": "robust",
+      "loss": 0.043070886610429175
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 318,
+      "mode": "tunedSGD",
+      "loss": 0.03991425148690734
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 318,
+      "mode": "original",
+      "loss": 0.1654033928722451
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 319,
+      "mode": "robust",
+      "loss": 0.04103261237928092
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 319,
+      "mode": "tunedSGD",
+      "loss": 0.03807821128947519
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 319,
+      "mode": "original",
+      "loss": 1546763543080.5098
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 320,
+      "mode": "robust",
+      "loss": 0.04544029937820062
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 320,
+      "mode": "tunedSGD",
+      "loss": 0.05654134760796097
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "seed": 320,
+      "mode": "original",
+      "loss": 10.018466501584879
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 301,
+      "mode": "robust",
+      "loss": 0.13191990427300065
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 301,
+      "mode": "tunedSGD",
+      "loss": 0.1782969616139005
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 301,
+      "mode": "original",
+      "loss": 322.4827326706779
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 302,
+      "mode": "robust",
+      "loss": 0.1465182268330389
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 302,
+      "mode": "tunedSGD",
+      "loss": 0.2950415895680778
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 302,
+      "mode": "original",
+      "loss": 10.337228560557516
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 303,
+      "mode": "robust",
+      "loss": 0.20333842876871838
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 303,
+      "mode": "tunedSGD",
+      "loss": 0.20081217431183332
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 303,
+      "mode": "original",
+      "loss": 5342148134543.581
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 304,
+      "mode": "robust",
+      "loss": 0.14611173186358395
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 304,
+      "mode": "tunedSGD",
+      "loss": 0.18036954273986994
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 304,
+      "mode": "original",
+      "loss": 31268246118844817000
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 305,
+      "mode": "robust",
+      "loss": 0.3416380916044186
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 305,
+      "mode": "tunedSGD",
+      "loss": 0.4381979210912933
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 305,
+      "mode": "original",
+      "loss": 121.74887152340045
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 306,
+      "mode": "robust",
+      "loss": 0.10122724291390905
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 306,
+      "mode": "tunedSGD",
+      "loss": 0.22013743926349277
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 306,
+      "mode": "original",
+      "loss": 21888983557.398964
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 307,
+      "mode": "robust",
+      "loss": 0.26445877370649584
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 307,
+      "mode": "tunedSGD",
+      "loss": 0.26335069920048226
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 307,
+      "mode": "original",
+      "loss": 41160601689006.02
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 308,
+      "mode": "robust",
+      "loss": 0.11838594423291075
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 308,
+      "mode": "tunedSGD",
+      "loss": 0.19088683171413245
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 308,
+      "mode": "original",
+      "loss": 58834.87892423576
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 309,
+      "mode": "robust",
+      "loss": 0.1400212631093738
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 309,
+      "mode": "tunedSGD",
+      "loss": 0.1615316073071484
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 309,
+      "mode": "original",
+      "loss": 13215.515931992673
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 310,
+      "mode": "robust",
+      "loss": 0.14518204033877136
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 310,
+      "mode": "tunedSGD",
+      "loss": 0.18015560325765848
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 310,
+      "mode": "original",
+      "loss": 5547585203695122
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 311,
+      "mode": "robust",
+      "loss": 0.09472598100420603
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 311,
+      "mode": "tunedSGD",
+      "loss": 0.16309910179011872
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 311,
+      "mode": "original",
+      "loss": 185958065.91042727
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 312,
+      "mode": "robust",
+      "loss": 0.22404547103731642
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 312,
+      "mode": "tunedSGD",
+      "loss": 0.22732988908484963
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 312,
+      "mode": "original",
+      "loss": 784448.8632285041
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 313,
+      "mode": "robust",
+      "loss": 0.1034307774437599
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 313,
+      "mode": "tunedSGD",
+      "loss": 0.2102816713956095
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 313,
+      "mode": "original",
+      "loss": 5.626101623240472
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 314,
+      "mode": "robust",
+      "loss": 0.33205731019947066
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 314,
+      "mode": "tunedSGD",
+      "loss": 0.4384297433581337
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 314,
+      "mode": "original",
+      "loss": 14908.191276988604
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 315,
+      "mode": "robust",
+      "loss": 0.1224266638995901
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 315,
+      "mode": "tunedSGD",
+      "loss": 0.1568979883059655
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 315,
+      "mode": "original",
+      "loss": 3152.081120649421
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 316,
+      "mode": "robust",
+      "loss": 0.23910280122074656
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 316,
+      "mode": "tunedSGD",
+      "loss": 0.2512534375843019
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 316,
+      "mode": "original",
+      "loss": 8545988185030979
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 317,
+      "mode": "robust",
+      "loss": 0.1841786568331904
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 317,
+      "mode": "tunedSGD",
+      "loss": 0.33256016883861783
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 317,
+      "mode": "original",
+      "loss": 57273947823500.38
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 318,
+      "mode": "robust",
+      "loss": 0.15619994560015887
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 318,
+      "mode": "tunedSGD",
+      "loss": 0.2152214542617457
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 318,
+      "mode": "original",
+      "loss": 2285.896866679744
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 319,
+      "mode": "robust",
+      "loss": 0.15562765564691072
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 319,
+      "mode": "tunedSGD",
+      "loss": 0.17037597400278642
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 319,
+      "mode": "original",
+      "loss": 1546785856722.084
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 320,
+      "mode": "robust",
+      "loss": 0.10865162548556377
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 320,
+      "mode": "tunedSGD",
+      "loss": 0.18978100295212194
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "seed": 320,
+      "mode": "original",
+      "loss": 9.70806870829058
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 301,
+      "mode": "robust",
+      "loss": 0.026029322975734084
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 301,
+      "mode": "tunedSGD",
+      "loss": 1.3343380102529812
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 301,
+      "mode": "original",
+      "loss": 1.562993926178459e+34
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 302,
+      "mode": "robust",
+      "loss": 0.02685890065585671
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 302,
+      "mode": "tunedSGD",
+      "loss": 0.02102166436386007
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 302,
+      "mode": "original",
+      "loss": 1.6843851963235354e+39
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 303,
+      "mode": "robust",
+      "loss": 0.020651896350676643
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 303,
+      "mode": "tunedSGD",
+      "loss": 0.014787697843408124
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 303,
+      "mode": "original",
+      "loss": 4.268529036610551e+50
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 304,
+      "mode": "robust",
+      "loss": 0.029825607963698767
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 304,
+      "mode": "tunedSGD",
+      "loss": 3450.7840310290867
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 304,
+      "mode": "original",
+      "loss": 5.864763416252081e+64
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 305,
+      "mode": "robust",
+      "loss": 0.03947366111751317
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 305,
+      "mode": "tunedSGD",
+      "loss": 1.1400554009667625
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 305,
+      "mode": "original",
+      "loss": 3.0581421949674455e+43
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 306,
+      "mode": "robust",
+      "loss": 0.03093002572657834
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 306,
+      "mode": "tunedSGD",
+      "loss": 9.751796424525697
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 306,
+      "mode": "original",
+      "loss": 1.0579845786975746e+49
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 307,
+      "mode": "robust",
+      "loss": 0.033096659498485906
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 307,
+      "mode": "tunedSGD",
+      "loss": 40499.83228218791
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 307,
+      "mode": "original",
+      "loss": 3.116508504295508e+58
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 308,
+      "mode": "robust",
+      "loss": 0.030016456858839014
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 308,
+      "mode": "tunedSGD",
+      "loss": 0.03841743196221171
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 308,
+      "mode": "original",
+      "loss": 1.594104813743156e+52
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 309,
+      "mode": "robust",
+      "loss": 0.019302575660853052
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 309,
+      "mode": "tunedSGD",
+      "loss": 0.012135891349478907
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 309,
+      "mode": "original",
+      "loss": 4.411230935994715e+40
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 310,
+      "mode": "robust",
+      "loss": 0.029086637314365858
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 310,
+      "mode": "tunedSGD",
+      "loss": 11044055.149673218
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 310,
+      "mode": "original",
+      "loss": 1.0925500613152923e+46
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 311,
+      "mode": "robust",
+      "loss": 0.030513450323874057
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 311,
+      "mode": "tunedSGD",
+      "loss": 0.02577186988670713
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 311,
+      "mode": "original",
+      "loss": 3.0543366110983323e+38
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 312,
+      "mode": "robust",
+      "loss": 0.019100526919034903
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 312,
+      "mode": "tunedSGD",
+      "loss": 0.25802276043986294
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 312,
+      "mode": "original",
+      "loss": 3.680767700090903e+38
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 313,
+      "mode": "robust",
+      "loss": 0.021314004970883992
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 313,
+      "mode": "tunedSGD",
+      "loss": 0.022070408946450876
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 313,
+      "mode": "original",
+      "loss": 2.825980855014383e+33
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 314,
+      "mode": "robust",
+      "loss": 0.02617559646491736
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 314,
+      "mode": "tunedSGD",
+      "loss": 0.023226423143163352
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 314,
+      "mode": "original",
+      "loss": 8.559692329788553e+43
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 315,
+      "mode": "robust",
+      "loss": 0.023680172278107564
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 315,
+      "mode": "tunedSGD",
+      "loss": 0.034462024657258734
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 315,
+      "mode": "original",
+      "loss": 1.134714788295708e+51
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 316,
+      "mode": "robust",
+      "loss": 0.03450635433261815
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 316,
+      "mode": "tunedSGD",
+      "loss": 18.971629635615773
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 316,
+      "mode": "original",
+      "loss": 2.36306425007114e+60
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 317,
+      "mode": "robust",
+      "loss": 0.043820948218866417
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 317,
+      "mode": "tunedSGD",
+      "loss": 5.436930673598451
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 317,
+      "mode": "original",
+      "loss": 7.746509431873156e+44
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 318,
+      "mode": "robust",
+      "loss": 0.025929028309082815
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 318,
+      "mode": "tunedSGD",
+      "loss": 0.04980734099284939
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 318,
+      "mode": "original",
+      "loss": 1.5828318036143051e+32
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 319,
+      "mode": "robust",
+      "loss": 0.026322769288942723
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 319,
+      "mode": "tunedSGD",
+      "loss": 23.049099254715337
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 319,
+      "mode": "original",
+      "loss": 6.645374113407125e+53
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 320,
+      "mode": "robust",
+      "loss": 0.026281766586504926
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 320,
+      "mode": "tunedSGD",
+      "loss": 0.02498010307924199
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "seed": 320,
+      "mode": "original",
+      "loss": 1.199118330678938e+37
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 301,
+      "mode": "robust",
+      "loss": 0.1022230396521869
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 301,
+      "mode": "tunedSGD",
+      "loss": 1.4219700264827395
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 301,
+      "mode": "original",
+      "loss": 1.5629939267220182e+34
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 302,
+      "mode": "robust",
+      "loss": 0.09473119635804142
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 302,
+      "mode": "tunedSGD",
+      "loss": 0.16624235057421047
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 302,
+      "mode": "original",
+      "loss": 1.6843852048362545e+39
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 303,
+      "mode": "robust",
+      "loss": 0.18371798441728043
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 303,
+      "mode": "tunedSGD",
+      "loss": 108.00575924065666
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 303,
+      "mode": "original",
+      "loss": 4.268529036610551e+50
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 304,
+      "mode": "robust",
+      "loss": 0.09457572770814744
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 304,
+      "mode": "tunedSGD",
+      "loss": 3452.35680617368
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 304,
+      "mode": "original",
+      "loss": 5.864763416252135e+64
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 305,
+      "mode": "robust",
+      "loss": 0.31571601805889515
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 305,
+      "mode": "tunedSGD",
+      "loss": 14.777072486175966
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 305,
+      "mode": "original",
+      "loss": 3.058142194989413e+43
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 306,
+      "mode": "robust",
+      "loss": 0.055441237752020145
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 306,
+      "mode": "tunedSGD",
+      "loss": 7.52028169967051
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 306,
+      "mode": "original",
+      "loss": 1.0579845786975746e+49
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 307,
+      "mode": "robust",
+      "loss": 0.23670348777352512
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 307,
+      "mode": "tunedSGD",
+      "loss": 28287.51715885762
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 307,
+      "mode": "original",
+      "loss": 3.116508504295508e+58
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 308,
+      "mode": "robust",
+      "loss": 0.07098653786381251
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 308,
+      "mode": "tunedSGD",
+      "loss": 0.42382954138908296
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 308,
+      "mode": "original",
+      "loss": 1.5941048137432384e+52
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 309,
+      "mode": "robust",
+      "loss": 0.1226987630727464
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 309,
+      "mode": "tunedSGD",
+      "loss": 2.6332030484758477
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 309,
+      "mode": "original",
+      "loss": 4.4112330144067415e+40
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 310,
+      "mode": "robust",
+      "loss": 0.1177235650706913
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 310,
+      "mode": "tunedSGD",
+      "loss": 11067560.48446286
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 310,
+      "mode": "original",
+      "loss": 1.0925500613193828e+46
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 311,
+      "mode": "robust",
+      "loss": 0.06338629479854513
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 311,
+      "mode": "tunedSGD",
+      "loss": 196.796802747589
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 311,
+      "mode": "original",
+      "loss": 3.0543357191563303e+38
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 312,
+      "mode": "robust",
+      "loss": 0.20908349949215876
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 312,
+      "mode": "tunedSGD",
+      "loss": 198.52726294196583
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 312,
+      "mode": "original",
+      "loss": 3.680752098244618e+38
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 313,
+      "mode": "robust",
+      "loss": 0.05113472229459047
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 313,
+      "mode": "tunedSGD",
+      "loss": 0.08085409208226135
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 313,
+      "mode": "original",
+      "loss": 2.825980855828656e+33
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 314,
+      "mode": "robust",
+      "loss": 0.31794056707805907
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 314,
+      "mode": "tunedSGD",
+      "loss": 7.526995637450215
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 314,
+      "mode": "original",
+      "loss": 8.559692329864737e+43
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 315,
+      "mode": "robust",
+      "loss": 0.08111790825361219
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 315,
+      "mode": "tunedSGD",
+      "loss": 0.1568715696283199
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 315,
+      "mode": "original",
+      "loss": 1.1347147882957771e+51
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 316,
+      "mode": "robust",
+      "loss": 0.20815833572706732
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 316,
+      "mode": "tunedSGD",
+      "loss": 769.7500830564242
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 316,
+      "mode": "original",
+      "loss": 2.36306425007114e+60
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 317,
+      "mode": "robust",
+      "loss": 0.11287639388553859
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 317,
+      "mode": "tunedSGD",
+      "loss": 6.717343302468476
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 317,
+      "mode": "original",
+      "loss": 7.746509426480234e+44
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 318,
+      "mode": "robust",
+      "loss": 0.11776013724432552
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 318,
+      "mode": "tunedSGD",
+      "loss": 1.9329937835263775
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 318,
+      "mode": "original",
+      "loss": 1.582655599347251e+32
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 319,
+      "mode": "robust",
+      "loss": 0.13329257432984606
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 319,
+      "mode": "tunedSGD",
+      "loss": 27.66050049579285
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 319,
+      "mode": "original",
+      "loss": 6.645374113407185e+53
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 320,
+      "mode": "robust",
+      "loss": 0.06582974810175907
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 320,
+      "mode": "tunedSGD",
+      "loss": 0.11746315987768159
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "seed": 320,
+      "mode": "original",
+      "loss": 1.199118330679482e+37
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 301,
+      "mode": "robust",
+      "loss": 0.01837034832582239
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 301,
+      "mode": "tunedSGD",
+      "loss": 8248787178484965
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 301,
+      "mode": "original",
+      "loss": 2.2606331930024735e+78
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 302,
+      "mode": "robust",
+      "loss": 0.021783006857496724
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 302,
+      "mode": "tunedSGD",
+      "loss": 3.9924212907826244e+22
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 302,
+      "mode": "original",
+      "loss": 1.0933055579724497e+67
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 303,
+      "mode": "robust",
+      "loss": 0.016476522771848995
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 303,
+      "mode": "tunedSGD",
+      "loss": 8.564387383121048e+32
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 303,
+      "mode": "original",
+      "loss": 6.333339788467369e+96
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 304,
+      "mode": "robust",
+      "loss": 0.02251098739585224
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 304,
+      "mode": "tunedSGD",
+      "loss": 3.7345227725044136e+42
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 304,
+      "mode": "original",
+      "loss": 7.740020794897842e+107
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 305,
+      "mode": "robust",
+      "loss": 0.02746192169057686
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 305,
+      "mode": "tunedSGD",
+      "loss": 179769528333977260000
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 305,
+      "mode": "original",
+      "loss": 2.438940409752614e+73
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 306,
+      "mode": "robust",
+      "loss": 0.021604506823063602
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 306,
+      "mode": "tunedSGD",
+      "loss": 1.3086711710991005e+29
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 306,
+      "mode": "original",
+      "loss": 2.8343801539441793e+85
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 307,
+      "mode": "robust",
+      "loss": 0.024769209702546754
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 307,
+      "mode": "tunedSGD",
+      "loss": 4.1882392734368027e+39
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 307,
+      "mode": "original",
+      "loss": 4.2514754222180285e+102
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 308,
+      "mode": "robust",
+      "loss": 0.023420089703365173
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 308,
+      "mode": "tunedSGD",
+      "loss": 6.030661550346503e+26
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 308,
+      "mode": "original",
+      "loss": 1.8722615648991744e+96
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 309,
+      "mode": "robust",
+      "loss": 0.015207694667005162
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 309,
+      "mode": "tunedSGD",
+      "loss": 106532007669416290
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 309,
+      "mode": "original",
+      "loss": 5.823196885714461e+78
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 310,
+      "mode": "robust",
+      "loss": 0.021886588254860354
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 310,
+      "mode": "tunedSGD",
+      "loss": 4.885221293746573e+28
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 310,
+      "mode": "original",
+      "loss": 2.319501736502215e+83
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 311,
+      "mode": "robust",
+      "loss": 0.023074391489804533
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 311,
+      "mode": "tunedSGD",
+      "loss": 1.2948717241176893e+24
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 311,
+      "mode": "original",
+      "loss": 1.1985460243413425e+71
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 312,
+      "mode": "robust",
+      "loss": 0.014962488887884944
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 312,
+      "mode": "tunedSGD",
+      "loss": 1220062838063265.5
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 312,
+      "mode": "original",
+      "loss": 3.1839430145603115e+73
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 313,
+      "mode": "robust",
+      "loss": 0.01624879822538291
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 313,
+      "mode": "tunedSGD",
+      "loss": 15844136483847.27
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 313,
+      "mode": "original",
+      "loss": 3.144867575071202e+66
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 314,
+      "mode": "robust",
+      "loss": 0.020396487493902188
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 314,
+      "mode": "tunedSGD",
+      "loss": 1.5838049911220388e+22
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 314,
+      "mode": "original",
+      "loss": 2.7467972627112084e+80
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 315,
+      "mode": "robust",
+      "loss": 0.01748624477637874
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 315,
+      "mode": "tunedSGD",
+      "loss": 2.5106178839768318e+31
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 315,
+      "mode": "original",
+      "loss": 1.1358408399756125e+83
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 316,
+      "mode": "robust",
+      "loss": 0.024356811278290445
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 316,
+      "mode": "tunedSGD",
+      "loss": 4.442655334726654e+36
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 316,
+      "mode": "original",
+      "loss": 1.0043429092593791e+101
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 317,
+      "mode": "robust",
+      "loss": 0.030184641753750824
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 317,
+      "mode": "tunedSGD",
+      "loss": 2.004407662968407e+31
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 317,
+      "mode": "original",
+      "loss": 1.4211422820413085e+98
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 318,
+      "mode": "robust",
+      "loss": 0.018299318167270807
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 318,
+      "mode": "tunedSGD",
+      "loss": 35529716525.66293
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 318,
+      "mode": "original",
+      "loss": 1.1665223957828367e+62
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 319,
+      "mode": "robust",
+      "loss": 0.020376865196205775
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 319,
+      "mode": "tunedSGD",
+      "loss": 5.891422384147375e+30
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 319,
+      "mode": "original",
+      "loss": 1.0028937466407503e+92
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 320,
+      "mode": "robust",
+      "loss": 0.02002931662265839
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 320,
+      "mode": "tunedSGD",
+      "loss": 17509743417.732212
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "seed": 320,
+      "mode": "original",
+      "loss": 1.665846173676948e+81
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 301,
+      "mode": "robust",
+      "loss": 0.09303295363101627
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 301,
+      "mode": "tunedSGD",
+      "loss": 8246696215616874
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 301,
+      "mode": "original",
+      "loss": 2.2606331930024735e+78
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 302,
+      "mode": "robust",
+      "loss": 0.07649082395825513
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 302,
+      "mode": "tunedSGD",
+      "loss": 3.991466541177424e+22
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 302,
+      "mode": "original",
+      "loss": 1.0933055579724497e+67
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 303,
+      "mode": "robust",
+      "loss": 0.17766292246987483
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 303,
+      "mode": "tunedSGD",
+      "loss": 8.564387165234513e+32
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 303,
+      "mode": "original",
+      "loss": 6.333339788467369e+96
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 304,
+      "mode": "robust",
+      "loss": 0.05930287895473223
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 304,
+      "mode": "tunedSGD",
+      "loss": 3.734522782649272e+42
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 304,
+      "mode": "original",
+      "loss": 7.740020794897842e+107
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 305,
+      "mode": "robust",
+      "loss": 0.3045596509535934
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 305,
+      "mode": "tunedSGD",
+      "loss": 179775309941364880000
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 305,
+      "mode": "original",
+      "loss": 2.438940409752614e+73
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 306,
+      "mode": "robust",
+      "loss": 0.0361868207304087
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 306,
+      "mode": "tunedSGD",
+      "loss": 1.3086711672577182e+29
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 306,
+      "mode": "original",
+      "loss": 2.8343801539441793e+85
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 307,
+      "mode": "robust",
+      "loss": 0.2259995757854036
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 307,
+      "mode": "tunedSGD",
+      "loss": 4.1882392734478643e+39
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 307,
+      "mode": "original",
+      "loss": 4.2514754222180285e+102
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 308,
+      "mode": "robust",
+      "loss": 0.05455056309066404
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 308,
+      "mode": "tunedSGD",
+      "loss": 6.030657210146649e+26
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 308,
+      "mode": "original",
+      "loss": 1.8722615648991744e+96
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 309,
+      "mode": "robust",
+      "loss": 0.11736189491485893
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 309,
+      "mode": "tunedSGD",
+      "loss": 140568653551899420
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 309,
+      "mode": "original",
+      "loss": 5.823196885714461e+78
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 310,
+      "mode": "robust",
+      "loss": 0.11016552347372217
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 310,
+      "mode": "tunedSGD",
+      "loss": 4.885221318822681e+28
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 310,
+      "mode": "original",
+      "loss": 2.319501736502215e+83
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 311,
+      "mode": "robust",
+      "loss": 0.05333796571150625
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 311,
+      "mode": "tunedSGD",
+      "loss": 1.2928444623544264e+24
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 311,
+      "mode": "original",
+      "loss": 1.1985460243424993e+71
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 312,
+      "mode": "robust",
+      "loss": 0.20541037409175156
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 312,
+      "mode": "tunedSGD",
+      "loss": 14325755993282808
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 312,
+      "mode": "original",
+      "loss": 3.1839430145603467e+73
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 313,
+      "mode": "robust",
+      "loss": 0.02865698657978709
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 313,
+      "mode": "tunedSGD",
+      "loss": 15829621239026.525
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 313,
+      "mode": "original",
+      "loss": 3.144867575071202e+66
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 314,
+      "mode": "robust",
+      "loss": 0.31266099940246744
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 314,
+      "mode": "tunedSGD",
+      "loss": 1.5836892050645873e+22
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 314,
+      "mode": "original",
+      "loss": 2.7467972627112084e+80
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 315,
+      "mode": "robust",
+      "loss": 0.052081898534686484
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 315,
+      "mode": "tunedSGD",
+      "loss": 2.5106189346936505e+31
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 315,
+      "mode": "original",
+      "loss": 1.1358408399756125e+83
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 316,
+      "mode": "robust",
+      "loss": 0.19596520068558004
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 316,
+      "mode": "tunedSGD",
+      "loss": 4.442655330253334e+36
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 316,
+      "mode": "original",
+      "loss": 1.0043429092593791e+101
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 317,
+      "mode": "robust",
+      "loss": 0.08330742253148854
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 317,
+      "mode": "tunedSGD",
+      "loss": 2.0043965872591223e+31
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 317,
+      "mode": "original",
+      "loss": 1.4211422820413085e+98
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 318,
+      "mode": "robust",
+      "loss": 0.10341801954750478
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 318,
+      "mode": "tunedSGD",
+      "loss": 1578719703120.2024
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 318,
+      "mode": "original",
+      "loss": 1.1665223957829426e+62
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 319,
+      "mode": "robust",
+      "loss": 0.12582042021468065
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 319,
+      "mode": "tunedSGD",
+      "loss": 5.891422324689385e+30
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 319,
+      "mode": "original",
+      "loss": 1.0028937466407503e+92
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 320,
+      "mode": "robust",
+      "loss": 0.05088995964129797
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 320,
+      "mode": "tunedSGD",
+      "loss": 17511289873.00847
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "seed": 320,
+      "mode": "original",
+      "loss": 1.665846173676948e+81
+    }
+  ],
+  "summary": [
+    {
+      "scale": 0.25,
+      "drift": false,
+      "robust": 1.1506402071960031,
+      "tunedSGD": 1.3774973036890015,
+      "original": 0.81771037715167
+    },
+    {
+      "scale": 0.25,
+      "drift": true,
+      "robust": 1.2101897025886275,
+      "tunedSGD": 1.3998865485355279,
+      "original": 1.351377497592236
+    },
+    {
+      "scale": 1,
+      "drift": false,
+      "robust": 0.18627114979877485,
+      "tunedSGD": 0.2606897331468425,
+      "original": 0.0782158769679974
+    },
+    {
+      "scale": 1,
+      "drift": true,
+      "robust": 0.4211805212281418,
+      "tunedSGD": 0.9262220656147239,
+      "original": 0.3421998136241958
+    },
+    {
+      "scale": 3,
+      "drift": false,
+      "robust": 0.04611725321151185,
+      "tunedSGD": 0.05008847055154897,
+      "original": 1564042606290664000
+    },
+    {
+      "scale": 3,
+      "drift": true,
+      "robust": 0.17296242680075674,
+      "tunedSGD": 0.23320054008210703,
+      "original": 1564122251889643500
+    },
+    {
+      "scale": 5,
+      "drift": false,
+      "robust": 0.02814581809077172,
+      "tunedSGD": 554403.2987269728,
+      "original": 2.9325014196268994e+63
+    },
+    {
+      "scale": 5,
+      "drift": true,
+      "robust": 0.1377548869466424,
+      "tunedSGD": 555032.2286978536,
+      "original": 2.9325014196269265e+63
+    },
+    {
+      "scale": 8,
+      "drift": false,
+      "robust": 0.020945312004198392,
+      "tunedSGD": 1.8693577276704223e+41,
+      "original": 3.870032157749086e+106
+    },
+    {
+      "scale": 8,
+      "drift": true,
+      "robust": 0.123343142745164,
+      "tunedSGD": 1.8693577327428553e+41,
+      "original": 3.870032157749086e+106
+    }
+  ],
+  "limitations": "Post-hoc follow-up prompted by G06 failures; different seeds, scale-normalized MSE, minimax selection across six supplied conditions; 1152 selection episodes and 600 test episodes, all synthetic. Not a preregistered independent replication or new learning law."
+}
