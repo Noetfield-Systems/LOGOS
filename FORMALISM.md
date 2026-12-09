@@ -1,0 +1,26 @@
+# Mathematical framework
+
+Working formulations, not universal laws.
+
+## 1. Generative law
+Let x(t+1)=F(x(t),u(t),e(t)) and y(t)=H(x(t))+η(t). F is the candidate dynamics, H the observation map, u interventions, e external conditions and η measurement noise. Infer F and H under identifiability constraints. Compare competing generators using held-out predictions, complexity, intervention where possible and uncertainty.
+
+## 2. Equivalence and invariance
+For invertible h, G=h∘F∘h⁻¹ describes a conjugate dynamical system. An invariant J satisfies J(F(x))=J(x) where applicable. Similarity alone establishes neither equivalence nor shared physical cause. Investigate topological, algebraic, spectral and statistical invariants separately.
+
+## 3. Frequency and coupling
+A finite signal can be represented by Fourier coefficients. For coupled oscillators, θ̇ᵢ=ωᵢ+(K/N)Σⱼ sin(θⱼ−θᵢ). The order parameter r=|Σⱼ exp(iθⱼ)|/N measures phase coherence, not intention or consciousness. Distinguish harmonic content, phase locking, physical coupling and common input.
+
+## 4. Generative DNA
+Represent a history Γ=(z₀,…,zₜ) by timestamped, typed observations. A signature Φ(Γ) may encode transition probabilities, recurrence, iterated integrals or multiscale structure. Compare Φ across histories with matched event counts, endpoints and observation protocols. Test shuffled and independent histories. A signature is not necessarily unique, causal, permanent or attributable solely to a founder.
+
+A deeper question concerns the available opportunity set Ω(t) before action a(t)∈Ω(t), and its evolution under external conditions, prior actions and unobserved variables. Record opportunities separately from selections; compare competing mechanisms without treating every encounter as intentional.
+
+## 5. Information ocean
+For independent fair bits X,Y and Z=X XOR Y, I(Z;X)=I(Z;Y)=0 but I(Z;X,Y)=1 bit. Joint observations can reveal information inaccessible in individual channels. This is an exact mathematical example, not evidence for a nonphysical channel. Distinguish inferential access, transmitted information and mathematical discovery.
+
+## 6. Algorithm discovery
+For a specified task distribution and resource budget B, define D(A,B) as the tasks solved by algorithm A under stated tolerances and protocols. Compare D(A₂,B) ∖ D(A₁,B) and the reverse difference. Include discovery cost, runtime, memory and errors; shorter descriptions are not necessarily faster.
+
+## 7. Competing explanations
+Report the observed relationship, candidate law, scope, uncertainties and alternative generators. A model may predict accurately without identifying a unique underlying mechanism. Negative and inconclusive findings remain part of the record.

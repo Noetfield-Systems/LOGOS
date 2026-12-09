@@ -1,0 +1,19 @@
+# Working hypotheses
+
+These propositions organize inquiry; they are not validated claims.
+
+| ID | Hypothesis | Discriminating study |
+| --- | --- | --- |
+| H01 | Different observable systems may instantiate equivalent generative structures. | Recover laws under unknown transforms; reject unrelated controls. |
+| H02 | Invariants can expose shared structure across changing scales or representations. | Measure invariance under specified transformations. |
+| H03 | Oscillatory structure and coupling may account for specific transitions in complex systems. | Compare coupled, uncoupled and common-driver dynamics. |
+| H04 | A developmental history may preserve signatures not visible in its endpoint. | Matched endpoints, event counts and shuffled temporal order. |
+| H05 | Founder-associated trajectories may have recurring structures across independent creations. | Prospective consented records; compare founders, environments and null histories. |
+| H06 | Opportunity generation and conscious selection are distinguishable processes. | Model the available set and subsequent actions separately. |
+| H07 | Information may be recoverable only through relational or joint structure. | Compare single-channel and joint-channel access under equal observation budgets. |
+| H08 | Discovering reusable mathematical operators can improve discovery on later tasks. | Held-out families, fixed and adaptive libraries, total cost. |
+| H09 | Neural conditions may influence the form of mathematical discovery. | Repeated noninvasive measures and matched tasks; distinguish state from practice effects. |
+| H10 | Mental and physical processes may exhibit relationships not exhausted by current models. | Compare specified coupling, shared drivers, inference and proposed additional channels. |
+| H11 | Intelligible mathematical order may admit different ontological or theological interpretations. | Comparative philosophy; distinguish assumptions, implications and empirical predictions if any. |
+
+H10 and H11 include open philosophical possibilities. Do not infer them from H01–H09. Preserve contradictions and null findings.

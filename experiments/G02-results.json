@@ -1,0 +1,2109 @@
+{
+  "id": "G02",
+  "synthetic": true,
+  "N": 256,
+  "rows": [
+    {
+      "seed": 1,
+      "noise": 0,
+      "truth": [
+        3,
+        17
+      ],
+      "peaks": [
+        3,
+        17
+      ],
+      "correct": true
+    },
+    {
+      "seed": 1,
+      "noise": 0.5,
+      "truth": [
+        3,
+        17
+      ],
+      "peaks": [
+        3,
+        17
+      ],
+      "correct": true
+    },
+    {
+      "seed": 1,
+      "noise": 2,
+      "truth": [
+        3,
+        17
+      ],
+      "peaks": [
+        3,
+        17
+      ],
+      "correct": true
+    },
+    {
+      "seed": 1,
+      "noise": 5,
+      "truth": [
+        3,
+        17
+      ],
+      "peaks": [
+        3,
+        22
+      ],
+      "correct": false
+    },
+    {
+      "seed": 2,
+      "noise": 0,
+      "truth": [
+        3,
+        18
+      ],
+      "peaks": [
+        3,
+        18
+      ],
+      "correct": true
+    },
+    {
+      "seed": 2,
+      "noise": 0.5,
+      "truth": [
+        3,
+        18
+      ],
+      "peaks": [
+        3,
+        18
+      ],
+      "correct": true
+    },
+    {
+      "seed": 2,
+      "noise": 2,
+      "truth": [
+        3,
+        18
+      ],
+      "peaks": [
+        3,
+        18
+      ],
+      "correct": true
+    },
+    {
+      "seed": 2,
+      "noise": 5,
+      "truth": [
+        3,
+        18
+      ],
+      "peaks": [
+        3,
+        20
+      ],
+      "correct": false
+    },
+    {
+      "seed": 3,
+      "noise": 0,
+      "truth": [
+        3,
+        19
+      ],
+      "peaks": [
+        3,
+        19
+      ],
+      "correct": true
+    },
+    {
+      "seed": 3,
+      "noise": 0.5,
+      "truth": [
+        3,
+        19
+      ],
+      "peaks": [
+        3,
+        19
+      ],
+      "correct": true
+    },
+    {
+      "seed": 3,
+      "noise": 2,
+      "truth": [
+        3,
+        19
+      ],
+      "peaks": [
+        3,
+        19
+      ],
+      "correct": true
+    },
+    {
+      "seed": 3,
+      "noise": 5,
+      "truth": [
+        3,
+        19
+      ],
+      "peaks": [
+        3,
+        19
+      ],
+      "correct": true
+    },
+    {
+      "seed": 4,
+      "noise": 0,
+      "truth": [
+        3,
+        20
+      ],
+      "peaks": [
+        3,
+        20
+      ],
+      "correct": true
+    },
+    {
+      "seed": 4,
+      "noise": 0.5,
+      "truth": [
+        3,
+        20
+      ],
+      "peaks": [
+        3,
+        20
+      ],
+      "correct": true
+    },
+    {
+      "seed": 4,
+      "noise": 2,
+      "truth": [
+        3,
+        20
+      ],
+      "peaks": [
+        3,
+        20
+      ],
+      "correct": true
+    },
+    {
+      "seed": 4,
+      "noise": 5,
+      "truth": [
+        3,
+        20
+      ],
+      "peaks": [
+        3,
+        21
+      ],
+      "correct": false
+    },
+    {
+      "seed": 5,
+      "noise": 0,
+      "truth": [
+        3,
+        21
+      ],
+      "peaks": [
+        3,
+        21
+      ],
+      "correct": true
+    },
+    {
+      "seed": 5,
+      "noise": 0.5,
+      "truth": [
+        3,
+        21
+      ],
+      "peaks": [
+        3,
+        21
+      ],
+      "correct": true
+    },
+    {
+      "seed": 5,
+      "noise": 2,
+      "truth": [
+        3,
+        21
+      ],
+      "peaks": [
+        3,
+        21
+      ],
+      "correct": true
+    },
+    {
+      "seed": 5,
+      "noise": 5,
+      "truth": [
+        3,
+        21
+      ],
+      "peaks": [
+        3,
+        21
+      ],
+      "correct": true
+    },
+    {
+      "seed": 6,
+      "noise": 0,
+      "truth": [
+        3,
+        22
+      ],
+      "peaks": [
+        3,
+        22
+      ],
+      "correct": true
+    },
+    {
+      "seed": 6,
+      "noise": 0.5,
+      "truth": [
+        3,
+        22
+      ],
+      "peaks": [
+        3,
+        22
+      ],
+      "correct": true
+    },
+    {
+      "seed": 6,
+      "noise": 2,
+      "truth": [
+        3,
+        22
+      ],
+      "peaks": [
+        3,
+        22
+      ],
+      "correct": true
+    },
+    {
+      "seed": 6,
+      "noise": 5,
+      "truth": [
+        3,
+        22
+      ],
+      "peaks": [
+        3,
+        22
+      ],
+      "correct": true
+    },
+    {
+      "seed": 7,
+      "noise": 0,
+      "truth": [
+        3,
+        23
+      ],
+      "peaks": [
+        3,
+        23
+      ],
+      "correct": true
+    },
+    {
+      "seed": 7,
+      "noise": 0.5,
+      "truth": [
+        3,
+        23
+      ],
+      "peaks": [
+        3,
+        23
+      ],
+      "correct": true
+    },
+    {
+      "seed": 7,
+      "noise": 2,
+      "truth": [
+        3,
+        23
+      ],
+      "peaks": [
+        3,
+        23
+      ],
+      "correct": true
+    },
+    {
+      "seed": 7,
+      "noise": 5,
+      "truth": [
+        3,
+        23
+      ],
+      "peaks": [
+        3,
+        23
+      ],
+      "correct": true
+    },
+    {
+      "seed": 8,
+      "noise": 0,
+      "truth": [
+        3,
+        14
+      ],
+      "peaks": [
+        3,
+        14
+      ],
+      "correct": true
+    },
+    {
+      "seed": 8,
+      "noise": 0.5,
+      "truth": [
+        3,
+        14
+      ],
+      "peaks": [
+        3,
+        14
+      ],
+      "correct": true
+    },
+    {
+      "seed": 8,
+      "noise": 2,
+      "truth": [
+        3,
+        14
+      ],
+      "peaks": [
+        3,
+        14
+      ],
+      "correct": true
+    },
+    {
+      "seed": 8,
+      "noise": 5,
+      "truth": [
+        3,
+        14
+      ],
+      "peaks": [
+        3,
+        5
+      ],
+      "correct": false
+    },
+    {
+      "seed": 9,
+      "noise": 0,
+      "truth": [
+        3,
+        14
+      ],
+      "peaks": [
+        3,
+        14
+      ],
+      "correct": true
+    },
+    {
+      "seed": 9,
+      "noise": 0.5,
+      "truth": [
+        3,
+        14
+      ],
+      "peaks": [
+        3,
+        14
+      ],
+      "correct": true
+    },
+    {
+      "seed": 9,
+      "noise": 2,
+      "truth": [
+        3,
+        14
+      ],
+      "peaks": [
+        3,
+        14
+      ],
+      "correct": true
+    },
+    {
+      "seed": 9,
+      "noise": 5,
+      "truth": [
+        3,
+        14
+      ],
+      "peaks": [
+        3,
+        5
+      ],
+      "correct": false
+    },
+    {
+      "seed": 10,
+      "noise": 0,
+      "truth": [
+        3,
+        15
+      ],
+      "peaks": [
+        3,
+        15
+      ],
+      "correct": true
+    },
+    {
+      "seed": 10,
+      "noise": 0.5,
+      "truth": [
+        3,
+        15
+      ],
+      "peaks": [
+        3,
+        15
+      ],
+      "correct": true
+    },
+    {
+      "seed": 10,
+      "noise": 2,
+      "truth": [
+        3,
+        15
+      ],
+      "peaks": [
+        3,
+        15
+      ],
+      "correct": true
+    },
+    {
+      "seed": 10,
+      "noise": 5,
+      "truth": [
+        3,
+        15
+      ],
+      "peaks": [
+        3,
+        5
+      ],
+      "correct": false
+    },
+    {
+      "seed": 11,
+      "noise": 0,
+      "truth": [
+        3,
+        16
+      ],
+      "peaks": [
+        3,
+        16
+      ],
+      "correct": true
+    },
+    {
+      "seed": 11,
+      "noise": 0.5,
+      "truth": [
+        3,
+        16
+      ],
+      "peaks": [
+        3,
+        16
+      ],
+      "correct": true
+    },
+    {
+      "seed": 11,
+      "noise": 2,
+      "truth": [
+        3,
+        16
+      ],
+      "peaks": [
+        3,
+        16
+      ],
+      "correct": true
+    },
+    {
+      "seed": 11,
+      "noise": 5,
+      "truth": [
+        3,
+        16
+      ],
+      "peaks": [
+        3,
+        26
+      ],
+      "correct": false
+    },
+    {
+      "seed": 12,
+      "noise": 0,
+      "truth": [
+        3,
+        17
+      ],
+      "peaks": [
+        3,
+        17
+      ],
+      "correct": true
+    },
+    {
+      "seed": 12,
+      "noise": 0.5,
+      "truth": [
+        3,
+        17
+      ],
+      "peaks": [
+        3,
+        17
+      ],
+      "correct": true
+    },
+    {
+      "seed": 12,
+      "noise": 2,
+      "truth": [
+        3,
+        17
+      ],
+      "peaks": [
+        3,
+        17
+      ],
+      "correct": true
+    },
+    {
+      "seed": 12,
+      "noise": 5,
+      "truth": [
+        3,
+        17
+      ],
+      "peaks": [
+        3,
+        17
+      ],
+      "correct": true
+    },
+    {
+      "seed": 13,
+      "noise": 0,
+      "truth": [
+        3,
+        18
+      ],
+      "peaks": [
+        3,
+        18
+      ],
+      "correct": true
+    },
+    {
+      "seed": 13,
+      "noise": 0.5,
+      "truth": [
+        3,
+        18
+      ],
+      "peaks": [
+        3,
+        18
+      ],
+      "correct": true
+    },
+    {
+      "seed": 13,
+      "noise": 2,
+      "truth": [
+        3,
+        18
+      ],
+      "peaks": [
+        3,
+        18
+      ],
+      "correct": true
+    },
+    {
+      "seed": 13,
+      "noise": 5,
+      "truth": [
+        3,
+        18
+      ],
+      "peaks": [
+        3,
+        18
+      ],
+      "correct": true
+    },
+    {
+      "seed": 14,
+      "noise": 0,
+      "truth": [
+        3,
+        19
+      ],
+      "peaks": [
+        3,
+        19
+      ],
+      "correct": true
+    },
+    {
+      "seed": 14,
+      "noise": 0.5,
+      "truth": [
+        3,
+        19
+      ],
+      "peaks": [
+        3,
+        19
+      ],
+      "correct": true
+    },
+    {
+      "seed": 14,
+      "noise": 2,
+      "truth": [
+        3,
+        19
+      ],
+      "peaks": [
+        3,
+        19
+      ],
+      "correct": true
+    },
+    {
+      "seed": 14,
+      "noise": 5,
+      "truth": [
+        3,
+        19
+      ],
+      "peaks": [
+        3,
+        13
+      ],
+      "correct": false
+    },
+    {
+      "seed": 15,
+      "noise": 0,
+      "truth": [
+        3,
+        20
+      ],
+      "peaks": [
+        3,
+        20
+      ],
+      "correct": true
+    },
+    {
+      "seed": 15,
+      "noise": 0.5,
+      "truth": [
+        3,
+        20
+      ],
+      "peaks": [
+        3,
+        20
+      ],
+      "correct": true
+    },
+    {
+      "seed": 15,
+      "noise": 2,
+      "truth": [
+        3,
+        20
+      ],
+      "peaks": [
+        3,
+        20
+      ],
+      "correct": true
+    },
+    {
+      "seed": 15,
+      "noise": 5,
+      "truth": [
+        3,
+        20
+      ],
+      "peaks": [
+        3,
+        9
+      ],
+      "correct": false
+    },
+    {
+      "seed": 16,
+      "noise": 0,
+      "truth": [
+        3,
+        21
+      ],
+      "peaks": [
+        3,
+        21
+      ],
+      "correct": true
+    },
+    {
+      "seed": 16,
+      "noise": 0.5,
+      "truth": [
+        3,
+        21
+      ],
+      "peaks": [
+        3,
+        21
+      ],
+      "correct": true
+    },
+    {
+      "seed": 16,
+      "noise": 2,
+      "truth": [
+        3,
+        21
+      ],
+      "peaks": [
+        3,
+        21
+      ],
+      "correct": true
+    },
+    {
+      "seed": 16,
+      "noise": 5,
+      "truth": [
+        3,
+        21
+      ],
+      "peaks": [
+        3,
+        11
+      ],
+      "correct": false
+    },
+    {
+      "seed": 17,
+      "noise": 0,
+      "truth": [
+        3,
+        22
+      ],
+      "peaks": [
+        3,
+        22
+      ],
+      "correct": true
+    },
+    {
+      "seed": 17,
+      "noise": 0.5,
+      "truth": [
+        3,
+        22
+      ],
+      "peaks": [
+        3,
+        22
+      ],
+      "correct": true
+    },
+    {
+      "seed": 17,
+      "noise": 2,
+      "truth": [
+        3,
+        22
+      ],
+      "peaks": [
+        3,
+        22
+      ],
+      "correct": true
+    },
+    {
+      "seed": 17,
+      "noise": 5,
+      "truth": [
+        3,
+        22
+      ],
+      "peaks": [
+        3,
+        22
+      ],
+      "correct": true
+    },
+    {
+      "seed": 18,
+      "noise": 0,
+      "truth": [
+        3,
+        23
+      ],
+      "peaks": [
+        3,
+        23
+      ],
+      "correct": true
+    },
+    {
+      "seed": 18,
+      "noise": 0.5,
+      "truth": [
+        3,
+        23
+      ],
+      "peaks": [
+        3,
+        23
+      ],
+      "correct": true
+    },
+    {
+      "seed": 18,
+      "noise": 2,
+      "truth": [
+        3,
+        23
+      ],
+      "peaks": [
+        3,
+        23
+      ],
+      "correct": true
+    },
+    {
+      "seed": 18,
+      "noise": 5,
+      "truth": [
+        3,
+        23
+      ],
+      "peaks": [
+        3,
+        30
+      ],
+      "correct": false
+    },
+    {
+      "seed": 19,
+      "noise": 0,
+      "truth": [
+        3,
+        14
+      ],
+      "peaks": [
+        3,
+        14
+      ],
+      "correct": true
+    },
+    {
+      "seed": 19,
+      "noise": 0.5,
+      "truth": [
+        3,
+        14
+      ],
+      "peaks": [
+        3,
+        14
+      ],
+      "correct": true
+    },
+    {
+      "seed": 19,
+      "noise": 2,
+      "truth": [
+        3,
+        14
+      ],
+      "peaks": [
+        3,
+        14
+      ],
+      "correct": true
+    },
+    {
+      "seed": 19,
+      "noise": 5,
+      "truth": [
+        3,
+        14
+      ],
+      "peaks": [
+        3,
+        14
+      ],
+      "correct": true
+    },
+    {
+      "seed": 20,
+      "noise": 0,
+      "truth": [
+        3,
+        14
+      ],
+      "peaks": [
+        3,
+        14
+      ],
+      "correct": true
+    },
+    {
+      "seed": 20,
+      "noise": 0.5,
+      "truth": [
+        3,
+        14
+      ],
+      "peaks": [
+        3,
+        14
+      ],
+      "correct": true
+    },
+    {
+      "seed": 20,
+      "noise": 2,
+      "truth": [
+        3,
+        14
+      ],
+      "peaks": [
+        3,
+        14
+      ],
+      "correct": true
+    },
+    {
+      "seed": 20,
+      "noise": 5,
+      "truth": [
+        3,
+        14
+      ],
+      "peaks": [
+        3,
+        17
+      ],
+      "correct": false
+    },
+    {
+      "seed": 21,
+      "noise": 0,
+      "truth": [
+        3,
+        15
+      ],
+      "peaks": [
+        3,
+        15
+      ],
+      "correct": true
+    },
+    {
+      "seed": 21,
+      "noise": 0.5,
+      "truth": [
+        3,
+        15
+      ],
+      "peaks": [
+        3,
+        15
+      ],
+      "correct": true
+    },
+    {
+      "seed": 21,
+      "noise": 2,
+      "truth": [
+        3,
+        15
+      ],
+      "peaks": [
+        3,
+        15
+      ],
+      "correct": true
+    },
+    {
+      "seed": 21,
+      "noise": 5,
+      "truth": [
+        3,
+        15
+      ],
+      "peaks": [
+        3,
+        16
+      ],
+      "correct": false
+    },
+    {
+      "seed": 22,
+      "noise": 0,
+      "truth": [
+        3,
+        16
+      ],
+      "peaks": [
+        3,
+        16
+      ],
+      "correct": true
+    },
+    {
+      "seed": 22,
+      "noise": 0.5,
+      "truth": [
+        3,
+        16
+      ],
+      "peaks": [
+        3,
+        16
+      ],
+      "correct": true
+    },
+    {
+      "seed": 22,
+      "noise": 2,
+      "truth": [
+        3,
+        16
+      ],
+      "peaks": [
+        3,
+        16
+      ],
+      "correct": true
+    },
+    {
+      "seed": 22,
+      "noise": 5,
+      "truth": [
+        3,
+        16
+      ],
+      "peaks": [
+        3,
+        26
+      ],
+      "correct": false
+    },
+    {
+      "seed": 23,
+      "noise": 0,
+      "truth": [
+        3,
+        17
+      ],
+      "peaks": [
+        3,
+        17
+      ],
+      "correct": true
+    },
+    {
+      "seed": 23,
+      "noise": 0.5,
+      "truth": [
+        3,
+        17
+      ],
+      "peaks": [
+        3,
+        17
+      ],
+      "correct": true
+    },
+    {
+      "seed": 23,
+      "noise": 2,
+      "truth": [
+        3,
+        17
+      ],
+      "peaks": [
+        3,
+        17
+      ],
+      "correct": true
+    },
+    {
+      "seed": 23,
+      "noise": 5,
+      "truth": [
+        3,
+        17
+      ],
+      "peaks": [
+        3,
+        17
+      ],
+      "correct": true
+    },
+    {
+      "seed": 24,
+      "noise": 0,
+      "truth": [
+        3,
+        18
+      ],
+      "peaks": [
+        3,
+        18
+      ],
+      "correct": true
+    },
+    {
+      "seed": 24,
+      "noise": 0.5,
+      "truth": [
+        3,
+        18
+      ],
+      "peaks": [
+        3,
+        18
+      ],
+      "correct": true
+    },
+    {
+      "seed": 24,
+      "noise": 2,
+      "truth": [
+        3,
+        18
+      ],
+      "peaks": [
+        3,
+        18
+      ],
+      "correct": true
+    },
+    {
+      "seed": 24,
+      "noise": 5,
+      "truth": [
+        3,
+        18
+      ],
+      "peaks": [
+        3,
+        13
+      ],
+      "correct": false
+    },
+    {
+      "seed": 25,
+      "noise": 0,
+      "truth": [
+        3,
+        19
+      ],
+      "peaks": [
+        3,
+        19
+      ],
+      "correct": true
+    },
+    {
+      "seed": 25,
+      "noise": 0.5,
+      "truth": [
+        3,
+        19
+      ],
+      "peaks": [
+        3,
+        19
+      ],
+      "correct": true
+    },
+    {
+      "seed": 25,
+      "noise": 2,
+      "truth": [
+        3,
+        19
+      ],
+      "peaks": [
+        3,
+        19
+      ],
+      "correct": true
+    },
+    {
+      "seed": 25,
+      "noise": 5,
+      "truth": [
+        3,
+        19
+      ],
+      "peaks": [
+        3,
+        19
+      ],
+      "correct": true
+    },
+    {
+      "seed": 26,
+      "noise": 0,
+      "truth": [
+        3,
+        20
+      ],
+      "peaks": [
+        3,
+        20
+      ],
+      "correct": true
+    },
+    {
+      "seed": 26,
+      "noise": 0.5,
+      "truth": [
+        3,
+        20
+      ],
+      "peaks": [
+        3,
+        20
+      ],
+      "correct": true
+    },
+    {
+      "seed": 26,
+      "noise": 2,
+      "truth": [
+        3,
+        20
+      ],
+      "peaks": [
+        3,
+        20
+      ],
+      "correct": true
+    },
+    {
+      "seed": 26,
+      "noise": 5,
+      "truth": [
+        3,
+        20
+      ],
+      "peaks": [
+        3,
+        14
+      ],
+      "correct": false
+    },
+    {
+      "seed": 27,
+      "noise": 0,
+      "truth": [
+        3,
+        21
+      ],
+      "peaks": [
+        3,
+        21
+      ],
+      "correct": true
+    },
+    {
+      "seed": 27,
+      "noise": 0.5,
+      "truth": [
+        3,
+        21
+      ],
+      "peaks": [
+        3,
+        21
+      ],
+      "correct": true
+    },
+    {
+      "seed": 27,
+      "noise": 2,
+      "truth": [
+        3,
+        21
+      ],
+      "peaks": [
+        3,
+        21
+      ],
+      "correct": true
+    },
+    {
+      "seed": 27,
+      "noise": 5,
+      "truth": [
+        3,
+        21
+      ],
+      "peaks": [
+        3,
+        23
+      ],
+      "correct": false
+    },
+    {
+      "seed": 28,
+      "noise": 0,
+      "truth": [
+        3,
+        22
+      ],
+      "peaks": [
+        3,
+        22
+      ],
+      "correct": true
+    },
+    {
+      "seed": 28,
+      "noise": 0.5,
+      "truth": [
+        3,
+        22
+      ],
+      "peaks": [
+        3,
+        22
+      ],
+      "correct": true
+    },
+    {
+      "seed": 28,
+      "noise": 2,
+      "truth": [
+        3,
+        22
+      ],
+      "peaks": [
+        3,
+        22
+      ],
+      "correct": true
+    },
+    {
+      "seed": 28,
+      "noise": 5,
+      "truth": [
+        3,
+        22
+      ],
+      "peaks": [
+        3,
+        22
+      ],
+      "correct": true
+    },
+    {
+      "seed": 29,
+      "noise": 0,
+      "truth": [
+        3,
+        23
+      ],
+      "peaks": [
+        3,
+        23
+      ],
+      "correct": true
+    },
+    {
+      "seed": 29,
+      "noise": 0.5,
+      "truth": [
+        3,
+        23
+      ],
+      "peaks": [
+        3,
+        23
+      ],
+      "correct": true
+    },
+    {
+      "seed": 29,
+      "noise": 2,
+      "truth": [
+        3,
+        23
+      ],
+      "peaks": [
+        3,
+        23
+      ],
+      "correct": true
+    },
+    {
+      "seed": 29,
+      "noise": 5,
+      "truth": [
+        3,
+        23
+      ],
+      "peaks": [
+        3,
+        23
+      ],
+      "correct": true
+    },
+    {
+      "seed": 30,
+      "noise": 0,
+      "truth": [
+        3,
+        23
+      ],
+      "peaks": [
+        3,
+        23
+      ],
+      "correct": true
+    },
+    {
+      "seed": 30,
+      "noise": 0.5,
+      "truth": [
+        3,
+        23
+      ],
+      "peaks": [
+        3,
+        23
+      ],
+      "correct": true
+    },
+    {
+      "seed": 30,
+      "noise": 2,
+      "truth": [
+        3,
+        23
+      ],
+      "peaks": [
+        3,
+        23
+      ],
+      "correct": true
+    },
+    {
+      "seed": 30,
+      "noise": 5,
+      "truth": [
+        3,
+        23
+      ],
+      "peaks": [
+        3,
+        23
+      ],
+      "correct": true
+    },
+    {
+      "seed": 31,
+      "noise": 0,
+      "truth": [
+        3,
+        14
+      ],
+      "peaks": [
+        3,
+        14
+      ],
+      "correct": true
+    },
+    {
+      "seed": 31,
+      "noise": 0.5,
+      "truth": [
+        3,
+        14
+      ],
+      "peaks": [
+        3,
+        14
+      ],
+      "correct": true
+    },
+    {
+      "seed": 31,
+      "noise": 2,
+      "truth": [
+        3,
+        14
+      ],
+      "peaks": [
+        3,
+        14
+      ],
+      "correct": true
+    },
+    {
+      "seed": 31,
+      "noise": 5,
+      "truth": [
+        3,
+        14
+      ],
+      "peaks": [
+        3,
+        14
+      ],
+      "correct": true
+    },
+    {
+      "seed": 32,
+      "noise": 0,
+      "truth": [
+        3,
+        15
+      ],
+      "peaks": [
+        3,
+        15
+      ],
+      "correct": true
+    },
+    {
+      "seed": 32,
+      "noise": 0.5,
+      "truth": [
+        3,
+        15
+      ],
+      "peaks": [
+        3,
+        15
+      ],
+      "correct": true
+    },
+    {
+      "seed": 32,
+      "noise": 2,
+      "truth": [
+        3,
+        15
+      ],
+      "peaks": [
+        3,
+        15
+      ],
+      "correct": true
+    },
+    {
+      "seed": 32,
+      "noise": 5,
+      "truth": [
+        3,
+        15
+      ],
+      "peaks": [
+        3,
+        15
+      ],
+      "correct": true
+    },
+    {
+      "seed": 33,
+      "noise": 0,
+      "truth": [
+        3,
+        16
+      ],
+      "peaks": [
+        3,
+        16
+      ],
+      "correct": true
+    },
+    {
+      "seed": 33,
+      "noise": 0.5,
+      "truth": [
+        3,
+        16
+      ],
+      "peaks": [
+        3,
+        16
+      ],
+      "correct": true
+    },
+    {
+      "seed": 33,
+      "noise": 2,
+      "truth": [
+        3,
+        16
+      ],
+      "peaks": [
+        3,
+        16
+      ],
+      "correct": true
+    },
+    {
+      "seed": 33,
+      "noise": 5,
+      "truth": [
+        3,
+        16
+      ],
+      "peaks": [
+        3,
+        10
+      ],
+      "correct": false
+    },
+    {
+      "seed": 34,
+      "noise": 0,
+      "truth": [
+        3,
+        17
+      ],
+      "peaks": [
+        3,
+        17
+      ],
+      "correct": true
+    },
+    {
+      "seed": 34,
+      "noise": 0.5,
+      "truth": [
+        3,
+        17
+      ],
+      "peaks": [
+        3,
+        17
+      ],
+      "correct": true
+    },
+    {
+      "seed": 34,
+      "noise": 2,
+      "truth": [
+        3,
+        17
+      ],
+      "peaks": [
+        3,
+        17
+      ],
+      "correct": true
+    },
+    {
+      "seed": 34,
+      "noise": 5,
+      "truth": [
+        3,
+        17
+      ],
+      "peaks": [
+        3,
+        17
+      ],
+      "correct": true
+    },
+    {
+      "seed": 35,
+      "noise": 0,
+      "truth": [
+        3,
+        18
+      ],
+      "peaks": [
+        3,
+        18
+      ],
+      "correct": true
+    },
+    {
+      "seed": 35,
+      "noise": 0.5,
+      "truth": [
+        3,
+        18
+      ],
+      "peaks": [
+        3,
+        18
+      ],
+      "correct": true
+    },
+    {
+      "seed": 35,
+      "noise": 2,
+      "truth": [
+        3,
+        18
+      ],
+      "peaks": [
+        3,
+        18
+      ],
+      "correct": true
+    },
+    {
+      "seed": 35,
+      "noise": 5,
+      "truth": [
+        3,
+        18
+      ],
+      "peaks": [
+        3,
+        7
+      ],
+      "correct": false
+    },
+    {
+      "seed": 36,
+      "noise": 0,
+      "truth": [
+        4,
+        19
+      ],
+      "peaks": [
+        4,
+        19
+      ],
+      "correct": true
+    },
+    {
+      "seed": 36,
+      "noise": 0.5,
+      "truth": [
+        4,
+        19
+      ],
+      "peaks": [
+        4,
+        19
+      ],
+      "correct": true
+    },
+    {
+      "seed": 36,
+      "noise": 2,
+      "truth": [
+        4,
+        19
+      ],
+      "peaks": [
+        4,
+        19
+      ],
+      "correct": true
+    },
+    {
+      "seed": 36,
+      "noise": 5,
+      "truth": [
+        4,
+        19
+      ],
+      "peaks": [
+        4,
+        28
+      ],
+      "correct": false
+    },
+    {
+      "seed": 37,
+      "noise": 0,
+      "truth": [
+        4,
+        20
+      ],
+      "peaks": [
+        4,
+        20
+      ],
+      "correct": true
+    },
+    {
+      "seed": 37,
+      "noise": 0.5,
+      "truth": [
+        4,
+        20
+      ],
+      "peaks": [
+        4,
+        20
+      ],
+      "correct": true
+    },
+    {
+      "seed": 37,
+      "noise": 2,
+      "truth": [
+        4,
+        20
+      ],
+      "peaks": [
+        4,
+        20
+      ],
+      "correct": true
+    },
+    {
+      "seed": 37,
+      "noise": 5,
+      "truth": [
+        4,
+        20
+      ],
+      "peaks": [
+        2,
+        4
+      ],
+      "correct": false
+    },
+    {
+      "seed": 38,
+      "noise": 0,
+      "truth": [
+        4,
+        21
+      ],
+      "peaks": [
+        4,
+        21
+      ],
+      "correct": true
+    },
+    {
+      "seed": 38,
+      "noise": 0.5,
+      "truth": [
+        4,
+        21
+      ],
+      "peaks": [
+        4,
+        21
+      ],
+      "correct": true
+    },
+    {
+      "seed": 38,
+      "noise": 2,
+      "truth": [
+        4,
+        21
+      ],
+      "peaks": [
+        4,
+        21
+      ],
+      "correct": true
+    },
+    {
+      "seed": 38,
+      "noise": 5,
+      "truth": [
+        4,
+        21
+      ],
+      "peaks": [
+        4,
+        21
+      ],
+      "correct": true
+    },
+    {
+      "seed": 39,
+      "noise": 0,
+      "truth": [
+        4,
+        22
+      ],
+      "peaks": [
+        4,
+        22
+      ],
+      "correct": true
+    },
+    {
+      "seed": 39,
+      "noise": 0.5,
+      "truth": [
+        4,
+        22
+      ],
+      "peaks": [
+        4,
+        22
+      ],
+      "correct": true
+    },
+    {
+      "seed": 39,
+      "noise": 2,
+      "truth": [
+        4,
+        22
+      ],
+      "peaks": [
+        4,
+        22
+      ],
+      "correct": true
+    },
+    {
+      "seed": 39,
+      "noise": 5,
+      "truth": [
+        4,
+        22
+      ],
+      "peaks": [
+        4,
+        22
+      ],
+      "correct": true
+    },
+    {
+      "seed": 40,
+      "noise": 0,
+      "truth": [
+        4,
+        23
+      ],
+      "peaks": [
+        4,
+        23
+      ],
+      "correct": true
+    },
+    {
+      "seed": 40,
+      "noise": 0.5,
+      "truth": [
+        4,
+        23
+      ],
+      "peaks": [
+        4,
+        23
+      ],
+      "correct": true
+    },
+    {
+      "seed": 40,
+      "noise": 2,
+      "truth": [
+        4,
+        23
+      ],
+      "peaks": [
+        4,
+        23
+      ],
+      "correct": true
+    },
+    {
+      "seed": 40,
+      "noise": 5,
+      "truth": [
+        4,
+        23
+      ],
+      "peaks": [
+        4,
+        23
+      ],
+      "correct": true
+    }
+  ],
+  "summary": [
+    {
+      "noise": 0,
+      "total": 40,
+      "correct": 40
+    },
+    {
+      "noise": 0.5,
+      "total": 40,
+      "correct": 40
+    },
+    {
+      "noise": 2,
+      "total": 40,
+      "correct": 40
+    },
+    {
+      "noise": 5,
+      "total": 40,
+      "correct": 19
+    }
+  ]
+}
