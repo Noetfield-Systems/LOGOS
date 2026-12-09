@@ -6,4 +6,4 @@ Use existing issues before creating new ones. Develop questions before premature
 
 For experiments declare assumptions, controls, baselines, data and resource costs. Record actual execution and distinguish it from planned work. Run node experiments/test.mjs and state what was not verified. Use focused branches or forks for external contributions. Disclose material AI assistance. No private identity, recordings, credentials or private research artifacts may be published without authorization. Public visibility does not imply an open-source license; licensing remains an owner decision.
 
-Publication workflow: follow [editorial method](docs/editorial.md), keep the canonical Markdown and portal synchronized, and distinguish open review from peer review. Run `node site/test.mjs` for publication changes. Link Singularity and LIMEN research rather than duplicating experiments.
+Publication changes must preserve the canonical research corpus, data and provenance. Follow [editorial method](docs/editorial.md); run `node site/test.mjs` before submitting changes.

@@ -49,3 +49,7 @@ Source: [G04–G07](G04-G07.mjs). Reproduce all seven via `node experiments/test
 ## G06b — Robust rule selection (post-hoc follow-up, executed)
 G06's high-scale failures motivated minimax selection across six scale/drift conditions using new training seeds and normalized squared error. Compare selected {"eta":0.8,"norm":1,"decay":0.05} to tuned plain SGD {"eta":0.2,"norm":0,"decay":0} and G06's original rule. 1152 selection episodes and 600 evaluation episodes. Robust selection had lower mean loss than tuned SGD in 10/10 evaluation conditions. Retain all raw results, including unfavorable outcomes. This is a post-hoc study on new synthetic episodes, not an independent preregistered validation. [Code](G06b.mjs) · [Results](G06b-results.json).
 
+
+
+[G08 prospective protocol](G08-protocol.md) extends G01; not executed or registered.
+

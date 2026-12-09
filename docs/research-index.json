@@ -73,6 +73,11 @@
       "id": "D001",
       "title": "When is a pattern evidence of a law?",
       "file": "publications/D001-pattern-and-law.md"
+    },
+    {
+      "id": "L001",
+      "title": "Founder DNA: generative signatures beyond endpoints",
+      "file": "publications/L001-generative-signatures.md"
     }
   ],
   "experiments": [
@@ -115,6 +120,11 @@
       "id": "G07",
       "status": "executed",
       "data": "experiments/G07-results.json"
+    },
+    {
+      "id": "G08",
+      "status": "prospective-draft",
+      "protocol": "experiments/G08-protocol.md"
     }
   ]
 }

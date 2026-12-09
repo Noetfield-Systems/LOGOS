@@ -30,9 +30,7 @@ Approximately 80% mathematical, computational and empirical inquiry; 20% philoso
 
 ## Public research journal
 
-![Conceptual invariant diagram](assets/order.svg)
-
-[Position paper P001](publications/P001-generative-order.md) · [Dialogue D001](publications/D001-pattern-and-law.md) · [Editorial standard](docs/editorial.md) · [Citation](CITATION.cff) · [Registry status](docs/registration.md) · [Portal source](site/README.md)
+[Publications](publications/README.md) · [Editorial method](docs/editorial.md) · [Portal source and build](site/README.md) · [Laboratory data](experiments/README.md) · [Citation](CITATION.md)
 
 ## Explore
 
@@ -61,4 +59,11 @@ Preserve surprising observations, alternative explanations and negative results.
 
 ## Research record
 [Provenance and founder-originated concepts](PROVENANCE.md) · [How to cite](CITATION.cff) · [Comparative research](research/11-comparative-research.md). [G04–G07](experiments/README.md) add a preliminary historical recurrence atlas, parameterized operator reuse, update-rule selection and exact relational information access. Existing G01–G03 remain unchanged. These are bounded research demonstrations, not claims of universal laws or an independent foundation model.
+
+
+
+## Cite, examine and contribute
+[Versioned citation guide](CITATION.md) · [Claim provenance](docs/claim-provenance.json) · [Research participation](docs/international-dialogue.md). The record distinguishes founder-originated conjectures, established methods, AI-assisted formulations and measured results. All researchers are invited to propose mathematical refinements, competing explanations and replications.
+
+[Position paper L001: Founder DNA](publications/L001-generative-signatures.md) · [Publication and registration](docs/registration.md) · [G08 prospective protocol](experiments/G08-protocol.md).
 

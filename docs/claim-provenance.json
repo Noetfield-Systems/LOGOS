@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "recordDate": "2026-12-08",
+  "attribution": "Public project founder, Noetfield Systems; AI-assisted analytical and engineering development",
+  "claims": [
+    {
+      "id": "FDNA-01",
+      "name": "Founder DNA: generative trajectory and opportunity formation",
+      "origin": "project founder, Noetfield Systems",
+      "status": "founding hypothesis",
+      "firstPublicCommit": "027b93738903df167394dd66943ccb7a3edd083e",
+      "source": "research/04-founder-dna.md",
+      "development": "publications/L001-generative-signatures.md",
+      "publicAnchor": "https://github.com/Noetfield-Systems/LOGOS/blob/027b93738903df167394dd66943ccb7a3edd083e/research/04-founder-dna.md"
+    },
+    {
+      "id": "OOI-01",
+      "name": "Ocean of Information — mathematical and relational dimensions",
+      "origin": "project founder, Noetfield Systems",
+      "status": "founding conjecture",
+      "firstPublicCommit": "027b93738903df167394dd66943ccb7a3edd083e",
+      "source": "research/06-information-ocean.md",
+      "development": "research/11-comparative-research.md",
+      "publicAnchor": "https://github.com/Noetfield-Systems/LOGOS/blob/027b93738903df167394dd66943ccb7a3edd083e/research/06-information-ocean.md"
+    }
+  ]
+}
