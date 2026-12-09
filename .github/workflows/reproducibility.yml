@@ -21,3 +21,21 @@ jobs:
                       assert (p.parent / target.split('#')[0]).exists(), (str(p),target)
           print('PASS internal Markdown links')
           PY
+
+  release:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: reproduce
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Publish fixed version if absent
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view v0.1.0 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "v0.1.0 already exists; preserve immutable tag"
+          else
+            gh release create v0.1.0 --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "LOGOS — Research corpus v0.1.0" --notes "Founding research, G01–G07 and G06b, dated provenance, L001 and citation guidance. No blanket license, external DOI or preregistration is claimed."
+          fi
+
