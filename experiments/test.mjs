@@ -29,3 +29,11 @@ const {geometry}=await import('./G15-geometry.mjs');nextCompare(geometry(),await
 
 
 const g16=JSON.parse(execFileSync(process.execPath,['experiments/G16-369-arithmetic.mjs'],{encoding:'utf8'}));assert.deepEqual(g16,await saved('G16'));assert.equal(g16.method.totalAssertions,150000);assert.deepEqual(g16.results.powersOfTwoModulo9.values,[1,2,4,8,7,5]);assert.equal(g16.results.decimalRepetendOfOneSeventh.digits,'142857');assert.deepEqual([...new Set(g16.results.multiplesOfThreeDigitalRoots.map(x=>x.digitalRoot))],[3,6,9]);console.log('PASS G16 exact arithmetic: 150,000 base-general digital-root assertions and distinct 3-6-9 cycles');
+
+
+const g20Calculated=JSON.parse(execFileSync(process.execPath,['experiments/G20-kepler223-ratio-check.mjs'],{encoding:'utf8'}));
+const g20Archived=JSON.parse(await readFile(new URL('./G20-kepler223-ratio-results.json',import.meta.url),'utf8'));
+assert.deepEqual(g20Calculated,g20Archived,'G20-A sourced ratio replay');
+assert.deepEqual(g20Calculated.comparisons.map(x=>x.targetRatio),[4/3,3/2,4/3]);
+assert(g20Calculated.comparisons.every(x=>Math.abs(x.outerToInnerPeriodRatio-x.targetRatio)<0.002));
+console.log('PASS G20-A Kepler-223 period-ratio arithmetic reproduced from sourced NASA Exoplanet Archive DR25 central periods');
