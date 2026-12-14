@@ -61,6 +61,11 @@
       "id": "11",
       "title": "Distinct contributions and related methods",
       "file": "research/11-comparative-research.md"
+    },
+    {
+      "id": "13",
+      "title": "Numerical families, cosmic harmony and meaningful recurrence",
+      "file": "research/13-number-patterns-and-cosmic-order.md"
     }
   ],
   "publications": [
@@ -169,6 +174,12 @@
       "status": "executed-exploratory",
       "source": "experiments/G15-geometry.mjs",
       "data": "experiments/G15-results.json"
+    },
+    {
+      "id": "G16",
+      "status": "executed-exact-arithmetic",
+      "source": "experiments/G16-369-arithmetic.mjs",
+      "data": "experiments/G16-results.json"
     }
   ]
 }
