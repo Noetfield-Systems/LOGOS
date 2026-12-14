@@ -209,9 +209,11 @@
     },
     {
       "id": "G20",
-      "status": "executed-literature-screen",
-      "purpose": "G20-A comparative matrix completed; G20-B orbital-data and resonant-angle analysis and G20-C cross-domain comparison remain unexecuted.",
-      "source": "research/15-harmonic-ratios-and-physical-resonance.md"
+      "status": "executed-literature-screen-and-ratio-arithmetic",
+      "purpose": "G20-A completed; G20-B uncertainty-aware orbital-data/resonant-angle analysis and G20-C cross-domain comparison remain unexecuted.",
+      "source": "experiments/G20-kepler223-ratio-check.mjs",
+      "data": "experiments/G20-kepler223-ratio-results.json",
+      "research_note": "research/15-harmonic-ratios-and-physical-resonance.md"
     }
   ]
 }
