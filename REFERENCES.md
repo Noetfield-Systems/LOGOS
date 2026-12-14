@@ -37,4 +37,14 @@ Further reading: Kolmogorov, Chaitin, Solomonoff, Levin, Koopman, Takens, Mandel
 - Johannes Kepler, *Harmonices Mundi* (1619), Book V, translated text: https://www.skyscript.co.uk/pdf/pubs/texts/kepler/harmonies/docs/Kepler_harmonies-of-the-world_Wallis.pdf.
 - Mean-motion resonance and resonant-angle dynamics: https://link.springer.com/article/10.1007/s11214-024-01049-2.
 
-These sources contain different kinds of claims and are not interchangeable. Consult the [R013 dossier](research/13-number-patterns-and-cosmic-order.md) and [R014 / G19 source atlas](research/14-plato-ikhwan-numerical-harmony.md) for relationship labels and the distinction between primary statements, scholarly interpretation, mathematical results, physical mechanisms and symbolic hypotheses.
+## G20 — orbital resonance and physical dynamics
+
+- Lari & Saillenfest (2024), “The nature of the Laplace resonance between the Galilean moons,” *Celestial Mechanics and Dynamical Astronomy*: https://doi.org/10.1007/s10569-024-10191-6.
+- NASA, Europa facts and the Io–Europa–Ganymede 1:2:4 period relation: https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/.
+- NASA, Ganymede facts and approximate orbital period: https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/.
+- NASA, Enceladus and its 2:1 period relation with Dione: https://science.nasa.gov/saturn/moons/enceladus/; Dione: https://science.nasa.gov/saturn/moons/dione/.
+- Malhotra & Ito (2022), “Pluto near the edge of chaos,” *PNAS*: https://doi.org/10.1073/pnas.2118692119.
+- Mills et al. (2016), “A resonant chain of four transiting, sub-Neptune planets,” *Nature*: https://doi.org/10.1038/nature17445; NASA Science overview: https://science.nasa.gov/universe/exoplanets/dance-of-the-sub-neptunes-a-planetary-system-in-resonance/.
+- NASA Exoplanet Archive, Kepler-223: https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-223.
+
+These sources contain different kinds of claims and are not interchangeable. Consult the [R013 dossier](research/13-number-patterns-and-cosmic-order.md), [R014 / G19 source atlas](research/14-plato-ikhwan-numerical-harmony.md) and [R015 / G20-A comparison](research/15-harmonic-ratios-and-physical-resonance.md) for relationship labels and distinctions among primary statements, historical synthesis, exact arithmetic, physical mechanisms and symbolic hypotheses.
