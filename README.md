@@ -102,3 +102,6 @@ Preserve surprising observations, alternative explanations and negative results.
 
 
 [Private numerical-observation recorder](observatory/numerical-observations.mjs) · [Recorder usage and privacy](observatory/README.md) · [3–6–9 historical lineage research](research/13-number-patterns-and-cosmic-order.md).
+
+
+[G19 initial historical source atlas — Plato, the Ikhwān al-Ṣafāʾ, manuscript transmission and numerical harmony](research/14-plato-ikhwan-numerical-harmony.md).
