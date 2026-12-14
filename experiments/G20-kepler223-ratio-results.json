@@ -12,7 +12,7 @@
   },
   "comparisons": [
     {
-      "pair": "Kepler-223 c / b",
+      "pair": "Kepler-223 c / Kepler-223 b",
       "outerPeriodDays": 9.84824649,
       "innerPeriodDays": 7.38443269,
       "outerToInnerPeriodRatio": 1.333649706542318,
@@ -20,7 +20,7 @@
       "relativeDeviationPct": 0.02372799067387188
     },
     {
-      "pair": "Kepler-223 d / c",
+      "pair": "Kepler-223 d / Kepler-223 c",
       "outerPeriodDays": 14.78767172,
       "innerPeriodDays": 9.84824649,
       "outerToInnerPeriodRatio": 1.5015537776207712,
@@ -28,7 +28,7 @@
       "relativeDeviationPct": 0.10358517471809048
     },
     {
-      "pair": "Kepler-223 e / d",
+      "pair": "Kepler-223 e / Kepler-223 d",
       "outerPeriodDays": 19.7243672,
       "innerPeriodDays": 14.78767172,
       "outerToInnerPeriodRatio": 1.3338385902442795,
