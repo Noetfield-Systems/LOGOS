@@ -26,3 +26,6 @@ execFileSync(process.execPath,['observatory/test.mjs'],{stdio:'inherit'});
 
 const {geometry}=await import('./G15-geometry.mjs');nextCompare(geometry(),await saved('G15'),'G15');console.log('PASS G15 geometry and finite counterexample replay');
 
+
+
+const g16=JSON.parse(execFileSync(process.execPath,['experiments/G16-369-arithmetic.mjs'],{encoding:'utf8'}));assert.deepEqual(g16,await saved('G16'));assert.equal(g16.method.totalAssertions,150000);assert.deepEqual(g16.results.powersOfTwoModulo9.values,[1,2,4,8,7,5]);assert.equal(g16.results.decimalRepetendOfOneSeventh.digits,'142857');assert.deepEqual([...new Set(g16.results.multiplesOfThreeDigitalRoots.map(x=>x.digitalRoot))],[3,6,9]);console.log('PASS G16 exact arithmetic: 150,000 base-general digital-root assertions and distinct 3-6-9 cycles');
