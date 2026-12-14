@@ -27,6 +27,7 @@ Approximately 80% mathematical, computational and empirical inquiry; 20% philoso
 | [Computational intelligence](research/07-computational-intelligence.md) | Can discovered mathematics change the capabilities and developmental laws of intelligence? |
 | [Consciousness and reception](research/08-consciousness.md) | How do cognition, information access and neural dynamics relate? |
 | [God, cosmos and fundamental order](research/09-fundamental-order.md) | What interpretations of intelligible order are compatible with different accounts of reality? |
+| [Numerical families and cosmic order](research/13-number-patterns-and-cosmic-order.md) | How have numbers, 3–6–9, harmony, synchronicity and Logos been connected across historical traditions? |
 
 ## Public research journal
 
@@ -95,3 +96,6 @@ Preserve surprising observations, alternative explanations and negative results.
 
 [Research corpus releases](https://github.com/Noetfield-Systems/LOGOS/releases) · [G14 archived execution](experiments/G14-ci-summary.json).
 
+
+
+[3–6–9 numerical lineage research](research/13-number-patterns-and-cosmic-order.md) · [G16 exact arithmetic experiment](experiments/G16-369-arithmetic.mjs) · [G16 results](experiments/G16-results.json).
