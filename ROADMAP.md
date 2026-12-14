@@ -30,6 +30,8 @@ G08/G10–G12 executed bounded studies. Open: unknown transforms beyond supplied
 - G17: private numerical-observation recorder implemented at [observatory/numerical-observations.mjs](observatory/numerical-observations.mjs). The instrument is local-only and tested; no Founder observation dataset has yet been imported.
 - G18: cross-context recurrence and correspondence analysis over an owner-supplied observation series, preserving source type, exact string, timestamp and contemporaneous note.
 - [G19 initial source atlas / R014](research/14-plato-ikhwan-numerical-harmony.md) completed: Plato's *Timaeus*, the Ikhwān al-Ṣafāʾ, Judeo-Arabic manuscript reception and Kepler/modern orbital-resonance comparison. Remaining work: full primary-text exegesis and manuscript-level collation.
-- G20: natural and astronomical frequency, harmonic-ratio and recurrence studies extending G02/G04/G13; not yet executed.
+- [G20-A / R015 — Harmonic ratios and physical resonance](research/15-harmonic-ratios-and-physical-resonance.md) completed as a literature-screen matrix. It compares Plato's 2:1, 3:2, 4:3 and 9:8 harmonic ratios with selected satellite, planetary and exoplanet resonances, while distinguishing numerical correspondence from a physical mechanism.
+- G20-B: source dated orbital elements/ephemerides, calculate ratio uncertainties and test resonant angles, including libration versus circulation; not yet executed.
+- G20-C: compare independently validated physical resonance structures with historical ratios; not yet executed.
 
-G17 is implemented and tested. G18 awaits an owner-supplied observation series; no Founder observation dataset has been imported or inferred. G19 has an initial source-backed atlas, while its full primary-text analysis remains open. G20 remains planned.
+G17 is implemented and tested. G18 awaits an owner-supplied observation series; no Founder observation dataset has been imported or inferred. G19 has an initial source-backed atlas, while full primary-text exegesis remains open. G20-A is a literature synthesis only; no new ephemeris fit or N-body simulation is claimed.
