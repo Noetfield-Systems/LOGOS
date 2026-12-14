@@ -44,6 +44,10 @@ Approximately 80% mathematical, computational and empirical inquiry; 20% philoso
 
 LOGOS studies laws and discovery. [Singularity](https://github.com/Noetfield-Systems/Singularity) studies the future and horizons of intelligence. The projects are complementary, not duplicates.
 
+## AI interaction and research integrity
+
+[AI interaction integrity and research data-connection charter](docs/ai-interaction-integrity-charter.md) · [Founder-reported AI research-assistance incident](https://github.com/Noetfield-Systems/CHATGPT/blob/main/incidents/INC-2026-12-14-001.md)
+
 ## Research practice
 
 Observe → identify candidate structure → formulate → derive computational mechanisms → test → revise → apply.
