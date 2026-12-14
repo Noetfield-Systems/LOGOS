@@ -82,3 +82,17 @@ Exact arithmetic experiment, not a natural-world observation study. The script c
 These structures must not be conflated: the first is a modular multiplication cycle, the second is a repeating decimal governed by the order of 10 modulo 7, and the third is the digital-root set of multiples of 3. Powers of three (1, 3, 9, 27, 81, 243, 729) are separately enumerated.
 
 [Source](G16-369-arithmetic.mjs) · [Raw result](G16-results.json) · [Full historical and conceptual lineage](../research/13-number-patterns-and-cosmic-order.md). Run `node experiments/G16-369-arithmetic.mjs`; reproduce against the archived result with `node experiments/test.mjs`. This proves the stated arithmetic identities only; it does not test personal observations, natural occurrences, synchronicity or a physical mechanism.
+
+
+## G20-A — Harmonic-ratio and orbital-resonance literature screen (executed)
+
+The literature matrix in [R015](../research/15-harmonic-ratios-and-physical-resonance.md) compares ancient musical ratios with four documented orbital cases: Enceladus–Dione, Io–Europa–Ganymede, Neptune–Pluto and Kepler-223. It separates numerical commensurability from a dynamically verified resonance and distinguishes both from symbolic interpretation. In particular, the 2024 dynamical analysis of the Galilean moons finds a current true three-body Laplace resonance, not two independent genuine 2:1 resonances under its phase-space criterion.
+
+A reproducible arithmetic sub-check uses the NASA Exoplanet Archive DR25 central periods for Kepler-223 b–e. It computes the adjacent period ratios and their relative deviations from 4:3, 3:2 and 4:3. The results are archived in [G20-kepler223-ratio-results.json](G20-kepler223-ratio-results.json); the sourced inputs are [G20-kepler223-periods.json](G20-kepler223-periods.json), and the calculation is [G20-kepler223-ratio-check.mjs](G20-kepler223-ratio-check.mjs).
+
+Run:
+
+    node experiments/G20-kepler223-ratio-check.mjs
+    node experiments/test.mjs
+
+This verifies ratio arithmetic only. It is not a new ephemeris fit, uncertainty propagation, resonant-angle integration or N-body simulation. The dynamical interpretation is grounded in the cited literature, not inferred from numerical closeness alone.
