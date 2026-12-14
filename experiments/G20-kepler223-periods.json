@@ -1,0 +1,31 @@
+{
+  "experiment": "G20-A",
+  "system": "Kepler-223",
+  "unit": "Earth days",
+  "catalog": "NASA Exoplanet Archive, DR25 central orbital periods",
+  "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-223",
+  "accessed": "2026-12-14",
+  "note": "Catalogued central values, not a new orbit fit. Uncertainties are recorded for provenance but not propagated here; covariance assumptions need explicit treatment.",
+  "planets": [
+    {
+      "name": "Kepler-223 b",
+      "period_days": 7.38443269,
+      "reported_uncertainty_days": 0.00002959
+    },
+    {
+      "name": "Kepler-223 c",
+      "period_days": 9.84824649,
+      "reported_uncertainty_days": 0.00003668
+    },
+    {
+      "name": "Kepler-223 d",
+      "period_days": 14.78767172,
+      "reported_uncertainty_days": 0.00005584
+    },
+    {
+      "name": "Kepler-223 e",
+      "period_days": 19.7243672,
+      "reported_uncertainty_days": 0.0001324
+    }
+  ]
+}
