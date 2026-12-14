@@ -61,7 +61,7 @@ The powers-of-three progression is:
 
 When the arithmetic and harmonic means are inserted, one published reconstruction of the expanded sequence is 1, 4/3, 3/2, 2, 8/3, 3, 4, 9/2, 16/3, 6, 8, 9, 27/2, 18, 27. Thus 3, 6 and 9 do all occur in the completed numerical construction, while the original seven portions are arranged as the two branches 1–2–4–8 and 1–3–9–27. This is a documented Platonic harmonic construction, not the same thing as the later decimal 3–6–9 numerology; the relationship is a strong historical and mathematical correspondence worth studying in its own right. The sequence and means are discussed explicitly in the modern scholarly treatment of Timaeus 35b–36a.
 
-**Research use:** Compare the Timaeus construction with the decimal 3–6–9 family, Gurdjieff’s Enneagram and Pythagorean harmonics. Distinguish exact arithmetic correspondence from later symbolic interpretation.
+**Research use:** Compare the Timaeus construction with the decimal 3–6–9 family, Gurdjieff’s Enneagram and Pythagorean harmonics. Distinguish exact arithmetic correspondence from later symbolic interpretation. The extended G19 source atlas now examines the historical and manuscript links between Plato, the Ikhwān al-Ṣafāʾ and later traditions: [R014](14-plato-ikhwan-numerical-harmony.md).
 
 Sources:
 - Plato, Timaeus 35a–36d, Greek text and translation: https://adfonteslibrary.org/work-plato-timaeus
