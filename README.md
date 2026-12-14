@@ -99,3 +99,6 @@ Preserve surprising observations, alternative explanations and negative results.
 
 
 [3–6–9 numerical lineage research](research/13-number-patterns-and-cosmic-order.md) · [G16 exact arithmetic experiment](experiments/G16-369-arithmetic.mjs) · [G16 results](experiments/G16-results.json).
+
+
+[Private numerical-observation recorder](observatory/numerical-observations.mjs) · [Recorder usage and privacy](observatory/README.md) · [3–6–9 historical lineage research](research/13-number-patterns-and-cosmic-order.md).
