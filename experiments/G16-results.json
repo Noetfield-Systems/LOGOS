@@ -1,0 +1,151 @@
+{
+  "experiment": "G16",
+  "title": "Decimal 3-6-9 arithmetic and cross-base digital-root identity",
+  "status": "executed_exact_arithmetic",
+  "method": {
+    "digitalRootIdentity": "For positive n in base b, the digital root is congruent to n modulo (b-1), with residue 0 represented by b-1.",
+    "basesTested": "2 through 16",
+    "integersPerBase": 10000,
+    "totalAssertions": 150000
+  },
+  "results": {
+    "baseChecks": [
+      {
+        "base": 2,
+        "checked": 10000,
+        "pass": true
+      },
+      {
+        "base": 3,
+        "checked": 10000,
+        "pass": true
+      },
+      {
+        "base": 4,
+        "checked": 10000,
+        "pass": true
+      },
+      {
+        "base": 5,
+        "checked": 10000,
+        "pass": true
+      },
+      {
+        "base": 6,
+        "checked": 10000,
+        "pass": true
+      },
+      {
+        "base": 7,
+        "checked": 10000,
+        "pass": true
+      },
+      {
+        "base": 8,
+        "checked": 10000,
+        "pass": true
+      },
+      {
+        "base": 9,
+        "checked": 10000,
+        "pass": true
+      },
+      {
+        "base": 10,
+        "checked": 10000,
+        "pass": true
+      },
+      {
+        "base": 11,
+        "checked": 10000,
+        "pass": true
+      },
+      {
+        "base": 12,
+        "checked": 10000,
+        "pass": true
+      },
+      {
+        "base": 13,
+        "checked": 10000,
+        "pass": true
+      },
+      {
+        "base": 14,
+        "checked": 10000,
+        "pass": true
+      },
+      {
+        "base": 15,
+        "checked": 10000,
+        "pass": true
+      },
+      {
+        "base": 16,
+        "checked": 10000,
+        "pass": true
+      }
+    ],
+    "powersOfTwoModulo9": {
+      "values": [
+        1,
+        2,
+        4,
+        8,
+        7,
+        5
+      ],
+      "repeatedValue": 1,
+      "preperiod": 0,
+      "period": 6
+    },
+    "decimalRepetendOfOneSeventh": {
+      "digits": "142857",
+      "preperiod": 0,
+      "period": 6
+    },
+    "powersOfThree": [
+      1,
+      3,
+      9,
+      27,
+      81,
+      243,
+      729
+    ],
+    "multiplesOfThreeDigitalRoots": [
+      {
+        "n": 3,
+        "digitalRoot": 3
+      },
+      {
+        "n": 6,
+        "digitalRoot": 6
+      },
+      {
+        "n": 9,
+        "digitalRoot": 9
+      },
+      {
+        "n": 12,
+        "digitalRoot": 3
+      },
+      {
+        "n": 15,
+        "digitalRoot": 6
+      },
+      {
+        "n": 18,
+        "digitalRoot": 9
+      }
+    ]
+  },
+  "interpretation": {
+    "distinctStructures": [
+      "1,2,4,8,7,5 is the powers-of-two cycle modulo 9.",
+      "1,4,2,8,5,7 is the repeating decimal block of 1/7.",
+      "3,6,9 are the possible decimal digital roots of positive multiples of 3."
+    ],
+    "scope": "Exact arithmetic only. This experiment does not test observations in nature, personal number sightings, physical frequency, causation, synchronicity or metaphysical interpretations."
+  }
+}
