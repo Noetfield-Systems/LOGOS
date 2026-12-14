@@ -94,11 +94,11 @@ The qualification is important. The Ikhwān combine several traditions. Their sy
 
 Owen Wright's *On Music: An Arabic Critical Edition and English Translation of Epistle 5* (Oxford University Press / Institute of Ismaili Studies, 2011) provides a critical Arabic text alongside an annotated English translation. The edition addresses technical, scientific and mathematical questions as well as the cosmic, psychological and spiritual dimensions of music.
 
-This is the correct primary-text entry point for a close reading. General summaries should not substitute for it when interpreting a particular passage or technical term.
+This is the correct critical-edition entry point for a close reading. A Cambridge review confirms the bibliographic details; general summaries should not substitute for the Arabic text and annotation when interpreting a particular passage or technical term. See also the separate critical edition of Epistles 6–8, *On Composition and the Arts*, for the related proportions material.
 
 Sources:
 - Stanford Encyclopedia of Philosophy, “Ikhwān al-Ṣafāʾ”: https://plato.stanford.edu/entries/ikhwan-al-safa/
-- Owen Wright (ed. and trans.), *On Music*, Epistle 5, Oxford University Press / Institute of Ismaili Studies: https://global.oup.com/academic/product/epistles-of-the-brethren-of-purity-on-music-9780199593989
+- Owen Wright (ed. and trans.), *On Music*, Epistle 5, Oxford University Press / Institute of Ismaili Studies: https://www.iis.ac.uk/news/2012/december/latest-volume-on-music-in-epistles-of-the-brethren-of-purity-series-published/
 - Institute of Ismaili Studies, publication note on the critical edition and its intellectual context: https://www.iis.ac.uk/news/2012/december/latest-volume-on-music-in-epistles-of-the-brethren-of-purity-series-published/
 
 Relationship: **CLOSE HISTORICAL AND CONCEPTUAL CONTINUITY** with Greek mathematical and Pythagorean traditions; **MEDIEVAL SYNTHESIS**, not simple copying.
