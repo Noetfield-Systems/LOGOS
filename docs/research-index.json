@@ -185,6 +185,27 @@
       "status": "executed-exact-arithmetic",
       "source": "experiments/G16-369-arithmetic.mjs",
       "data": "experiments/G16-results.json"
+    },
+    {
+      "id": "G17",
+      "status": "implemented-private-observation-recorder",
+      "source": "observatory/numerical-observations.mjs",
+      "test": "observatory/numerical-observations.test.mjs"
+    },
+    {
+      "id": "G18",
+      "status": "planned-requires-owner-supplied-observation-series",
+      "purpose": "Cross-context recurrence and correspondence analysis; no personal dataset imported."
+    },
+    {
+      "id": "G19",
+      "status": "executed-initial-historical-source-atlas",
+      "source": "research/14-plato-ikhwan-numerical-harmony.md"
+    },
+    {
+      "id": "G20",
+      "status": "planned",
+      "purpose": "Natural and astronomical frequency, harmonic-ratio and recurrence studies."
     }
   ]
 }
