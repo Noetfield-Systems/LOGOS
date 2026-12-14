@@ -125,4 +125,4 @@ Next implementation:
 ### G20-C — Cross-domain comparison
 Only after G20-B, compare independently measured resonant structures with historical musical ratios. Report the degree of numerical correspondence separately from any physical or philosophical interpretation.
 
-**Status:** G20-A completed as a literature-screen matrix. G20-B and G20-C remain unexecuted. No personal observation data were used or inferred.
+**Status:** G20-A completed as a literature-screen matrix plus reproducible arithmetic on NASA Exoplanet Archive DR25 central periods for Kepler-223. Inputs, code and archived output: [period data](../experiments/G20-kepler223-periods.json), [calculation](../experiments/G20-kepler223-ratio-check.mjs), [results](../experiments/G20-kepler223-ratio-results.json). G20-B (uncertainty-aware orbital-data analysis and resonant-angle integration) and G20-C remain unexecuted. No new ephemeris fit, N-body simulation or personal observation analysis is claimed.
