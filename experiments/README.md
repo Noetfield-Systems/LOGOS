@@ -69,3 +69,16 @@ G06's high-scale failures motivated minimax selection across six scale/drift con
 
 [G14 external PMLB benchmark](G14-method.md) verified in CI · [G15 geometry and counterexamples](G15-method.md) executed.
 
+
+
+## G16 — Decimal 3–6–9 arithmetic and numerical cycles (executed)
+
+Exact arithmetic experiment, not a natural-world observation study. The script checks the base-b digital-root identity for bases 2–16 and integers 1–10,000 in each base (150,000 assertions). It also reproduces three distinct structures:
+
+- Powers of two modulo 9: 1, 2, 4, 8, 7, 5, then repeat.
+- Decimal repetend of 1/7: 142857, period 6.
+- Decimal digital roots of positive multiples of 3: 3, 6, 9.
+
+These structures must not be conflated: the first is a modular multiplication cycle, the second is a repeating decimal governed by the order of 10 modulo 7, and the third is the digital-root set of multiples of 3. Powers of three (1, 3, 9, 27, 81, 243, 729) are separately enumerated.
+
+[Source](G16-369-arithmetic.mjs) · [Raw result](G16-results.json) · [Full historical and conceptual lineage](../research/13-number-patterns-and-cosmic-order.md). Run `node experiments/G16-369-arithmetic.mjs`; reproduce against the archived result with `node experiments/test.mjs`. This proves the stated arithmetic identities only; it does not test personal observations, natural occurrences, synchronicity or a physical mechanism.
