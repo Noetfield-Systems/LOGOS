@@ -10,3 +10,24 @@ Initial verified source map and further research directions.
 - Williams & Beer (2010), [Nonnegative Decomposition of Multivariate Information](https://arxiv.org/abs/1004.2515): information redundancy and synergy.
 
 Further reading: Kolmogorov, Chaitin, Solomonoff, Levin, Koopman, Takens, Mandelbrot, renormalization, information geometry, DreamCoder, AutoML-Zero, physical reservoir computing, Jung–Pauli, Bohm, Wheeler, Tegmark and Penrose. These are research directions, not completed reviews.
+
+## Number, harmony, synchronicity and cosmic order
+
+- Plato, Timaeus 35a–36d, World Soul, powers of 2 and 3, means and musical ratios: [Greek/English text](https://adfonteslibrary.org/work-plato-timaeus); see also [Mathematics and Cosmology in Plato's Timaeus](https://doi.org/10.1515/apeiron-2020-0034).
+- Aristotle, Metaphysics A.5, 985b23–987a28, Pythagorean number and musical harmony: [text](https://classics.mit.edu/Aristotle/metaphysics.1.i.html); [SEP: Pythagoreanism](https://plato.stanford.edu/entries/pythagoreanism/).
+- P. D. Ouspensky, In Search of the Miraculous, Law of Three, Law of Seven and Enneagram: [text](https://gurdjieff.work/texts/isotm.pdf); Maurice Nicoll, Psychological Commentaries, Enneagram discussion: [volume 2](https://selfdefinition.org/gurdjieff/maurice-nicoll-directory/Nicoll-Psychological-Commentaries-Gurdjieff-Ouspensky-Vol-2.pdf).
+- C. G. Jung, Synchronicity: An Acausal Connecting Principle, especially CW 8, paragraph 870: [Princeton/JSTOR record](https://www.jstor.org/stable/j.ctt7s94k). Jung, An Astrological Experiment, CW 14, paragraphs 1182–1183, on natural number and archetypal character.
+- Wolfgang Pauli and C. G. Jung, The Interpretation of Nature and the Psyche; David Lindorff, “Psyche, Matter and Synchronicity” (1995): [article](https://static1.squarespace.com/static/52cdf95ae4b0c18dd2d0316a/t/55e17a34e4b0eaca5be8e323/1440840244288/Lindorff%2B-%2Bcomplete%2BPsych%2C%2BMatter%2B%26%2BSynchrocity.PDF).
+- Marie-Louise von Franz, Number and Time: [Northwestern University Press](https://nupress.northwestern.edu/9780810105324/number-and-time/).
+- Ikhwan al-Safa and Pythagorean cosmic harmonies: [SEP entry](https://plato.stanford.edu/entries/ikhwan-al-safa/).
+- Johannes Kepler, Harmonices Mundi (1619): [University of Oklahoma historical exhibit](https://galileo.ou.edu/exhibits/harmony-universe.html).
+- Dao De Jing, chapter 42, Dao–One–Two–Three–myriad things: [Boston University translation collection](https://www.bu.edu/religion/files/pdf/Tao_Teh_Ching_Translations.pdf).
+- Sefer Yetzirah, 3 mother letters, 7 doubles and 12 simple letters: [Oxford manuscript study](https://www.chch.ox.ac.uk/sites/default/files/2023-09/MS-188-study-rev-04012018.pdf).
+- Yijing / I Ching, 8 trigrams and 64 hexagrams: [SEP: Chinese Philosophy of Change](https://plato.stanford.edu/archives/sum2023/entries/chinese-change/).
+- David Bohm, Wholeness and the Implicate Order: [text](https://www.newforestcentre.info/uploads/7/5/7/2/7572906/davidbohm-wholenessandtheimplicateorder.pdf).
+- Eugene Wigner, “The Unreasonable Effectiveness of Mathematics in the Natural Sciences” (1960): [DOI](https://doi.org/10.1002/cpa.3160130102).
+- Max Tegmark, “The Mathematical Universe” (2007): [arXiv](https://arxiv.org/abs/0704.0646).
+- Nikola Tesla, My Inventions (1919), autobiographical account of a personal practice involving multiples of three: [primary text](https://www.ubnt.ni.ac.rs/legacy/images/pdf/Tesla/pdf/1_Autobiografije/1_1_Autobiografije/1919_My_Inventions.pdf).
+- Samuel A. Hambleton, “Vortex-Based Mathematics Is Modular Arithmetic” (2019): [paper](https://wilfried-strecke.ch/web3/wp-content/uploads/2024/12/Vortex-Based_Mathematics_is_Modular_Arit-1.pdf). Compare the exact modular arithmetic with wider interpretations in [the LOGOS R013 dossier](research/13-number-patterns-and-cosmic-order.md).
+
+These sources contain different kinds of claims and are not interchangeable. Consult the R013 dossier for relationship labels and the distinction between primary statements, scholarly interpretation, mathematical results and symbolic hypotheses.
