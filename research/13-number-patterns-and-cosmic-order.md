@@ -363,8 +363,8 @@ Reproduce the mod-9 digital-root law, base-b generalization, powers-of-two cycle
 
 ### G17 — Prospective numerical-observation atlas
 
-**Status:** proposed; no Founder observations imported yet.  
-Use the existing local-only LOGOS Observatory as the storage pattern, extending it with a dedicated observation record for numerical occurrences. Preserve the exact string, timestamp, source class, local context chosen by the owner, image/video reference, and the owner's contemporaneous note. The private source artifacts remain outside the public repository.
+**Status:** recorder implemented; no Founder observations imported yet.  
+The local-only instrument is [observatory/numerical-observations.mjs](../observatory/numerical-observations.mjs), with automated tests and usage documentation. It preserves the exact string, timezone-aware timestamp, source class, capture method, optional context, owner interpretation, media reference and related tags. Raw JSONL records and media remain outside the public repository.
 
 Potential source classes include clocks, vehicle plates, building numbers, phone numbers, receipts, addresses, route identifiers and other encountered numerical strings.
 
