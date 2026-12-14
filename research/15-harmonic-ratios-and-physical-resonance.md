@@ -65,6 +65,16 @@ Sources:
 - NASA Science, “Dance of the sub-Neptunes: a planetary system in resonance”: https://science.nasa.gov/universe/exoplanets/dance-of-the-sub-neptunes-a-planetary-system-in-resonance/
 - NASA Exoplanet Archive, Kepler-223: https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-223
 
+### Kepler-223 numerical calculation record
+
+The calculations above use the DR25 central periods shown by the NASA Exoplanet Archive: b = 7.38443269 d, c = 9.84824649 d, d = 14.78767172 d and e = 19.7243672 d. For each adjacent pair, the ratio is calculated as the outer planet's period divided by the inner planet's period. Relative deviation is \(100\times(R/R_0-1)\), where \(R_0\) is 4/3, 3/2 or 4/3. These arithmetic checks quantify proximity using the catalogued central values; they are not an independent orbit fit, a propagation of period uncertainties, or proof of resonance by themselves. The dynamical evidence is the published transit-timing and resonant-angle analysis by Mills et al. (2016).
+
+| Pair | Archive periods (days) | Calculated outer/inner ratio | Target | Relative deviation |
+|---|---:|---:|---:|---:|
+| Kepler-223 c / b | 9.84824649 / 7.38443269 | 1.3336497 | 4/3 | +0.0237% |
+| Kepler-223 d / c | 14.78767172 / 9.84824649 | 1.5015538 | 3/2 | +0.1036% |
+| Kepler-223 e / d | 19.7243672 / 14.78767172 | 1.3338386 | 4/3 | +0.0379% |
+
 ## 4. What exactly counts as a physical resonance?
 
 For a pair of orbiting bodies, a near-integer ratio of orbital periods or mean motions is a **commensurability**. It is a useful first signal, but by itself it is not always sufficient to establish a dynamical resonance.
