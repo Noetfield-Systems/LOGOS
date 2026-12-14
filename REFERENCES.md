@@ -31,8 +31,8 @@ Further reading: Kolmogorov, Chaitin, Solomonoff, Levin, Koopman, Takens, Mandel
 - Samuel A. Hambleton, “Vortex-Based Mathematics Is Modular Arithmetic” (2019): [paper](https://wilfried-strecke.ch/web3/wp-content/uploads/2024/12/Vortex-Based_Mathematics_is_Modular_Arit-1.pdf). Compare the exact modular arithmetic with wider interpretations in [the LOGOS R013 dossier](research/13-number-patterns-and-cosmic-order.md).
 
 - Plato, *Timaeus* 35a–36d, powers of 2 and 3, means and musical ratios: primary text at https://adfonteslibrary.org/work-plato-timaeus; Cambridge scholarly discussion: https://assets.cambridge.org/97805218/45953/excerpt/9780521845953_excerpt.pdf.
-- Owen Wright (ed. and trans.), *On Music*, Epistle 5 of the Ikhwān al-Ṣafāʾ, Arabic critical edition and English translation: https://global.oup.com/academic/product/epistles-of-the-brethren-of-purity-on-music-9780199593989.
-- Laura Tribuzio (2026), “Searching for Music, Finding Ratios,” on Epistles 5–6 in a fifteenth-century Judeo-Arabic medical manuscript: https://doi.org/10.21071/mijtk.v11i.18763.
+- Owen Wright (ed. and trans.), *On Music*, Epistle 5 of the Ikhwān al-Ṣafāʾ, Arabic critical edition and English translation: https://www.iis.ac.uk/news/2012/december/latest-volume-on-music-in-epistles-of-the-brethren-of-purity-series-published/.
+- Laura Tribuzio (2026), “Searching for Music, Finding Ratios,” on Epistles 5–6 in a fifteenth-century Judeo-Arabic medical manuscript: https://doi.org/10.21071/mijtk.v11i.18763; see its bibliography for Owen Wright's critical edition of Epistle 5 and El-Bizri/de Callataÿ's edition of Epistles 6–8.
 - Ikhwān al-Ṣafāʾ, Greek-source reception and medieval Jewish philosophical influence: https://plato.stanford.edu/entries/ikhwan-al-safa/ and https://plato.sydney.edu.au/entries/arabic-islamic-judaic/.
 - Johannes Kepler, *Harmonices Mundi* (1619), Book V, translated text: https://www.skyscript.co.uk/pdf/pubs/texts/kepler/harmonies/docs/Kepler_harmonies-of-the-world_Wallis.pdf.
 - Mean-motion resonance and resonant-angle dynamics: https://link.springer.com/article/10.1007/s11214-024-01049-2.
