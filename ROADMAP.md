@@ -29,7 +29,7 @@ G08/G10–G12 executed bounded studies. Open: unknown transforms beyond supplied
 - [G16](experiments/G16-369-arithmetic.mjs) executes the exact base-b digital-root identity and separates the powers-of-two mod-9 cycle, the decimal repetend of 1/7 and the 3–6–9 digital-root set.
 - G17: private numerical-observation recorder implemented at [observatory/numerical-observations.mjs](observatory/numerical-observations.mjs). The instrument is local-only and tested; no Founder observation dataset has yet been imported.
 - G18: cross-context recurrence and correspondence analysis over an owner-supplied observation series, preserving source type, exact string, timestamp and contemporaneous note.
-- G19: primary-source historical-symbolic correspondence atlas, with explicit relationship labels.
-- G20: natural and astronomical frequency, harmonic-ratio and recurrence studies extending G02/G04/G13.
+- [G19 initial source atlas / R014](research/14-plato-ikhwan-numerical-harmony.md) completed: Plato's *Timaeus*, the Ikhwān al-Ṣafāʾ, Judeo-Arabic manuscript reception and Kepler/modern orbital-resonance comparison. Remaining work: full primary-text exegesis and manuscript-level collation.
+- G20: natural and astronomical frequency, harmonic-ratio and recurrence studies extending G02/G04/G13; not yet executed.
 
-G17–G20 are planned research work, not executed studies. No Founder observation dataset has been imported or inferred.
+G17 is implemented and tested. G18 awaits an owner-supplied observation series; no Founder observation dataset has been imported or inferred. G19 has an initial source-backed atlas, while its full primary-text analysis remains open. G20 remains planned.
