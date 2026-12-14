@@ -27,7 +27,7 @@ G08/G10–G12 executed bounded studies. Open: unknown transforms beyond supplied
 
 - [R013 — Numerical families, cosmic harmony and meaningful recurrence](research/13-number-patterns-and-cosmic-order.md) maps Plato, Pythagoreanism, Gurdjieff–Ouspensky, Jung–Pauli, Ikhwan al-Safa, Kepler, Daoist, Jewish mystical and modern mathematical lineages.
 - [G16](experiments/G16-369-arithmetic.mjs) executes the exact base-b digital-root identity and separates the powers-of-two mod-9 cycle, the decimal repetend of 1/7 and the 3–6–9 digital-root set.
-- G17: private prospective numerical-observation atlas, extending the existing local-only Observatory without publishing personal identifiers or raw private records.
+- G17: private numerical-observation recorder implemented at [observatory/numerical-observations.mjs](observatory/numerical-observations.mjs). The instrument is local-only and tested; no Founder observation dataset has yet been imported.
 - G18: cross-context recurrence and correspondence analysis over an owner-supplied observation series, preserving source type, exact string, timestamp and contemporaneous note.
 - G19: primary-source historical-symbolic correspondence atlas, with explicit relationship labels.
 - G20: natural and astronomical frequency, harmonic-ratio and recurrence studies extending G02/G04/G13.
