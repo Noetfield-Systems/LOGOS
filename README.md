@@ -105,3 +105,6 @@ Preserve surprising observations, alternative explanations and negative results.
 
 
 [G19 initial historical source atlas — Plato, the Ikhwān al-Ṣafāʾ, manuscript transmission and numerical harmony](research/14-plato-ikhwan-numerical-harmony.md).
+
+
+[G20-A / R015 — Harmonic ratios and physical resonance: comparative matrix](research/15-harmonic-ratios-and-physical-resonance.md).
