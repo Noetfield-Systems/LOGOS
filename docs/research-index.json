@@ -71,6 +71,11 @@
       "id": "14",
       "title": "Plato, the Brethren of Purity and the historical life of numerical harmony",
       "file": "research/14-plato-ikhwan-numerical-harmony.md"
+    },
+    {
+      "id": "15",
+      "title": "Harmonic ratios and physical resonance: a comparative matrix",
+      "file": "research/15-harmonic-ratios-and-physical-resonance.md"
     }
   ],
   "publications": [
@@ -204,8 +209,9 @@
     },
     {
       "id": "G20",
-      "status": "planned",
-      "purpose": "Natural and astronomical frequency, harmonic-ratio and recurrence studies."
+      "status": "executed-literature-screen",
+      "purpose": "G20-A comparative matrix completed; G20-B orbital-data and resonant-angle analysis and G20-C cross-domain comparison remain unexecuted.",
+      "source": "research/15-harmonic-ratios-and-physical-resonance.md"
     }
   ]
 }
