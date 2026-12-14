@@ -34,4 +34,4 @@ G08/G10–G12 executed bounded studies. Open: unknown transforms beyond supplied
 - G20-B: source dated orbital elements/ephemerides, calculate ratio uncertainties and test resonant angles, including libration versus circulation; not yet executed.
 - G20-C: compare independently validated physical resonance structures with historical ratios; not yet executed.
 
-G17 is implemented and tested. G18 awaits an owner-supplied observation series; no Founder observation dataset has been imported or inferred. G19 has an initial source-backed atlas, while full primary-text exegesis remains open. G20-A is a literature synthesis only; no new ephemeris fit or N-body simulation is claimed.
+G17 is implemented and tested. G18 awaits an owner-supplied observation series; no Founder observation dataset has been imported or inferred. G19 has an initial source-backed atlas, while full primary-text exegesis remains open. G20-A includes reproducible period-ratio arithmetic on NASA Exoplanet Archive DR25 central values for Kepler-223. G20-B's uncertainty-aware resonant-angle analysis and any new ephemeris fit or N-body simulation remain unexecuted.
