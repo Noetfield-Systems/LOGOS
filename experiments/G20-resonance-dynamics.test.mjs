@@ -4,6 +4,8 @@ import { runG20, evaluateResonantArgument, unwrapDegrees, summarizeAngleSeries }
 const result = await runG20();
 const replay = await runG20();
 assert.deepEqual(result, replay, "G20-B deterministic replay");
+const archived = JSON.parse(await (await import("node:fs/promises")).readFile(new URL("./G20-resonance-results.json", import.meta.url), "utf8"));
+assert.deepEqual(result, archived, "G20-B archived result replay");
 assert.equal(result.periodUncertaintyAnalysis.draws, 100000);
 assert.equal(result.periodUncertaintyAnalysis.results.length, 3);
 assert.deepEqual(result.periodUncertaintyAnalysis.results.map(x => x.id), ["b-c", "c-d", "d-e"]);
