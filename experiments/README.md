@@ -147,3 +147,37 @@ Run:
 
     python experiments/G24_number_wave_analysis.py --out-dir G24-output
     python -m unittest discover -s experiments -p 'test_G24*.py' -v
+
+
+## G21 — Fractal dimension from binary images (synthetic reference executed)
+
+[G21 method and limits](G21-method.md) · [implementation](G21_fractal_dimension.py) · [result JSON](G21-results.json) · [box-count fit](G21-box-counting-fit.svg) · [NASA candidate-image provenance](G21-data-provenance.json).
+
+The depth-5 Sierpiński carpet (243×243 raster) gives occupied counts 32768, 4096, 512, 64, 8 at box widths 1, 3, 9, 27, 81. The aligned estimate is 1.8927892607143721 versus exact log(8)/log(3)=1.892789260714372, with R²=1.0. Alternate half-box origins range down to approximately 1.75281. No NASA river/delta image was analyzed; a reviewed channel mask is required before making a hydrological claim.
+
+Run:
+
+    python experiments/G21_fractal_dimension.py --out-dir G21-output
+    python -m unittest discover -s experiments -p 'test_G21_G22_G23.py' -v
+
+## G22 — Orbital-period commensurability scanner (curated source-backed run)
+
+[G22 method](G22-method.md) · [Python scanner](G22_orbital_ratio_scanner.py) · [18-row NSSDC source catalogue](G22-period-catalog.csv) · [data provenance](G22-data-provenance.json) · [scan summary](G22-results.json).
+
+Default parameters: reduced p:q ratios with p,q≤8; 1% relative-error tolerance; Laplace-type triplet detuning threshold 1%. Executed subset: 18 satellite records, 13 pair candidates and 2 three-body candidates. Candidates are not dynamical resonance confirmations. Use the existing G20 angle-analysis machinery for deeper checks.
+
+Run:
+
+    python experiments/G22_orbital_ratio_scanner.py --output experiments/G22-results.json
+    python -m unittest discover -s experiments -p 'test_G22_G23.py' -v
+
+## G23 — Chladni plate mode and nodal geometry model
+
+[G23 method and limitations](G23-method.md) · [Python simulator](G23_chladni_plate.py) · [executed mode results](G23-results.json).
+
+An ideal simply-supported Kirchhoff–Love rectangular plate model computes natural frequencies and nodal lines for five modes using stated material and geometry parameters. The run emits SVG mode maps. Gold markers are illustrative; no granular-dynamics or physical plate measurement is claimed.
+
+Run:
+
+    python experiments/G23_chladni_plate.py --out-dir G23-output
+    python -m unittest discover -s experiments -p 'test_G22_G23.py' -v
