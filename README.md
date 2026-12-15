@@ -117,3 +117,16 @@ Preserve surprising observations, alternative explanations and negative results.
 
 
 [G24 — deterministic arithmetic audit and illustrative acoustic beat experiment](experiments/G24-method.md) · [executable Python source](experiments/G24_number_wave_analysis.py) · [reproducibility tests](experiments/test_G24_number_wave_analysis.py). G24 separates unitless observed values from the explicit 313/314 Hz sound-demo assumption.
+
+
+## Fractal, resonance and vibrational laboratory continuation
+
+[R016 — Fractal scaling, orbital commensurability and vibrational geometry](research/16-fractal-resonance-and-vibrational-structure.md).
+
+- [G18 — Source-aware private numerical-observation analysis](observatory/G18-method.md); extends G17 without publishing personal observation records.
+- [G21 — Fractal dimension from binary images](experiments/G21-method.md); exact Sierpiński reference plus grid-origin sensitivity, with a documented real-image pathway.
+- [G22 — Orbital-period commensurability scanner](experiments/G22-method.md); 18 selected NASA NSSDC satellite records, candidate ratios only, linked to G20 dynamics.
+- [G23 — Vibrating plate modes and Chladni nodal geometry](experiments/G23-method.md); simply-supported Kirchhoff–Love plate model.
+- G24 — [number audit and beat-frequency demo](experiments/G24-method.md).
+
+All outputs are bounded, reproducible experiments. No Founder observation dataset or private log is included in this public repository.
