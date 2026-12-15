@@ -216,7 +216,10 @@
       "research_note": "research/15-harmonic-ratios-and-physical-resonance.md",
       "published_assessments": "experiments/G20-published-angle-assessments.json",
       "input": "experiments/G20-resonance-input.json",
-      "test": "experiments/G20-resonance-dynamics.test.mjs"
+      "test": "experiments/G20-resonance-dynamics.test.mjs",
+      "posterior_extractor": "experiments/G20-extract-hadden-posterior.py",
+      "joint_posterior_source": "https://doi.org/10.5281/zenodo.162965",
+      "joint_posterior_status": "extractor-and-CSV-ingestion-implemented; 3GB source archive not yet downloaded or processed"
     }
   ]
 }
