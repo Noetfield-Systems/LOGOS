@@ -237,7 +237,7 @@ async function readPosteriorCsv(path, planetIds) {
   const header = lines[0].split(",").map(value => value.trim());
   const positions = Object.fromEntries(planetIds.map(id => {
     const index = header.indexOf(id);
-    if (index < 0) throw new Error(\`Posterior CSV is missing column \${id}\`);
+    if (index < 0) throw new Error("Posterior CSV is missing column " + id);
     return [id, index];
   }));
   return lines.slice(1).map((line, rowIndex) => {
@@ -245,7 +245,9 @@ async function readPosteriorCsv(path, planetIds) {
     const row = {};
     for (const id of planetIds) {
       const value = Number(values[positions[id]]);
-      if (!Number.isFinite(value) || value <= 0) throw new Error(\`Invalid period at posterior row \${rowIndex + 2}, column \${id}\`);
+      if (!Number.isFinite(value) || value <= 0) {
+        throw new Error("Invalid period at posterior row " + (rowIndex + 2) + ", column " + id);
+      }
       row[id] = value;
     }
     return row;
