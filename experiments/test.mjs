@@ -37,3 +37,6 @@ assert.deepEqual(g20Calculated,g20Archived,'G20-A sourced ratio replay');
 assert.deepEqual(g20Calculated.comparisons.map(x=>x.targetRatio),[4/3,3/2,4/3]);
 assert(g20Calculated.comparisons.every(x=>Math.abs(x.outerToInnerPeriodRatio-x.targetRatio)<0.002));
 console.log('PASS G20-A Kepler-223 period-ratio arithmetic reproduced from sourced NASA Exoplanet Archive DR25 central periods');
+
+
+execFileSync(process.execPath,['experiments/G20-resonance-dynamics.test.mjs'],{stdio:'inherit'});
