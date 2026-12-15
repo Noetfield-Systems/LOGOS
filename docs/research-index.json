@@ -209,11 +209,12 @@
     },
     {
       "id": "G20",
-      "status": "executed-literature-screen-and-ratio-arithmetic",
-      "purpose": "G20-A completed; G20-B uncertainty-aware orbital-data/resonant-angle analysis and G20-C cross-domain comparison remain unexecuted.",
-      "source": "experiments/G20-kepler223-ratio-check.mjs",
-      "data": "experiments/G20-kepler223-ratio-results.json",
-      "research_note": "research/15-harmonic-ratios-and-physical-resonance.md"
+      "status": "executed-initial-uncertainty-screen-and-angle-framework",
+      "purpose": "Monte Carlo propagation of NASA DR25 marginal periods and tested generic angle diagnostics; literature-reported dynamical results ingested separately. Independent joint-posterior N-body reproduction and separatrix mapping remain open.",
+      "source": "experiments/G20-resonance-dynamics.mjs",
+      "data": "experiments/G20-resonance-input.json",
+      "research_note": "research/15-harmonic-ratios-and-physical-resonance.md",
+      "published_assessments": "experiments/G20-published-angle-assessments.json"
     }
   ]
 }
