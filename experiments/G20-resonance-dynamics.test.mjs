@@ -57,7 +57,7 @@ assert.throws(() => summarizeAngleSeries([
 console.log("PASS G20-B resonant-angle construction, wrap/unwrap, bounded-window and circulation diagnostics");
 
 
-const csv = "sample,b,c,d,e\\n0,10,20,30,40\\n1,20,40,60,80\\n";
+const csv = "sample,b,c,d,e\n0,10,20,30,40\n1,20,40,60,80\n";
 const jointRows = parseJointPosteriorCsv(csv, ["b", "c", "d", "e"]);
 assert.equal(jointRows.length, 2);
 assert.deepEqual(jointRows[0], { b: 10, c: 20, d: 30, e: 40 });
