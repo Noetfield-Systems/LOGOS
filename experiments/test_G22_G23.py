@@ -22,7 +22,6 @@ class G22Tests(unittest.TestCase):
     def test_rational_fraction_is_reduced(self):
         x=g.best_small_ratio(2.001,8)
         self.assertEqual((x["p"],x["q"]),(2,1))
-if __name__=="__main__":unittest.main()
 
 import unittest,tempfile
 from pathlib import Path
@@ -48,4 +47,6 @@ class G23Tests(unittest.TestCase):
             p=Path(d)/"mode.svg";g.svg_mode(2,1,100,.2,.3,p,res=24)
             text=p.read_text()
             self.assertIn('width="400.00" height="600.00"',text)
+if __name__=="__main__":unittest.main()
+
 if __name__=="__main__":unittest.main()
