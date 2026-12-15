@@ -1,0 +1,29 @@
+{
+  "experiment":"LOGOS G21 — box-counting fractal-dimension estimate",
+  "source":{"type":"synthetic_sierpinski_carpet","depth":5,"theoretical_dimension":1.892789260714372},
+  "width_pixels":243,"height_pixels":243,"foreground_pixels":32768,
+  "box_counts":[
+    {"box_size_pixels":1,"occupied_boxes":32768},
+    {"box_size_pixels":3,"occupied_boxes":4096},
+    {"box_size_pixels":9,"occupied_boxes":512},
+    {"box_size_pixels":27,"occupied_boxes":64},
+    {"box_size_pixels":81,"occupied_boxes":8}
+  ],
+  "box_counting_dimension_estimate":1.8927892607143721,
+  "log_log_intercept":10.39720770839918,
+  "log_log_r_squared":1.0,
+  "fit_scales":5,
+  "grid_origin_sensitivity_dimensions":{
+    "x=zero,y=zero":1.8927892607143721,
+    "x=half,y=zero":1.8120105421842438,
+    "x=zero,y=half":1.8120105421842438,
+    "x=half,y=half":1.7528086437934125
+  },
+  "grid_origin_sensitivity_range":[1.7528086437934125,1.8927892607143721],
+  "absolute_error_against_theoretical_dimension":2.220446049250313e-16,
+  "limits":[
+    "Finite-raster reference result; not evidence of a natural-world fractal.",
+    "Grid origin changes the finite-image estimate and must be reported.",
+    "No real river/delta image was measured."
+  ]
+}

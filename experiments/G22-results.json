@@ -1,0 +1,35 @@
+{
+  "experiment":"LOGOS G22 — low-order orbital-period commensurability scan",
+  "artifact_type":"reproducible scan summary; run the Python analyzer for the full candidate table",
+  "status":"executed_on_curated_source_backed_satellite_catalog",
+  "catalog_records":18,
+  "primary_systems":["Jupiter","Saturn"],
+  "pair_scan":{
+    "max_numerator_and_denominator":8,
+    "relative_error_tolerance":0.01,
+    "candidate_count":13,
+    "highlighted_candidates":[
+      {"primary":"Jupiter","inner_body":"Metis","outer_body":"Io","ratio":"6:1","relative_error_percent":0.0262343},
+      {"primary":"Jupiter","inner_body":"Ganymede","outer_body":"Callisto","ratio":"7:3","relative_error_percent":0.0295915},
+      {"primary":"Jupiter","inner_body":"Io","outer_body":"Europa","ratio":"2:1","relative_error_percent":0.3647256},
+      {"primary":"Jupiter","inner_body":"Europa","outer_body":"Ganymede","ratio":"2:1","relative_error_percent":0.7348400},
+      {"primary":"Saturn","inner_body":"Enceladus","outer_body":"Dione","ratio":"2:1","relative_error_percent":0.1284832},
+      {"primary":"Saturn","inner_body":"Mimas","outer_body":"Tethys","ratio":"2:1","relative_error_percent":0.1569573}
+    ],
+    "classification":"period_commensurability_candidate_only"
+  },
+  "three_body_scan":{
+    "combination":"n_inner - 3*n_middle + 2*n_outer",
+    "candidate_count":2,
+    "highlighted_candidates":[
+      {"primary":"Jupiter","ordered_bodies":["Io","Europa","Ganymede"],"normalized_absolute_detuning":0.0000002824352058459284,"classification":"laplace_type_period_detuning_candidate_not_dynamical_confirmation"},
+      {"primary":"Saturn","ordered_bodies":["S/2009 S1","Mimas","Tethys"],"normalized_absolute_detuning":0.002793412545849529,"classification":"laplace_type_period_detuning_candidate_not_dynamical_confirmation"}
+    ]
+  },
+  "interpretation_limits":[
+    "A near-integer period ratio is not proof of a dynamical resonance.",
+    "A small frequency-combination detuning does not prove libration.",
+    "Dynamical confirmation requires resonant-angle time series and phase-space or N-body diagnostics.",
+    "This is a curated 18-object subset, not a complete census."
+  ]
+}

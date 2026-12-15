@@ -41,3 +41,14 @@ G17 is implemented and tested. G18 awaits an owner-supplied observation series; 
 ## G24 — observed-number audit and acoustic beat demonstration (14 December 2026)
 
 [G24 method and limits](experiments/G24-method.md) and its standard-library implementation are added. The owner-supplied 14-value list is preserved in its original order, with deterministic arithmetic analysis, set-based consecutive runs, +300 offsets, digit reversals and a separate 313/314 Hz illustrative WAV/SVG demonstration. Six local tests pass. G24 does not establish non-randomness or infer the source/unit of the original observations. G18 remains dependent on a complete owner-supplied observation record before statistical testing.
+
+
+## G18 and G21–G23 continuation — 14 December 2026
+
+- G18 source-aware numerical observation analysis is implemented against the existing G17 private JSONL and hash-chain format. It reports exact strings, provenance strata, recurrence and arithmetic relations without exporting free-text notes or personal media. An optional seeded focal/control permutation test is available for a predeclared pattern when complete, comparably sampled private control logs exist. No Founder observation dataset has been imported; no statistical result about the Founder’s observations is claimed.
+- G21 box-counting is executed on a synthetic depth-5 Sierpiński carpet. The top-left aligned estimate recovers log(8)/log(3); alternate grid origins show measurable finite-raster sensitivity. NASA Mississippi River Delta imagery is documented as a candidate real-data source, but no empirical delta dimension has been computed because a reviewed river-channel mask is not yet available.
+- G22 is executed on a curated 18-satellite NASA NSSDC data subset. It yields 13 low-order pair-commensurability candidates and 2 Laplace-type triplet detuning candidates. These are arithmetic screens, not new dynamical resonance confirmations. Follow-up uses G20 resonant-angle and N-body diagnostics.
+- G23 is executed for five modes of an idealized simply-supported Kirchhoff–Love aluminum plate. It predicts modal frequencies and nodal-line geometry; granular particle transport and real plate-boundary validation remain open.
+- R016 connects the three physical/mathematical domains while preserving their distinct mechanisms.
+
+Next empirical steps: acquire and checksum a suitable high-resolution river image plus reviewed channel segmentation for G21; broaden G22 with source-pinned orbital catalogues and feed selected candidates into joint-posterior/N-body analysis; validate G23 with a measured plate, declared supports and observed mode shapes. Keep G18 raw records private and run the control analysis only under a prospective inclusion protocol.

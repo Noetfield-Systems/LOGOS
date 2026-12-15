@@ -54,3 +54,28 @@ Further reading: Kolmogorov, Chaitin, Solomonoff, Levin, Koopman, Takens, Mandel
 - Hadden & Lithwick (2017), posterior data archive, Zenodo record 162965: https://doi.org/10.5281/zenodo.162965; dataset layout and column ordering: https://zenodo.org/records/162965/files/ReadMe?download=1.
 
 These sources contain different kinds of claims and are not interchangeable. Consult the [R013 dossier](research/13-number-patterns-and-cosmic-order.md), [R014 / G19 source atlas](research/14-plato-ikhwan-numerical-harmony.md) and [R015 / G20 comparison](research/15-harmonic-ratios-and-physical-resonance.md) for relationship labels and distinctions among primary statements, historical synthesis, exact arithmetic, physical mechanisms and symbolic hypotheses.
+
+
+## G21 — Fractal scaling and image box-counting
+
+- USGS Open-File Report 91-18, fractals and coastline/box-counting context: https://pubs.usgs.gov/of/1991/0018/report.pdf.
+- Wu et al. (2020), image fractal-dimension estimation and finite-resolution limitations: https://doi.org/10.1016/j.rineng.2020.100106.
+- Li, Du & Sun (2009), improved box-counting dimension estimation for images: https://doi.org/10.1016/j.patcog.2009.03.001.
+- NASA Earth Observatory, “Mississippi River Delta” (7 October 2007), Landsat imagery including 1976 and 2001: https://science.nasa.gov/earth/earth-observatory/mississippi-river-delta-8103/. Candidate source only; LOGOS has not yet computed a delta dimension from this image.
+
+## G22 — Satellite orbital periods and resonance
+
+- NASA NSSDC, [Jovian Satellite Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/joviansatfact.html).
+- NASA NSSDC, [Saturnian Satellite Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturniansatfact.html).
+- NASA JPL Solar System Dynamics, [Planetary Satellite Mean Elements](https://ssd.jpl.nasa.gov/sats/elem/sep.html). JPL cautions these mean elements are not precision ephemerides and refers users to Horizons for accurate ephemerides.
+- NASA, [Ganymede facts](https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/), including the Io–Europa–Ganymede 1:2:4 relation.
+- Lari & Saillenfest (2024), “The nature of the Laplace resonance between the Galilean moons”: https://doi.org/10.1007/s10569-024-10191-6.
+
+## G23 — Plate modes and Chladni figures
+
+- University of Colorado Boulder, [Chladni Figures laboratory demonstration](https://physicslabs.colorado.edu/demos/oscillations-and-waves/instruments/resonance-in-plates-bars-solids/chladni-figures/).
+- University of Toronto, [Chladni plate demonstration](https://www.physics.utoronto.ca/~phy326/chladni/).
+- Harvard Natural Sciences, [Chladni Plates](https://sciencedemonstrations.fas.harvard.edu/presentations/chladni-plates/).
+- Open-access experimental study of simply supported plate vibration and Kirchhoff–Love comparison: https://pmc.ncbi.nlm.nih.gov/articles/PMC6812332/.
+
+See [R016](research/16-fractal-resonance-and-vibrational-structure.md) for the cross-domain synthesis and [G21–G23 methods](experiments/README.md) for executable implementations and claim boundaries.

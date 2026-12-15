@@ -1,0 +1,25 @@
+{
+  "experiment":"LOGOS G23 — idealized Chladni plate modal simulation",
+  "model":"Kirchhoff-Love thin isotropic rectangular plate; simply supported on all four edges",
+  "plate_parameters":{"length_x_m":0.3,"length_y_m":0.3,"thickness_m":0.001,"young_pa":69000000000,"density_kg_m3":2700,"poisson_ratio":0.33},
+  "flexural_rigidity_n_m":6.452698911457748,
+  "modes":[
+    {"mode_indices":[1,1],"natural_frequency_hz":53.963011928525326,"internal_vertical_nodal_lines":0,"internal_horizontal_nodal_lines":0},
+    {"mode_indices":[2,1],"natural_frequency_hz":134.90752982131335,"internal_vertical_nodal_lines":1,"internal_horizontal_nodal_lines":0},
+    {"mode_indices":[2,2],"natural_frequency_hz":215.8520477141013,"internal_vertical_nodal_lines":1,"internal_horizontal_nodal_lines":1},
+    {"mode_indices":[3,2],"natural_frequency_hz":350.7595775354147,"internal_vertical_nodal_lines":2,"internal_horizontal_nodal_lines":1},
+    {"mode_indices":[4,3],"natural_frequency_hz":674.5376491065666,"internal_vertical_nodal_lines":3,"internal_horizontal_nodal_lines":2}
+  ],
+  "equations":{
+    "flexural_rigidity":"D = E h^3 / (12 (1 - nu^2))",
+    "angular_frequency":"omega_mn = pi^2 sqrt(D/(rho h)) ((m/a)^2 + (n/b)^2)",
+    "frequency":"f_mn = omega_mn/(2 pi)",
+    "mode_shape":"w_mn(x,y) = sin(m pi x/a) sin(n pi y/b)"
+  },
+  "interpretation_limits":[
+    "Ideal simply-supported plate model, not a finite-element solution for a specific plate fixture.",
+    "Real mode shapes and frequencies depend on boundary conditions and damping.",
+    "Gold dots are visual markers only; granular transport is not simulated.",
+    "Frequency does not prescribe universal geometry independently of the plate and its boundary conditions."
+  ]
+}

@@ -13,3 +13,7 @@ await access('dist/lab/g13/index.html');
 
 for(const route of ['lab/g14/','lab/g15/','research/theology/','observatory/'])await access('dist/'+route+'index.html');
 
+
+for(const route of ['observatory/g18/','lab/g21/','lab/g22/','lab/g23/','lab/g24/','research/16/'])await access('dist/'+route+'index.html');
+for(const f of ['G21-results.json','G22-results.json','G23-results.json','G21-data-provenance.json','G22-data-provenance.json','G22-period-catalog.csv'])await access('dist/data/'+f);
+await access('dist/lab-assets/G21-box-counting-fit.svg');

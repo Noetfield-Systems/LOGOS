@@ -43,3 +43,26 @@ node observatory/numerical-observations.mjs /path/outside/repo/numbers.jsonl sta
 The summary counts exact strings, source types, capture methods and literal appearances of digits 3, 6 and 9. It does not infer causation, symbolism or metaphysical meaning. Preserve the Founder’s interpretation in its own field so subsequent research can compare the observation, context and interpretation without merging them.
 
 Tests: `node observatory/numerical-observations.test.mjs`, also included in `node observatory/test.mjs`.
+
+
+## G18 — source-aware numerical observation analysis
+
+The companion [G18 analyzer](numerical-observation-analysis.mjs) consumes the existing G17 private JSONL format, verifies its hash chain and preserves exact numerical strings. It reports source/capture coverage, exact recurrence, recurrence intervals, literal digit presence and pairwise arithmetic relations. Free-text notes, context, interpretation and media references are deliberately omitted from the analysis output.
+
+All inputs and optional output JSON must remain outside the repository. No personal observation records are stored here.
+
+Descriptive analysis:
+
+    node observatory/numerical-observation-analysis.mjs /private/path/observations.jsonl analyze /private/path/G18-report.json
+
+Optional prospective focal/control test, with a predeclared literal substring:
+
+    node observatory/numerical-observation-analysis.mjs /private/path/focal.jsonl analyze /private/path/report.json --control /private/path/control.jsonl --pattern 369 --permutations 10000 --seed 20261214
+
+The control test compares pattern-hit rates within shared source_type × capture_method strata. It requires complete, comparably sampled logs; record-level exchangeability; a predeclared pattern; and appropriate multiplicity control. Temporal or location clustering can require block/cluster permutation. It is not a causal test.
+
+Run synthetic tests:
+
+    node observatory/numerical-observation-analysis.test.mjs
+
+The test fixtures are generated in a temporary directory and deleted; they are not Founder observations.
