@@ -104,7 +104,7 @@ This verifies ratio arithmetic only. It is not a new ephemeris fit, uncertainty 
 
 The same module implements general linear resonant-argument construction from mean longitudes, pericenters and auxiliary angle terms, plus wrap/unwrap and finite-window angle diagnostics. It deliberately reports “bounded in supplied window” rather than declaring a resonance. It requires timeseries from a declared reference frame, integration or ephemeris source; no new mean-longitude timeseries was available in this phase.
 
-Published dynamical outcomes are separately recorded in [G20-published-angle-assessments.json](G20-published-angle-assessments.json):
+Published dynamical outcomes are separately recorded in [G20-published-angle-assessments.json](G20-published-angle-assessments.json), with deterministic output archived in [G20-resonance-results.json](G20-resonance-results.json):
 - Hadden & Lithwick (2017) report 400-year N-body posterior integrations for Kepler-223: b/c and c/d pair angles librate; d/e is posterior-sensitive (23/50 librate, 27/50 switch between libration and circulation); b/d and c/e circulate; the b/c/d three-body angle librates around π.
 - Lari & Saillenfest (2024) find that the Galilean pairwise 2:1 angles can oscillate without constituting genuine pairwise resonances under their separatrix/phase-space criterion, while the pure three-body Laplace resonance is the current true resonance in their analysis.
 
