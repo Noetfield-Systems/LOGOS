@@ -146,7 +146,18 @@ Lari & Saillenfest (2024) show why an angle's bounded appearance alone is not a 
 
 Source: https://doi.org/10.1007/s10569-024-10191-6.
 
-### 7.4 Implemented angle-analysis interface
+### 7.4 Published joint posterior and extraction pipeline
+
+Hadden & Lithwick's posterior samples are publicly deposited at Zenodo record 162965 (https://doi.org/10.5281/zenodo.162965). The accompanying ReadMe documents the HDF5 posterior group structure and parameter order. For Kepler-223, the executable extractor [G20-extract-hadden-posterior.py](../experiments/G20-extract-hadden-posterior.py) selects the period parameter from each planet's five-parameter block and writes the four periods from each same posterior row into a compact CSV. This preserves the posterior's cross-planet dependency, unlike independent sampling from four marginal error bars.
+
+The Node analyzer accepts the CSV through `--posterior-csv` and resamples full rows with replacement. The CSV parser and correlated-row sampler have synthetic unit tests. The published HDF5 file is approximately 3 GB and was **not downloaded or extracted in this phase**; therefore no joint-posterior calculation is claimed yet. The existing archived numerical results continue to use the separate independent-marginal split-normal approximation.
+
+Source and file layout:
+- Zenodo dataset: https://doi.org/10.5281/zenodo.162965.
+- Dataset ReadMe: https://zenodo.org/records/162965/files/ReadMe?download=1.
+- Local extractor: [G20-extract-hadden-posterior.py](../experiments/G20-extract-hadden-posterior.py).
+
+### 7.5 Implemented angle-analysis interface
 
 The executable module supports arbitrary integer linear combinations of:
 - mean longitudes \(\lambda\);
