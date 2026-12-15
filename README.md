@@ -108,3 +108,6 @@ Preserve surprising observations, alternative explanations and negative results.
 
 
 [G20-A / R015 — Harmonic ratios and physical resonance: comparative matrix](research/15-harmonic-ratios-and-physical-resonance.md).
+
+
+[G20-B — uncertainty propagation and resonant-angle diagnostics](experiments/G20-resonance-dynamics.mjs) · [G20-B input data](experiments/G20-resonance-input.json) · [published angle assessments](experiments/G20-published-angle-assessments.json).
