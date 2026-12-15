@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { runG20, evaluateResonantArgument, unwrapDegrees, summarizeAngleSeries } from "./G20-resonance-dynamics.mjs";
+import { runG20, evaluateResonantArgument, unwrapDegrees, summarizeAngleSeries, monteCarloPeriodRatios, parseJointPosteriorCsv } from "./G20-resonance-dynamics.mjs";
 
 const result = await runG20();
 const replay = await runG20();
@@ -55,3 +55,24 @@ assert.throws(() => summarizeAngleSeries([
   { time: 2, bodies: { X: { lambdaDeg: 2 } } }
 ], testDefinition), /strictly increasing/);
 console.log("PASS G20-B resonant-angle construction, wrap/unwrap, bounded-window and circulation diagnostics");
+
+
+const csv = "sample,b,c,d,e\\n0,10,20,30,40\\n1,20,40,60,80\\n";
+const jointRows = parseJointPosteriorCsv(csv, ["b", "c", "d", "e"]);
+assert.equal(jointRows.length, 2);
+assert.deepEqual(jointRows[0], { b: 10, c: 20, d: 30, e: 40 });
+const baseInput = JSON.parse(await (await import("node:fs/promises")).readFile(new URL("./G20-resonance-input.json", import.meta.url), "utf8"));
+const jointInput = {
+  ...baseInput,
+  monteCarlo: { ...baseInput.monteCarlo, draws: 5000 },
+  adjacentPairs: [{ id: "synthetic-perfect-correlation", inner: "b", outer: "c", p: 2, q: 1 }]
+};
+const jointResult = monteCarloPeriodRatios(jointInput, jointRows);
+assert.equal(jointResult.sampleMode, "joint_posterior_rows_sampled_with_replacement");
+assert.equal(jointResult.posteriorSampleRows, 2);
+assert.equal(jointResult.results[0].monteCarlo.standardDeviation, 0);
+assert.equal(jointResult.results[0].monteCarlo.median, 2);
+assert.equal(jointResult.results[0].configuredWindow.probabilityWithinWindow, 1);
+assert.match(jointResult.dependenceAssumption, /dependencies retained/);
+assert.throws(() => parseJointPosteriorCsv("sample,b,c\\n0,10,20\\n1,11,21", ["b", "c", "d"]), /missing column d/);
+console.log("PASS G20-B correlated joint-posterior row sampling and CSV parsing");
