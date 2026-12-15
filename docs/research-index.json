@@ -212,9 +212,11 @@
       "status": "executed-initial-uncertainty-screen-and-angle-framework",
       "purpose": "Monte Carlo propagation of NASA DR25 marginal periods and tested generic angle diagnostics; literature-reported dynamical results ingested separately. Independent joint-posterior N-body reproduction and separatrix mapping remain open.",
       "source": "experiments/G20-resonance-dynamics.mjs",
-      "data": "experiments/G20-resonance-input.json",
+      "data": "experiments/G20-resonance-results.json",
       "research_note": "research/15-harmonic-ratios-and-physical-resonance.md",
-      "published_assessments": "experiments/G20-published-angle-assessments.json"
+      "published_assessments": "experiments/G20-published-angle-assessments.json",
+      "input": "experiments/G20-resonance-input.json",
+      "test": "experiments/G20-resonance-dynamics.test.mjs"
     }
   ]
 }
