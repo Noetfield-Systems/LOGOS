@@ -1,0 +1,18 @@
+{
+  "dataset_candidate":"Mississippi River Delta Landsat imagery",
+  "publisher":"NASA Earth Observatory",
+  "source_title":"Mississippi River Delta",
+  "source_url":"https://science.nasa.gov/earth/earth-observatory/mississippi-river-delta-8103/",
+  "source_page_date":"2007-10-07",
+  "described_observation_years":[1976,2001],
+  "candidate_image":"1976 Landsat image linked from the NASA Earth Observatory page",
+  "status":"source identified; no image or scientifically reviewed river/channel mask was downloaded or analyzed in this G21 execution",
+  "proposed_empirical_protocol":[
+    "Acquire full-resolution image and record exact URL, acquisition date, sensor/product identifier and checksum.",
+    "Create or obtain a hydrologically reviewed river/channel mask; do not treat simple grayscale thresholding as river segmentation.",
+    "Publish segmentation rules, pixel resolution and manual edits.",
+    "Repeat box counting across segmentation variants, grid origins and scale windows.",
+    "Compare multiple basins under the same frozen analysis protocol."
+  ],
+  "rights_note":"Check NASA page and source-data reuse conditions before republishing source imagery."
+}
