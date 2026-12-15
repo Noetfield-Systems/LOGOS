@@ -108,7 +108,56 @@ Source:
 5. **The Ikhwān manuscript supports a history of intellectual transmission and recombination.** It does not license attribution of every medical passage to the Ikhwān, or expansion from pulse to respiration without textual evidence.
 6. **No universal 3–6–9 law has been inferred.** G20 should test explicitly defined relations on independently selected physical datasets, not search retrospectively for attractive integer matches.
 
-## 7. G20 execution plan
+## 7. G20-B initial execution: uncertainty propagation and published resonant-angle evidence
+
+The first G20-B code phase is implemented in [G20-resonance-dynamics.mjs](../experiments/G20-resonance-dynamics.mjs), with sourced Kepler-223 period inputs in [G20-resonance-input.json](../experiments/G20-resonance-input.json), and literature assessments in [G20-published-angle-assessments.json](../experiments/G20-published-angle-assessments.json).
+
+### 7.1 Kepler-223 marginal period uncertainty
+
+The NASA Exoplanet Archive DR25 values and 1-sigma marginal uncertainties used in the input are:
+
+| Planet | Period (days) | Marginal uncertainty (days) |
+|---|---:|---:|
+| b | 7.38443269 | ±0.00002959 |
+| c | 9.84824649 | ±0.00003668 |
+| d | 14.78767172 | ±0.00005584 |
+| e | 19.7243672 | ±0.00013240 |
+
+A deterministic Monte Carlo routine samples 100,000 draws per run using a split-normal approximation and propagates the uncertainties into the adjacent period ratios. It reports quantiles and the probability of falling within a configurable absolute ratio window (0.005 in the supplied input).
+
+That probability is **not** the probability of dynamical resonance. It is conditional on independent marginal period-error distributions and a chosen window. The input does not contain the covariance matrix or joint posterior samples; therefore the independence assumption is explicit and must be replaced with posterior-row sampling when a correlated ensemble is obtained. The DR25 transit-period errors are catalogued ephemeris uncertainties, not a joint posterior of osculating orbital elements.
+
+### 7.2 Published N-body angle results: Kepler-223
+
+Hadden & Lithwick (2017) tested Kepler-223 with N-body integrations of posterior initial conditions and plotted resonant angles over 400 years. Their reported results are more nuanced than “the adjacent period ratios are close”:
+
+- the b/c 4:3 and c/d 3:2 pair angles librate over the 400-year integrations;
+- the d/e 4:3 pair angle librates in 23 of 50 simulations, while 27 of 50 alternate chaotically between libration and circulation;
+- the non-adjacent b/d and c/e pair angles circulate;
+- the three-body angle \(2\lambda_c-\lambda_b-\lambda_d\) librates around \(\pi\) for all reported initial conditions.
+
+The first-order pair angles in their formulation use the phase of a complex eccentricity combination, \(\arg(z)\), rather than simply selecting one planet's \(\varpi\). The angle interface therefore supports auxiliary angles explicitly; it must not silently substitute a single longitude of periapse.
+
+Source: Hadden & Lithwick (2017), “Dynamical Constraints on Kepler-223 from Transit Timing Variations,” *The Astronomical Journal*: https://doi.org/10.3847/1538-3881/aa71ef. See also their Figure 50 and accompanying discussion.
+
+### 7.3 Published phase-space result: Galilean moons
+
+Lari & Saillenfest (2024) show why an angle's bounded appearance alone is not a complete resonance criterion. In their analysis, the three pairwise 2:1 angles of Io–Europa and Europa–Ganymede oscillate, yet their current trajectories are not enclosed by separatrices and the authors do not classify those pairwise commensurabilities as genuine resonances. The pure three-body Laplace angle \(\lambda_{Io}-3\lambda_{Europa}+2\lambda_{Ganymede}\) is identified as the current true mean-motion resonance.
+
+Source: https://doi.org/10.1007/s10569-024-10191-6.
+
+### 7.4 Implemented angle-analysis interface
+
+The executable module supports arbitrary integer linear combinations of:
+- mean longitudes \(\lambda\);
+- pericenter longitudes \(\varpi\);
+- auxiliary phases such as \(\arg(z)\), where a source defines them.
+
+For supplied time series it wraps and unwraps angles, computes circular centres and observed angular span, and distinguishes a full rotation observed in the supplied window from an interval in which no full turn is observed. A bounded finite interval is explicitly labelled “compatible with libration, but not proof”; it cannot exclude slower circulation or establish a separatrix. Controlled unit tests exercise both bounded and circulating series.
+
+**Phase boundary:** the uncertainty sampler and angle-analysis functions are implemented and tested; published N-body outcomes are attributed, not reproduced. No new orbital integration, joint-posterior sampling, separatrix mapping or long-term stability claim is made in this phase.
+
+## 8. G20 execution plan
 
 ### G20-A — Literature-grounded resonance matrix
 Completed in this note. It selects four well-documented cases and marks the 9:8 and 1:3:9:27 comparisons as not established in this pilot.
@@ -125,4 +174,4 @@ Next implementation:
 ### G20-C — Cross-domain comparison
 Only after G20-B, compare independently measured resonant structures with historical musical ratios. Report the degree of numerical correspondence separately from any physical or philosophical interpretation.
 
-**Status:** G20-A completed as a literature-screen matrix plus reproducible arithmetic on NASA Exoplanet Archive DR25 central periods for Kepler-223. Inputs, code and archived output: [period data](../experiments/G20-kepler223-periods.json), [calculation](../experiments/G20-kepler223-ratio-check.mjs), [results](../experiments/G20-kepler223-ratio-results.json). G20-B (uncertainty-aware orbital-data analysis and resonant-angle integration) and G20-C remain unexecuted. No new ephemeris fit, N-body simulation or personal observation analysis is claimed.
+**Status:** G20-A completed. G20-B initial phase completed: marginal-period Monte Carlo, a general resonant-angle diagnostic, and integration of published model assessments. Inputs and code: [G20-B input](../experiments/G20-resonance-input.json), [analysis module](../experiments/G20-resonance-dynamics.mjs), [published angle assessments](../experiments/G20-published-angle-assessments.json). G20-B's independent joint-posterior N-body reproduction, time-series import, separatrix mapping and convergence analysis remain unexecuted. G20-C remains open. No new ephemeris fit or N-body simulation is claimed.
