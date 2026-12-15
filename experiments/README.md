@@ -136,3 +136,14 @@ Then run the Node.js analyzer with the extracted correlated sample:
       --posterior-csv /tmp/kepler223-default-posterior.csv
 
 The 3 GB HDF5 archive has not been downloaded or processed by this LOGOS run. The extractor and the joint-row CSV ingestion path are implemented; **joint-posterior results are not yet claimed**. The archived G20-B results still use the explicitly labelled independent marginal approximation.
+
+## G24 — deterministic number audit and illustrative beat-frequency demo
+
+[G24 method and interpretation limits](G24-method.md) · [standard-library Python implementation](G24_number_wave_analysis.py) · [unit tests](test_G24_number_wave_analysis.py).
+
+The implementation preserves the supplied 14-number order, computes digital roots, prime factorizations, primality and modular residues, detects consecutive runs in the sorted set, exact +300 pairs and digit reversals, and emits JSON/CSV. The separate 313+314 Hz waveform path is an explicitly labelled acoustic assumption and emits a WAV plus SVG plots. It does not assign Hz to the observed numbers or test whether the selected list is non-random.
+
+Run:
+
+    python experiments/G24_number_wave_analysis.py --out-dir G24-output
+    python -m unittest discover -s experiments -p 'test_G24*.py' -v
