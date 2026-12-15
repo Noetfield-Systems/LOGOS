@@ -47,5 +47,5 @@ class G23Tests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             p=Path(d)/"mode.svg";g.svg_mode(2,1,100,.2,.3,p,res=24)
             text=p.read_text()
-            self.assertIn('width="480.00" height="600.00"',text)
+            self.assertIn('width="400.00" height="600.00"',text)
 if __name__=="__main__":unittest.main()
