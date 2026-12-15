@@ -1,0 +1,201 @@
+{
+  "experiment": "G20-B",
+  "title": "Uncertainty-aware period ratios and resonant-angle assessment",
+  "system": "Kepler-223",
+  "dataSource": {
+    "name": "NASA Exoplanet Archive — Q1-Q17 DR25 KOI table values",
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-223",
+    "accessed": "2026-12-14",
+    "note": "These are catalogued transit-period estimates with marginal uncertainties, not a joint posterior of osculating orbital elements. They are suitable for a first-pass period-ratio uncertainty screen only."
+  },
+  "monteCarlo": {
+    "draws": 100000,
+    "seed": 20261214,
+    "distribution": "split-normal marginal approximation",
+    "dependence": "independent across planets; covariance is unavailable in this input",
+    "ratioWindowAbsolute": 0.005,
+    "ratioWindowNote": "Descriptive window only, configured for sensitivity reporting. This is not a dynamical-resonance criterion."
+  },
+  "planets": [
+    {
+      "id": "b",
+      "name": "Kepler-223 b",
+      "periodDays": 7.38443269,
+      "sigmaMinusDays": 0.00002959,
+      "sigmaPlusDays": 0.00002959
+    },
+    {
+      "id": "c",
+      "name": "Kepler-223 c",
+      "periodDays": 9.84824649,
+      "sigmaMinusDays": 0.00003668,
+      "sigmaPlusDays": 0.00003668
+    },
+    {
+      "id": "d",
+      "name": "Kepler-223 d",
+      "periodDays": 14.78767172,
+      "sigmaMinusDays": 0.00005584,
+      "sigmaPlusDays": 0.00005584
+    },
+    {
+      "id": "e",
+      "name": "Kepler-223 e",
+      "periodDays": 19.7243672,
+      "sigmaMinusDays": 0.0001324,
+      "sigmaPlusDays": 0.0001324
+    }
+  ],
+  "adjacentPairs": [
+    {
+      "id": "b-c",
+      "inner": "b",
+      "outer": "c",
+      "p": 4,
+      "q": 3,
+      "description": "outer/inner period ratio near 4:3"
+    },
+    {
+      "id": "c-d",
+      "inner": "c",
+      "outer": "d",
+      "p": 3,
+      "q": 2,
+      "description": "outer/inner period ratio near 3:2"
+    },
+    {
+      "id": "d-e",
+      "inner": "d",
+      "outer": "e",
+      "p": 4,
+      "q": 3,
+      "description": "outer/inner period ratio near 4:3"
+    }
+  ],
+  "angleDefinitions": {
+    "convention": "Angles are evaluated as the stated integer linear combination of mean longitudes, pericenters, and optional auxiliary angles. Input values must share a declared time scale, reference plane, origin and angular convention.",
+    "kepler223": [
+      {
+        "id": "bc_first_order",
+        "lambdaCoefficients": {
+          "c": 4,
+          "b": -3
+        },
+        "auxiliaryAngleCoefficients": {
+          "arg_z_bc": -1
+        },
+        "sourceLabel": "4 λ_c − 3 λ_b − arg(z_bc)"
+      },
+      {
+        "id": "cd_first_order",
+        "lambdaCoefficients": {
+          "d": 3,
+          "c": -2
+        },
+        "auxiliaryAngleCoefficients": {
+          "arg_z_cd": -1
+        },
+        "sourceLabel": "3 λ_d − 2 λ_c − arg(z_cd)"
+      },
+      {
+        "id": "de_first_order",
+        "lambdaCoefficients": {
+          "e": 4,
+          "d": -3
+        },
+        "auxiliaryAngleCoefficients": {
+          "arg_z_de": -1
+        },
+        "sourceLabel": "4 λ_e − 3 λ_d − arg(z_de)"
+      },
+      {
+        "id": "bd_first_order",
+        "lambdaCoefficients": {
+          "d": 2,
+          "b": -1
+        },
+        "auxiliaryAngleCoefficients": {
+          "arg_z_bd": -1
+        },
+        "sourceLabel": "2 λ_d − λ_b − arg(z_bd)"
+      },
+      {
+        "id": "ce_first_order",
+        "lambdaCoefficients": {
+          "e": 2,
+          "c": -1
+        },
+        "auxiliaryAngleCoefficients": {
+          "arg_z_ce": -1
+        },
+        "sourceLabel": "2 λ_e − λ_c − arg(z_ce)"
+      },
+      {
+        "id": "bcd_three_body",
+        "lambdaCoefficients": {
+          "c": 2,
+          "b": -1,
+          "d": -1
+        },
+        "sourceLabel": "2 λ_c − λ_b − λ_d"
+      }
+    ],
+    "galilean": [
+      {
+        "id": "io_europa_peri_io",
+        "lambdaCoefficients": {
+          "Io": 1,
+          "Europa": -2
+        },
+        "pericenterCoefficients": {
+          "Io": 1
+        },
+        "sourceLabel": "λ_Io − 2 λ_Europa + ϖ_Io"
+      },
+      {
+        "id": "io_europa_peri_europa",
+        "lambdaCoefficients": {
+          "Io": 1,
+          "Europa": -2
+        },
+        "pericenterCoefficients": {
+          "Europa": 1
+        },
+        "sourceLabel": "λ_Io − 2 λ_Europa + ϖ_Europa"
+      },
+      {
+        "id": "europa_ganymede_peri_europa",
+        "lambdaCoefficients": {
+          "Europa": 1,
+          "Ganymede": -2
+        },
+        "pericenterCoefficients": {
+          "Europa": 1
+        },
+        "sourceLabel": "λ_Europa − 2 λ_Ganymede + ϖ_Europa"
+      },
+      {
+        "id": "laplace_three_body",
+        "lambdaCoefficients": {
+          "Io": 1,
+          "Europa": -3,
+          "Ganymede": 2
+        },
+        "sourceLabel": "λ_Io − 3 λ_Europa + 2 λ_Ganymede"
+      }
+    ],
+    "neptunePluto": [
+      {
+        "id": "neptune_pluto_3_2",
+        "lambdaCoefficients": {
+          "Pluto": 3,
+          "Neptune": -2
+        },
+        "pericenterCoefficients": {
+          "Pluto": -1
+        },
+        "sourceLabel": "3 λ_Pluto − 2 λ_Neptune − ϖ_Pluto"
+      }
+    ]
+  }
+}
