@@ -11,6 +11,12 @@ jobs:
         with:
           node-version: '22'
       - run: node experiments/test.mjs
+      - name: Run G18 private observation analysis tests
+        run: node observatory/numerical-observation-analysis.test.mjs
+      - name: Run G21 fractal reference tests
+        run: python -m unittest discover -s experiments -p 'test_G21_G22_G23.py' -v
+      - name: Run G22 and G23 model tests
+        run: python -m unittest discover -s experiments -p 'test_G22_G23.py' -v
       - name: Run G24 Python reproducibility tests
         run: python -m unittest discover -s experiments -p 'test_G24*.py' -v
       - name: Validate internal Markdown links
