@@ -12,6 +12,8 @@
     "method": "Monte Carlo propagation of catalogued marginal period uncertainties using a split-normal approximation",
     "draws": 100000,
     "seed": 20261214,
+    "sampleMode": "independent_marginal_split_normal_approximation",
+    "posteriorSampleRows": null,
     "dependenceAssumption": "independent across planets; covariance is unavailable in this input",
     "results": [
       {
