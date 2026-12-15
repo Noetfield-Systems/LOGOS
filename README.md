@@ -114,3 +114,6 @@ Preserve surprising observations, alternative explanations and negative results.
 
 
 [G20-B joint posterior extractor — Hadden & Lithwick Kepler-223 posterior](experiments/G20-extract-hadden-posterior.py) · [Zenodo source](https://doi.org/10.5281/zenodo.162965).
+
+
+[G24 — deterministic arithmetic audit and illustrative acoustic beat experiment](experiments/G24-method.md) · [executable Python source](experiments/G24_number_wave_analysis.py) · [reproducibility tests](experiments/test_G24_number_wave_analysis.py). G24 separates unitless observed values from the explicit 313/314 Hz sound-demo assumption.

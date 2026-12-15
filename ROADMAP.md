@@ -36,3 +36,8 @@ G08/G10–G12 executed bounded studies. Open: unknown transforms beyond supplied
 - G20-C: compare independently validated physical resonance structures with historical ratios; not yet executed.
 
 G17 is implemented and tested. G18 awaits an owner-supplied observation series; no Founder observation dataset has been imported or inferred. G19 has an initial source-backed atlas, while full primary-text exegesis remains open. G20-A is complete. G20-B's first uncertainty-analysis and angle-framework phase is implemented and tested; independent joint-posterior N-body reproduction remains open.
+
+
+## G24 — observed-number audit and acoustic beat demonstration (14 December 2026)
+
+[G24 method and limits](experiments/G24-method.md) and its standard-library implementation are added. The owner-supplied 14-value list is preserved in its original order, with deterministic arithmetic analysis, set-based consecutive runs, +300 offsets, digit reversals and a separate 313/314 Hz illustrative WAV/SVG demonstration. Six local tests pass. G24 does not establish non-randomness or infer the source/unit of the original observations. G18 remains dependent on a complete owner-supplied observation record before statistical testing.
