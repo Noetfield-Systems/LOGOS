@@ -129,7 +129,9 @@ export function monteCarloPeriodRatios(input, jointPosteriorSamples = null) {
   });
 
   return {
-    method: "Monte Carlo propagation of catalogued marginal period uncertainties using a split-normal approximation",
+    method: jointPosteriorSamples
+      ? "Monte Carlo resampling of correlated joint-posterior rows"
+      : "Monte Carlo propagation of catalogued marginal period uncertainties using a split-normal approximation",
     draws: input.monteCarlo.draws,
     seed: input.monteCarlo.seed,
     sampleMode: jointPosteriorSamples ? "joint_posterior_rows_sampled_with_replacement" : "independent_marginal_split_normal_approximation",
