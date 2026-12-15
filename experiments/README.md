@@ -115,3 +115,24 @@ Run:
     node experiments/G20-resonance-dynamics.mjs
     node experiments/G20-resonance-dynamics.test.mjs
     node experiments/test.mjs
+
+
+### Joint-posterior extraction path (source published by Hadden & Lithwick)
+
+A large published posterior archive is available at [Zenodo record 162965](https://doi.org/10.5281/zenodo.162965). Its [ReadMe](https://zenodo.org/records/162965/files/ReadMe?download=1) documents the HDF5 group `Kepler-223/Default/Posterior` and the per-planet parameter order `mu_i, P_i, h_i, k_i, T_i`. For four planets, period columns are 1, 6, 11 and 16 (zero-based).
+
+The repo includes [G20-extract-hadden-posterior.py](G20-extract-hadden-posterior.py). It reads a locally downloaded HDF5 archive, extracts 50,000 common posterior rows by default, checks the planet ordering against the expected periods, computes a SHA-256 digest and writes a CSV **outside the repo**. Since all four periods are drawn from the same original posterior row, their cross-planet dependency is preserved.
+
+After obtaining the published HDF5 file and installing `h5py` and `numpy`:
+
+    python experiments/G20-extract-hadden-posterior.py \
+      --input /path/NBody_MCMC_Posteriors.hdf5 \
+      --output /tmp/kepler223-default-posterior.csv \
+      --prior Default --samples 50000
+
+Then run the Node.js analyzer with the extracted correlated sample:
+
+    node experiments/G20-resonance-dynamics.mjs \
+      --posterior-csv /tmp/kepler223-default-posterior.csv
+
+The 3 GB HDF5 archive has not been downloaded or processed by this LOGOS run. The extractor and the joint-row CSV ingestion path are implemented; **joint-posterior results are not yet claimed**. The archived G20-B results still use the explicitly labelled independent marginal approximation.
