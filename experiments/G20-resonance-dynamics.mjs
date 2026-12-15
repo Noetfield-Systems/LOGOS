@@ -121,7 +121,9 @@ export function monteCarloPeriodRatios(input, jointPosteriorSamples = null) {
       configuredWindow: tolerance == null ? null : {
         absoluteTolerance: tolerance,
         probabilityWithinWindow: hits / ratios.length,
-        interpretation: "descriptive period-commensurability probability under the stated marginal-error model; not a probability that the system is dynamically resonant"
+        interpretation: jointPosteriorSamples
+          ? "descriptive fraction of joint posterior period rows inside the configured commensurability window; not a probability that the system is dynamically resonant"
+          : "descriptive period-commensurability probability under the stated marginal-error model; not a probability that the system is dynamically resonant"
       }
     };
   });
@@ -226,12 +228,13 @@ export async function runG20({ jointPosteriorSamples = null } = {}) {
       dataStatus: "No new N-body ephemeris or mean-longitude time series was supplied to this run; the analyzer is implemented and tested on controlled test series only."
     },
     publishedDynamicalAssessments: literature,
-    conclusion: "The period-ratio Monte Carlo quantifies proximity under independent marginal period-error assumptions. Dynamical conclusions below are attributed to the cited published N-body and phase-space studies; they are not re-created by this script."
+    conclusion: jointPosteriorSamples
+      ? "The period-ratio Monte Carlo samples correlated joint-posterior rows. Dynamical conclusions below are attributed to the cited published N-body and phase-space studies; they are not re-created by this script."
+      : "The period-ratio Monte Carlo quantifies proximity under independent marginal period-error assumptions. Dynamical conclusions below are attributed to the cited published N-body and phase-space studies; they are not re-created by this script."
   };
 }
 
-async function readPosteriorCsv(path, planetIds) {
-  const text = await readFile(path, "utf8");
+export function parseJointPosteriorCsv(text, planetIds) {
   const lines = text.trim().split(/\r?\n/);
   if (lines.length < 3) throw new RangeError("Posterior CSV must contain a header and at least two rows");
   const header = lines[0].split(",").map(value => value.trim());
@@ -252,6 +255,10 @@ async function readPosteriorCsv(path, planetIds) {
     }
     return row;
   });
+}
+
+async function readPosteriorCsv(path, planetIds) {
+  return parseJointPosteriorCsv(await readFile(path, "utf8"), planetIds);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
