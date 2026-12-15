@@ -1,0 +1,15 @@
+{
+  "dataset":"Curated orbital-period catalogue for 18 selected Jupiter and Saturn satellites",
+  "retrieved_on":"2026-12-14",
+  "sources":[
+    {"source_id":"NASA_NSSDC_JOVIAN_FACTSHEET","publisher":"NASA National Space Science Data Center","title":"Jovian Satellite Fact Sheet","url":"https://nssdc.gsfc.nasa.gov/planetary/factsheet/joviansatfact.html","fields_used":["semi-major axis","orbital period"],"notes":"Source-reported orbital periods and semi-major axes for selected Jovian satellites."},
+    {"source_id":"NASA_NSSDC_SATURNIAN_FACTSHEET","publisher":"NASA National Space Science Data Center","title":"Saturnian Satellite Fact Sheet","url":"https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturniansatfact.html","fields_used":["semi-major axis","orbital period"],"notes":"Source-reported orbital periods and semi-major axes for selected Saturnian satellites."},
+    {"source_id":"NASA_JPL_SATELLITE_MEAN_ELEMENTS","publisher":"NASA Jet Propulsion Laboratory Solar System Dynamics","title":"Planetary Satellite Mean Elements","url":"https://ssd.jpl.nasa.gov/sats/elem/sep.html","notes":"JPL warns mean elements are not intended for precise ephemeris computation; accurate ephemerides should be obtained from Horizons. Used as context, not to replace NSSDC values."}
+  ],
+  "literature_context":[
+    {"system":"Io-Europa-Ganymede","claim":"NASA describes the 1:2:4 orbital relationship as a resonance. Lari and Saillenfest (2024) distinguish the true three-body Laplace resonance from pairwise angle oscillations that do not meet their dynamical criterion.","sources":["https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/","https://doi.org/10.1007/s10569-024-10191-6"]},
+    {"system":"Enceladus-Dione","claim":"NSSDC periods yield a near 2:1 commensurability; this scanner reports arithmetic only.","sources":["https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturniansatfact.html"]}
+  ],
+  "scope":"18 selected satellites across two parent systems; not a complete satellite catalogue or scan of thousands of bodies.",
+  "precision_note":"Source precision is retained; no period uncertainties are inferred."
+}
