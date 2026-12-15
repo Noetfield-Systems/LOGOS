@@ -48,5 +48,3 @@ class G23Tests(unittest.TestCase):
             text=p.read_text()
             self.assertIn('width="400.00" height="600.00"',text)
 if __name__=="__main__":unittest.main()
-
-if __name__=="__main__":unittest.main()
