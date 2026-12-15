@@ -96,3 +96,22 @@ Run:
     node experiments/test.mjs
 
 This verifies ratio arithmetic only. It is not a new ephemeris fit, uncertainty propagation, resonant-angle integration or N-body simulation. The dynamical interpretation is grounded in the cited literature, not inferred from numerical closeness alone.
+
+
+## G20-B — Period-uncertainty propagation and resonant-angle diagnostics (initial phase executed)
+
+[Input data](G20-resonance-input.json) records the NASA Exoplanet Archive Q1–Q17 DR25 central periods and marginal uncertainties for Kepler-223 b–e. [G20-resonance-dynamics.mjs](G20-resonance-dynamics.mjs) propagates those marginal period uncertainties through the three adjacent period ratios using a deterministic Monte Carlo split-normal approximation (100,000 draws, fixed seed). The 0.005 absolute ratio window is a user-configured descriptive tolerance, not a resonance definition or posterior probability of dynamical resonance.
+
+The same module implements general linear resonant-argument construction from mean longitudes, pericenters and auxiliary angle terms, plus wrap/unwrap and finite-window angle diagnostics. It deliberately reports “bounded in supplied window” rather than declaring a resonance. It requires timeseries from a declared reference frame, integration or ephemeris source; no new mean-longitude timeseries was available in this phase.
+
+Published dynamical outcomes are separately recorded in [G20-published-angle-assessments.json](G20-published-angle-assessments.json):
+- Hadden & Lithwick (2017) report 400-year N-body posterior integrations for Kepler-223: b/c and c/d pair angles librate; d/e is posterior-sensitive (23/50 librate, 27/50 switch between libration and circulation); b/d and c/e circulate; the b/c/d three-body angle librates around π.
+- Lari & Saillenfest (2024) find that the Galilean pairwise 2:1 angles can oscillate without constituting genuine pairwise resonances under their separatrix/phase-space criterion, while the pure three-body Laplace resonance is the current true resonance in their analysis.
+
+These literature results are not new LOGOS integrations. The input marginal period distributions are not a joint posterior and do not retain covariance. G20-B's next stage is a sourced joint posterior / osculating-element ensemble and reproducible N-body integrations with stated masses, reference frame, integrator, timestep, duration and convergence checks.
+
+Run:
+
+    node experiments/G20-resonance-dynamics.mjs
+    node experiments/G20-resonance-dynamics.test.mjs
+    node experiments/test.mjs
