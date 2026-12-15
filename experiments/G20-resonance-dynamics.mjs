@@ -73,19 +73,31 @@ function validateInput(input) {
   }
 }
 
-export function monteCarloPeriodRatios(input) {
+export function monteCarloPeriodRatios(input, jointPosteriorSamples = null) {
   validateInput(input);
   const random = mulberry32(input.monteCarlo.seed);
   const planetById = Object.fromEntries(input.planets.map(planet => [planet.id, planet]));
   const samples = Object.fromEntries((input.adjacentPairs ?? []).map(pair => [pair.id, []]));
   const tolerance = input.monteCarlo.ratioWindowAbsolute;
+  if (jointPosteriorSamples !== null && (!Array.isArray(jointPosteriorSamples) || jointPosteriorSamples.length < 2)) {
+    throw new RangeError("Joint posterior input must contain at least two rows");
+  }
 
   for (let draw = 0; draw < input.monteCarlo.draws; draw += 1) {
     const periods = {};
-    for (const planet of input.planets) {
-      periods[planet.id] = sampleSplitNormal(
-        planet.periodDays, planet.sigmaMinusDays, planet.sigmaPlusDays, random
-      );
+    if (jointPosteriorSamples) {
+      const row = jointPosteriorSamples[Math.floor(random() * jointPosteriorSamples.length)];
+      for (const planet of input.planets) {
+        const value = row[planet.id];
+        if (!Number.isFinite(value) || value <= 0) throw new RangeError(`Invalid joint posterior period for ${planet.id}`);
+        periods[planet.id] = value;
+      }
+    } else {
+      for (const planet of input.planets) {
+        periods[planet.id] = sampleSplitNormal(
+          planet.periodDays, planet.sigmaMinusDays, planet.sigmaPlusDays, random
+        );
+      }
     }
     for (const pair of input.adjacentPairs) {
       const ratio = periods[pair.outer] / periods[pair.inner];
@@ -118,7 +130,11 @@ export function monteCarloPeriodRatios(input) {
     method: "Monte Carlo propagation of catalogued marginal period uncertainties using a split-normal approximation",
     draws: input.monteCarlo.draws,
     seed: input.monteCarlo.seed,
-    dependenceAssumption: input.monteCarlo.dependence,
+    sampleMode: jointPosteriorSamples ? "joint_posterior_rows_sampled_with_replacement" : "independent_marginal_split_normal_approximation",
+    posteriorSampleRows: jointPosteriorSamples ? jointPosteriorSamples.length : null,
+    dependenceAssumption: jointPosteriorSamples
+      ? "cross-planet dependencies retained by sampling each period vector from one common posterior row"
+      : input.monteCarlo.dependence,
     results
   };
 }
@@ -194,7 +210,7 @@ export function summarizeAngleSeries(samples, definition) {
   };
 }
 
-export async function runG20() {
+export async function runG20({ jointPosteriorSamples = null } = {}) {
   const input = JSON.parse(await readFile(new URL("./G20-resonance-input.json", import.meta.url), "utf8"));
   const literature = JSON.parse(await readFile(new URL("./G20-published-angle-assessments.json", import.meta.url), "utf8"));
   validateInput(input);
@@ -203,7 +219,7 @@ export async function runG20() {
     title: "Kepler-223 uncertainty screen and published resonance-angle assessment",
     status: "executed_uncertainty_screen_and_literature_assessment",
     provenance: input.dataSource,
-    periodUncertaintyAnalysis: monteCarloPeriodRatios(input),
+    periodUncertaintyAnalysis: monteCarloPeriodRatios(input, jointPosteriorSamples),
     angleFramework: {
       method: "General integer linear combinations of mean longitudes, pericenters and externally derived auxiliary angles; circular wrapping and unwrapping for sampled series.",
       definitions: input.angleDefinitions,
@@ -214,6 +230,36 @@ export async function runG20() {
   };
 }
 
+async function readPosteriorCsv(path, planetIds) {
+  const text = await readFile(path, "utf8");
+  const lines = text.trim().split(/\r?\n/);
+  if (lines.length < 3) throw new RangeError("Posterior CSV must contain a header and at least two rows");
+  const header = lines[0].split(",").map(value => value.trim());
+  const positions = Object.fromEntries(planetIds.map(id => {
+    const index = header.indexOf(id);
+    if (index < 0) throw new Error(\`Posterior CSV is missing column \${id}\`);
+    return [id, index];
+  }));
+  return lines.slice(1).map((line, rowIndex) => {
+    const values = line.split(",");
+    const row = {};
+    for (const id of planetIds) {
+      const value = Number(values[positions[id]]);
+      if (!Number.isFinite(value) || value <= 0) throw new Error(\`Invalid period at posterior row \${rowIndex + 2}, column \${id}\`);
+      row[id] = value;
+    }
+    return row;
+  });
+}
+
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
-  console.log(JSON.stringify(await runG20(), null, 2));
+  const posteriorFlag = process.argv.indexOf("--posterior-csv");
+  let jointPosteriorSamples = null;
+  if (posteriorFlag >= 0) {
+    const csvPath = process.argv[posteriorFlag + 1];
+    if (!csvPath) throw new Error("--posterior-csv requires a path");
+    const input = JSON.parse(await readFile(new URL("./G20-resonance-input.json", import.meta.url), "utf8"));
+    jointPosteriorSamples = await readPosteriorCsv(csvPath, input.planets.map(planet => planet.id));
+  }
+  console.log(JSON.stringify(await runG20({ jointPosteriorSamples }), null, 2));
 }
