@@ -74,5 +74,5 @@ assert.equal(jointResult.results[0].monteCarlo.standardDeviation, 0);
 assert.equal(jointResult.results[0].monteCarlo.median, 2);
 assert.equal(jointResult.results[0].configuredWindow.probabilityWithinWindow, 1);
 assert.match(jointResult.dependenceAssumption, /dependencies retained/);
-assert.throws(() => parseJointPosteriorCsv("sample,b,c\\n0,10,20\\n1,11,21", ["b", "c", "d"]), /missing column d/);
+assert.throws(() => parseJointPosteriorCsv("sample,b,c\n0,10,20\n1,11,21", ["b", "c", "d"]), /missing column d/);
 console.log("PASS G20-B correlated joint-posterior row sampling and CSV parsing");
