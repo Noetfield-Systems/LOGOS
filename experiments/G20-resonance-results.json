@@ -1,0 +1,303 @@
+{
+  "experiment": "G20-B",
+  "title": "Kepler-223 uncertainty screen and published resonance-angle assessment",
+  "status": "executed_uncertainty_screen_and_literature_assessment",
+  "provenance": {
+    "name": "NASA Exoplanet Archive — Q1-Q17 DR25 KOI table values",
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-223",
+    "accessed": "2026-12-14",
+    "note": "These are catalogued transit-period estimates with marginal uncertainties, not a joint posterior of osculating orbital elements. They are suitable for a first-pass period-ratio uncertainty screen only."
+  },
+  "periodUncertaintyAnalysis": {
+    "method": "Monte Carlo propagation of catalogued marginal period uncertainties using a split-normal approximation",
+    "draws": 100000,
+    "seed": 20261214,
+    "dependenceAssumption": "independent across planets; covariance is unavailable in this input",
+    "results": [
+      {
+        "id": "b-c",
+        "inner": "Kepler-223 b",
+        "outer": "Kepler-223 c",
+        "targetRatio": 1.3333333333333333,
+        "pointRatio": 1.333649706542318,
+        "pointRelativeDeviationPct": 0.02372799067387188,
+        "monteCarlo": {
+          "mean": 1.3336497207763007,
+          "standardDeviation": 0.000007325629206528709,
+          "q025": 1.33363539493703,
+          "q16": 1.3336424604355153,
+          "median": 1.333649718974926,
+          "q84": 1.3336570042556513,
+          "q975": 1.3336641444691693,
+          "minimum": 1.333616604453544,
+          "maximum": 1.3336826921473401
+        },
+        "configuredWindow": {
+          "absoluteTolerance": 0.005,
+          "probabilityWithinWindow": 1,
+          "interpretation": "descriptive period-commensurability probability under the stated marginal-error model; not a probability that the system is dynamically resonant"
+        }
+      },
+      {
+        "id": "c-d",
+        "inner": "Kepler-223 c",
+        "outer": "Kepler-223 d",
+        "targetRatio": 1.5,
+        "pointRatio": 1.5015537776207712,
+        "pointRelativeDeviationPct": 0.10358517471809048,
+        "monteCarlo": {
+          "mean": 1.5015538005028122,
+          "standardDeviation": 0.000007973363071646512,
+          "q025": 1.501538028199058,
+          "q16": 1.5015458889531212,
+          "median": 1.5015538332343863,
+          "q84": 1.5015617419721508,
+          "q975": 1.5015693050223293,
+          "minimum": 1.5015201908134317,
+          "maximum": 1.5015868169681368
+        },
+        "configuredWindow": {
+          "absoluteTolerance": 0.005,
+          "probabilityWithinWindow": 1,
+          "interpretation": "descriptive period-commensurability probability under the stated marginal-error model; not a probability that the system is dynamically resonant"
+        }
+      },
+      {
+        "id": "d-e",
+        "inner": "Kepler-223 d",
+        "outer": "Kepler-223 e",
+        "targetRatio": 1.3333333333333333,
+        "pointRatio": 1.3338385902442795,
+        "pointRelativeDeviationPct": 0.037894268320970426,
+        "monteCarlo": {
+          "mean": 1.333838549360564,
+          "standardDeviation": 0.000010302299453373015,
+          "q025": 1.3338184029481759,
+          "q16": 1.3338282624156057,
+          "median": 1.3338385465433036,
+          "q84": 1.3338487974140372,
+          "q975": 1.333858770269238,
+          "minimum": 1.3337945512901885,
+          "maximum": 1.3338808910747217
+        },
+        "configuredWindow": {
+          "absoluteTolerance": 0.005,
+          "probabilityWithinWindow": 1,
+          "interpretation": "descriptive period-commensurability probability under the stated marginal-error model; not a probability that the system is dynamically resonant"
+        }
+      }
+    ]
+  },
+  "angleFramework": {
+    "method": "General integer linear combinations of mean longitudes, pericenters and externally derived auxiliary angles; circular wrapping and unwrapping for sampled series.",
+    "definitions": {
+      "convention": "Angles are evaluated as the stated integer linear combination of mean longitudes, pericenters, and optional auxiliary angles. Input values must share a declared time scale, reference plane, origin and angular convention.",
+      "kepler223": [
+        {
+          "id": "bc_first_order",
+          "lambdaCoefficients": {
+            "c": 4,
+            "b": -3
+          },
+          "auxiliaryAngleCoefficients": {
+            "arg_z_bc": -1
+          },
+          "sourceLabel": "4 λ_c − 3 λ_b − arg(z_bc)"
+        },
+        {
+          "id": "cd_first_order",
+          "lambdaCoefficients": {
+            "d": 3,
+            "c": -2
+          },
+          "auxiliaryAngleCoefficients": {
+            "arg_z_cd": -1
+          },
+          "sourceLabel": "3 λ_d − 2 λ_c − arg(z_cd)"
+        },
+        {
+          "id": "de_first_order",
+          "lambdaCoefficients": {
+            "e": 4,
+            "d": -3
+          },
+          "auxiliaryAngleCoefficients": {
+            "arg_z_de": -1
+          },
+          "sourceLabel": "4 λ_e − 3 λ_d − arg(z_de)"
+        },
+        {
+          "id": "bd_first_order",
+          "lambdaCoefficients": {
+            "d": 2,
+            "b": -1
+          },
+          "auxiliaryAngleCoefficients": {
+            "arg_z_bd": -1
+          },
+          "sourceLabel": "2 λ_d − λ_b − arg(z_bd)"
+        },
+        {
+          "id": "ce_first_order",
+          "lambdaCoefficients": {
+            "e": 2,
+            "c": -1
+          },
+          "auxiliaryAngleCoefficients": {
+            "arg_z_ce": -1
+          },
+          "sourceLabel": "2 λ_e − λ_c − arg(z_ce)"
+        },
+        {
+          "id": "bcd_three_body",
+          "lambdaCoefficients": {
+            "c": 2,
+            "b": -1,
+            "d": -1
+          },
+          "sourceLabel": "2 λ_c − λ_b − λ_d"
+        }
+      ],
+      "galilean": [
+        {
+          "id": "io_europa_peri_io",
+          "lambdaCoefficients": {
+            "Io": 1,
+            "Europa": -2
+          },
+          "pericenterCoefficients": {
+            "Io": 1
+          },
+          "sourceLabel": "λ_Io − 2 λ_Europa + ϖ_Io"
+        },
+        {
+          "id": "io_europa_peri_europa",
+          "lambdaCoefficients": {
+            "Io": 1,
+            "Europa": -2
+          },
+          "pericenterCoefficients": {
+            "Europa": 1
+          },
+          "sourceLabel": "λ_Io − 2 λ_Europa + ϖ_Europa"
+        },
+        {
+          "id": "europa_ganymede_peri_europa",
+          "lambdaCoefficients": {
+            "Europa": 1,
+            "Ganymede": -2
+          },
+          "pericenterCoefficients": {
+            "Europa": 1
+          },
+          "sourceLabel": "λ_Europa − 2 λ_Ganymede + ϖ_Europa"
+        },
+        {
+          "id": "laplace_three_body",
+          "lambdaCoefficients": {
+            "Io": 1,
+            "Europa": -3,
+            "Ganymede": 2
+          },
+          "sourceLabel": "λ_Io − 3 λ_Europa + 2 λ_Ganymede"
+        }
+      ],
+      "neptunePluto": [
+        {
+          "id": "neptune_pluto_3_2",
+          "lambdaCoefficients": {
+            "Pluto": 3,
+            "Neptune": -2
+          },
+          "pericenterCoefficients": {
+            "Pluto": -1
+          },
+          "sourceLabel": "3 λ_Pluto − 2 λ_Neptune − ϖ_Pluto"
+        }
+      ]
+    },
+    "dataStatus": "No new N-body ephemeris or mean-longitude time series was supplied to this run; the analyzer is implemented and tested on controlled test series only."
+  },
+  "publishedDynamicalAssessments": {
+    "title": "Published resonant-angle assessments — not generated by LOGOS",
+    "kepler223": {
+      "system": "Kepler-223 b-c-d-e",
+      "source": {
+        "authors": "Hadden & Lithwick",
+        "year": 2017,
+        "title": "Dynamical Constraints on Kepler-223 from Transit Timing Variations",
+        "doi": "10.3847/1538-3881/aa71ef",
+        "url": "https://iopscience.iop.org/article/10.3847/1538-3881/aa71ef"
+      },
+      "method": "N-body integrations of posterior initial conditions; Figure 50 displays resonant-angle evolution over 400 years. These are published model results, not a new LOGOS integration.",
+      "results": [
+        {
+          "angle": "4 λ_c − 3 λ_b − arg(z_bc)",
+          "reportedOutcome": "libration throughout the 400-year integrations",
+          "classification": "published_libration"
+        },
+        {
+          "angle": "3 λ_d − 2 λ_c − arg(z_cd)",
+          "reportedOutcome": "libration throughout the 400-year integrations",
+          "classification": "published_libration"
+        },
+        {
+          "angle": "4 λ_e − 3 λ_d − arg(z_de)",
+          "reportedOutcome": "libration in 23 of 50 simulations; 27 of 50 alternate chaotically between libration and circulation",
+          "classification": "posterior_sensitive_mixed"
+        },
+        {
+          "angle": "2 λ_d − λ_b − arg(z_bd)",
+          "reportedOutcome": "circulation",
+          "classification": "published_circulation"
+        },
+        {
+          "angle": "2 λ_e − λ_c − arg(z_ce)",
+          "reportedOutcome": "circulation",
+          "classification": "published_circulation"
+        },
+        {
+          "angle": "2 λ_c − λ_b − λ_d",
+          "reportedOutcome": "three-body angle librates around π at all reported initial conditions",
+          "classification": "published_three_body_libration"
+        }
+      ],
+      "caveat": "The arg(z) terms are complex-eccentricity phases, not necessarily the longitude of periapse of one chosen planet. A raw ephemeris/integration adapter must construct them from the exact source convention. The reported 400-year finite integrations and posterior ensemble do not replace independent reproduction or longer stability analysis."
+    },
+    "galilean": {
+      "system": "Io-Europa-Ganymede",
+      "source": {
+        "authors": "Lari & Saillenfest",
+        "year": 2024,
+        "title": "The nature of the Laplace resonance between the Galilean moons",
+        "doi": "10.1007/s10569-024-10191-6",
+        "url": "https://link.springer.com/article/10.1007/s10569-024-10191-6"
+      },
+      "method": "Resonance cartography using varied model parameters and fundamental-frequency / phase-space analysis.",
+      "results": [
+        {
+          "angle": "λ_Io − 2 λ_Europa + ϖ_Io",
+          "reportedOutcome": "oscillates near 0; pairwise 2:1 trajectory is not enclosed by a separatrix in the authors' current-system analysis",
+          "classification": "oscillating_angle_not_genuine_pair_resonance"
+        },
+        {
+          "angle": "λ_Io − 2 λ_Europa + ϖ_Europa",
+          "reportedOutcome": "oscillates near π; pairwise 2:1 trajectory is not enclosed by a separatrix in the authors' current-system analysis",
+          "classification": "oscillating_angle_not_genuine_pair_resonance"
+        },
+        {
+          "angle": "λ_Europa − 2 λ_Ganymede + ϖ_Europa",
+          "reportedOutcome": "oscillates near 0; pairwise 2:1 trajectory is not enclosed by a separatrix in the authors' current-system analysis",
+          "classification": "oscillating_angle_not_genuine_pair_resonance"
+        },
+        {
+          "angle": "λ_Io − 3 λ_Europa + 2 λ_Ganymede",
+          "reportedOutcome": "pure three-body Laplace resonance; libration around π",
+          "classification": "published_true_three_body_resonance"
+        }
+      ],
+      "caveat": "The authors explicitly distinguish oscillation of an angle from a genuine resonance: phase-space topology and separatrix structure matter."
+    }
+  },
+  "conclusion": "The period-ratio Monte Carlo quantifies proximity under independent marginal period-error assumptions. Dynamical conclusions below are attributed to the cited published N-body and phase-space studies; they are not re-created by this script."
+}
