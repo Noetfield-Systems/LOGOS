@@ -51,4 +51,6 @@ Further reading: Kolmogorov, Chaitin, Solomonoff, Levin, Koopman, Takens, Mandel
 - Lari & Saillenfest (2024), “The nature of the Laplace resonance between the Galilean moons,” *Celestial Mechanics and Dynamical Astronomy*: https://doi.org/10.1007/s10569-024-10191-6. Distinguishes oscillating two-body angles from the current pure three-body resonance using phase-space/separatrix analysis.
 - NASA Exoplanet Archive, Kepler-223 planetary parameter solutions and Q1–Q17 DR25 period estimates: https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-223.
 
+- Hadden & Lithwick (2017), posterior data archive, Zenodo record 162965: https://doi.org/10.5281/zenodo.162965; dataset layout and column ordering: https://zenodo.org/records/162965/files/ReadMe?download=1.
+
 These sources contain different kinds of claims and are not interchangeable. Consult the [R013 dossier](research/13-number-patterns-and-cosmic-order.md), [R014 / G19 source atlas](research/14-plato-ikhwan-numerical-harmony.md) and [R015 / G20 comparison](research/15-harmonic-ratios-and-physical-resonance.md) for relationship labels and distinctions among primary statements, historical synthesis, exact arithmetic, physical mechanisms and symbolic hypotheses.
