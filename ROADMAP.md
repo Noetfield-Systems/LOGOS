@@ -55,9 +55,7 @@ Next empirical steps: acquire and checksum a suitable high-resolution river imag
 
 ## R017 / G25 — Quantum foundations and observer–matter inquiry (22 December 2026)
 
-- R017 is added as a source-backed synthesis linking (E_0=mc^2), (E_gamma=h
-u), the energy-equivalent mass (m_{eq}=h
-u/c^2), photon momentum, observer concepts, consciousness research and historical source criticism.
-- R017 explicitly corrects three recurrent category errors: energy-equivalent mass is not photon rest mass; (h) is not evidence by itself for pixelated spacetime; and an energy-frequency equivalence does not prove that matter is literally a classical vibration or that intention changes external matter.
+- R017 is added as a source-backed synthesis linking **E₀ = mc²**, **Eγ = hν**, the energy-equivalent mass **mₑq = hν/c²**, photon momentum, observer concepts, consciousness research and historical source criticism.
+- R017 explicitly corrects three recurrent category errors: energy-equivalent mass is not photon rest mass; **h** is not evidence by itself for pixelated spacetime; and an energy-frequency equivalence does not prove that matter is literally a classical vibration or that intention changes external matter.
 - G25 is added as a prospective protocol with separate physical-RNG and automated-dice modules. Next work: select and calibrate the instrument, declare a meaningful effect size, complete power analysis, freeze the protocol and analysis plan, preregister, execute without outcome feedback, and obtain independent replication.
 - G25 has not been preregistered or executed. No device, dataset, p-value or positive/negative result is claimed. Preserve all null and failed runs.
