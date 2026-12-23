@@ -14,6 +14,6 @@ await access('dist/lab/g13/index.html');
 for(const route of ['lab/g14/','lab/g15/','research/theology/','observatory/'])await access('dist/'+route+'index.html');
 
 
-for(const route of ['observatory/g18/','lab/g21/','lab/g22/','lab/g23/','lab/g24/','lab/g25/','lab/g26/','lab/g27/','lab/g28/','lab/g29/','lab/g30/','lab/g31/','research/16/','research/17/','research/18/','research/19/','research/20/','research/21/','research/22/','research/23/','research/24/'])await access('dist/'+route+'index.html');
+for(const route of ['observatory/g18/','lab/g21/','lab/g22/','lab/g23/','lab/g24/','lab/g25/','lab/g26/','lab/g27/','lab/g28/','lab/g29/','lab/g30/','lab/g31/','lab/g32/','research/16/','research/17/','research/18/','research/19/','research/20/','research/21/','research/22/','research/23/','research/24/','research/25/'])await access('dist/'+route+'index.html');
 for(const f of ['G21-results.json','G22-results.json','G23-results.json','G21-data-provenance.json','G22-data-provenance.json','G22-period-catalog.csv'])await access('dist/data/'+f);
 await access('dist/lab-assets/G21-box-counting-fit.svg');
