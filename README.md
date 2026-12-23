@@ -47,7 +47,7 @@ LOGOS studies laws and discovery. [Singularity](https://github.com/Noetfield-Sys
 
 ## AI interaction and research integrity
 
-[AI interaction integrity and research data-connection charter](docs/ai-interaction-integrity-charter.md) · [Founder-reported AI research-assistance incident](https://github.com/Noetfield-Systems/CHATGPT/blob/main/incidents/INC-2026-12-14-001.md)
+[AI interaction integrity and research data-connection charter](docs/ai-interaction-integrity-charter.md) · [Founder experience-integrity directive](https://github.com/Noetfield-Systems/sina_founder_os/blob/main/portfolio/FOUNDER-EXPERIENCE-INTEGRITY-DIRECTIVE-v1.json) · [cross-project behavior policy](https://github.com/Noetfield-Systems/CHATGPT/blob/main/policies/FOUNDER-AGENT-EXECUTION-BEHAVIOR-v1.json) · [Founder-reported AI research-assistance incident](https://github.com/Noetfield-Systems/CHATGPT/blob/main/incidents/INC-2026-12-14-001.md)
 
 ## Research practice
 

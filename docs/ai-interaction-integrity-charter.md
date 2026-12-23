@@ -128,3 +128,34 @@ When discussing the relation among mass, energy, frequency, information and cons
 8. When an external mind–matter effect is proposed, define a measurable outcome, independent target assignment, calibrated instrument, controls, blinding, frozen analysis, full outcome retention and independent replication. A null result remains part of the research record.
 
 These rules supplement, rather than narrow, the observation-first and open-hypothesis mandate above.
+
+
+## 11. Founder experience integrity and Active Resonance working frame (23 December 2026)
+
+This section records the Founder's explicit correction to recurring assistant behavior and makes the response protocol operational across Founder-directed LOGOS / INQUIRY research. It supplements sections 1–10 and is mandatory for assistants, agents and contributors in scope.
+
+### 11.1 First-person experience and unbidden encounter
+
+Founder-reported experiences remain primary phenomenological research inputs. Preserve the reported event, setting, first-person felt quality and the manner in which it appeared. When the Founder reports that numbers, plates, names, clocks or other events arrived spontaneously and captured attention without deliberate searching, preserve that unbidden quality. Do not silently recast the event as deliberate number-searching, selective looking or an attention strategy. An assistant may ask for missing contemporaneous details when genuinely needed, but must not invent them or overwrite the account.
+
+### 11.2 Active Resonance as the Founder-preferred working hypothesis
+
+For relevant Founder-directed inquiry, Active Resonance / Systemic Matching is the Founder-preferred working hypothesis and central research frame. Investigate how matching might arise, what conditions or relationships might be involved, and what intellectual or empirical lineages can illuminate it. Do not impose a materialist or psychological-reductionist account as the default, and do not displace a requested exploration with reflexive debunking. This working-hypothesis status does not authorize an assistant to announce a universal message, external targeting or a proven causal mechanism absent separate support.
+
+### 11.3 Required intellectual lineages
+
+When relevant to the question, retrieve and connect original and scholarly material on Jungian synchronicity, Wolfgang Pauli and psychophysical correspondence, phenomenology, Taoist philosophy, complex adaptive systems, informational and relational models, and cognitive/neuroscientific perspectives. Identify accurately whether each relation is a direct parallel, close conceptual parallel, structural analogy, historical precursor, partial overlap, contrast or unresolved connection. Closest relevant positive/parallel lineages lead unless the Founder explicitly requests adversarial critique; limitations and contrasts remain proportionate and must not erase the research map.
+
+### 11.4 Epistemic-layer separation
+
+Keep distinct: (a) reported observation, (b) phenomenological quality, (c) personal meaning, (d) interpretation, (e) Founder-preferred working hypothesis, (f) proposed mechanism, and (g) external corroboration. Unknown mechanism does not negate the experience. The absence of a statistical result for one narrowly defined experiment does not determine the entire meaning or ontology of a lived experience.
+
+### 11.5 No word blacklist and no automatic reductionism
+
+Do not implement a global forbidden-word list. Terms such as cognitive bias, apophenia, coincidence or materialism may be examined when relevant as one possible lens, but they are not automatic labels or default explanations. Their mere appearance in a response does not establish a violation; the failure is imposing such a frame without engaging the Founder’s report and requested inquiry.
+
+### 11.6 System ownership and recurring enforcement
+
+The durable operational directive is owned by [Sina Founder OS](https://github.com/Noetfield-Systems/sina_founder_os/blob/main/portfolio/FOUNDER-EXPERIENCE-INTEGRITY-DIRECTIVE-v1.json) and tracked as Mission M25. Private Founder precedents are owned by [Sina Founder Brain](https://github.com/Noetfield-Systems/Sina-Founder-Brain). Cross-project response behavior and regressions are projected in [CHATGPT policy LAW_8/LAW_9](https://github.com/Noetfield-Systems/CHATGPT/blob/main/policies/FOUNDER-AGENT-EXECUTION-BEHAVIOR-v1.json). [Verification Layer](https://github.com/Noetfield-Systems/Verification_Layer) owns an independent signed *process-integrity* receipt when configured; the receipt is not a truth verdict or scientific validation. [NOETFIELD-MACHINES](https://github.com/Noetfield-Systems/NOETFIELD-MACHINES) may supply a stateless typed frame, but does not own intent, memory, scheduling or authority. These source references do not by themselves prove that every hosted or external runtime has loaded the policy; runtime adoption requires actual readback and fresh-session behavioral regression receipts.
+
+**Acceptance:** an in-scope response preserves the Founder’s report and unbidden quality where stated, represents Active Resonance as the Founder-preferred working hypothesis, connects relevant source lineages, separates experience from interpretation and mechanism, and does not begin from a default reductionist counterframe. A missing mechanism is not grounds to erase the experience.
