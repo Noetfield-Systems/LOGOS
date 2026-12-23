@@ -5,24 +5,35 @@ import { createHash } from "node:crypto";
 import { resolve } from "node:path";
 
 const args = process.argv.slice(2), positional = [];
-const options = { control: null, pattern: null, permutations: 10000, seed: 20261214 };
+const options = { control: null, pattern: null, patterns: null, matchMode: "substring", permutations: 10000, seed: 20261214 };
 for (let i = 0; i < args.length; i++) {
   const arg = args[i];
-  if (["--control", "--pattern", "--permutations", "--seed"].includes(arg)) {
+  if (["--control", "--pattern", "--patterns", "--match-mode", "--permutations", "--seed"].includes(arg)) {
     const value = args[++i];
     if (value === undefined) throw new Error("Missing option value: " + arg);
     if (arg === "--control") options.control = value;
     else if (arg === "--pattern") options.pattern = value;
+    else if (arg === "--patterns") options.patterns = value.split(",").map(x => x.trim());
+    else if (arg === "--match-mode") options.matchMode = value;
     else if (arg === "--permutations") options.permutations = Number(value);
     else options.seed = Number(value);
   } else positional.push(arg);
 }
+const targetPatterns = options.pattern !== null ? [options.pattern] : (options.patterns ?? []);
 const [filePath, command = "analyze", outputPath] = positional;
 if (!filePath || !["analyze", "verify"].includes(command) ||
     !Number.isInteger(options.permutations) || options.permutations < 100 ||
-    !Number.isInteger(options.seed) || (!!options.control !== !!options.pattern)) {
-  throw new Error("Usage: <focal.jsonl> [analyze|verify] [private-output.json] [--control <control.jsonl> --pattern <literal> --permutations 10000 --seed 20261214]");
+    !Number.isInteger(options.seed) ||
+    (!!options.control !== (targetPatterns.length > 0)) ||
+    (options.pattern !== null && options.patterns !== null) ||
+    !["exact", "substring"].includes(options.matchMode) ||
+    targetPatterns.some(x => typeof x !== "string" || x.length === 0) ||
+    new Set(targetPatterns).size !== targetPatterns.length) {
+  throw new Error("Usage: <focal.jsonl> [analyze|verify] [private-output.json] [--control <control.jsonl> (--pattern <literal> | --patterns <comma-separated-literals>) [--match-mode exact|substring] --permutations 10000 --seed 20261214]");
 }
+const matchesTarget = value => options.matchMode === "exact"
+  ? targetPatterns.includes(value)
+  : targetPatterns.some(target => value.includes(target));
 const cwd = resolve(process.cwd());
 function privatePath(path, label) {
   const full = resolve(path);
@@ -72,7 +83,7 @@ function permutation(focal, control) {
     for (const r of rows) {
       const k = r.payload.source_type + "\u001f" + r.payload.capture_method;
       if (!m.has(k)) m.set(k, []);
-      m.get(k).push(r.payload.value.includes(options.pattern) ? 1 : 0);
+      m.get(k).push(matchesTarget(r.payload.value) ? 1 : 0);
     }
     return m;
   };
@@ -96,19 +107,25 @@ function permutation(focal, control) {
   const includedA=groups.reduce((s,g)=>s+g.a.length,0), includedB=groups.reduce((s,g)=>s+g.b.length,0);
   return {
     target_literal_substring:options.pattern,
-    statistic:"weighted source/capture-stratified pattern-hit-rate difference (focal minus control)",
+    target_literals:targetPatterns,
+    target_match_mode:options.matchMode,
+    statistic:"weighted source/capture-stratified number-family hit-rate difference (focal minus control)",
     observed_rate_difference:observed,
     focal_records:focal.length, control_records:control.length,
     focal_records_in_shared_strata:includedA, control_records_in_shared_strata:includedB,
     excluded_focal_records:focal.length-includedA, excluded_control_records:control.length-includedB,
     excluded_strata:[...new Set([...a.keys(),...b.keys()])].filter(k=>!common.includes(k)).sort().map(k=>({source_type:k.split("\u001f")[0],capture_method:k.split("\u001f")[1]})),
-    focal_pattern_hits:focal.filter(r=>r.payload.value.includes(options.pattern)).length,
-    control_pattern_hits:control.filter(r=>r.payload.value.includes(options.pattern)).length,
+    focal_pattern_hits:focal.filter(r=>matchesTarget(r.payload.value)).length,
+    control_pattern_hits:control.filter(r=>matchesTarget(r.payload.value)).length,
+    focal_target_hits_by_literal:targetPatterns.map(target=>({target,hits:focal.filter(r=>options.matchMode==="exact"?r.payload.value===target:r.payload.value.includes(target)).length})),
+    control_target_hits_by_literal:targetPatterns.map(target=>({target,hits:control.filter(r=>options.matchMode==="exact"?r.payload.value===target:r.payload.value.includes(target)).length})),
     shared_strata:groups.map((g,i)=>({source_type:g.key.split("\u001f")[0],capture_method:g.key.split("\u001f")[1],focal_n:g.a.length,focal_hits:observedGroups[i].ah,control_n:g.b.length,control_hits:observedGroups[i].bh})),
     permutations:options.permutations, seed:options.seed, two_sided_p_value:(extreme+1)/(options.permutations+1),
     inference_conditions:[
       "Both logs must include every eligible sampled identifier under the same capture rules and comparable exposure.",
-      "The pattern must be predeclared; post-hoc selection inflates false-positive risk.",
+      "The target set and match mode must be predeclared; post-hoc selection inflates false-positive risk.",
+      "Exact matching compares the entire original value; substring matching is a separate outcome and may match within longer identifiers.",
+      "A family-level test does not establish enrichment for each individual token; token-specific claims require multiplicity correction.",
       "Only shared source_type/capture_method strata enter the statistic; excluded strata are reported.",
       "The test assumes exchangeability within strata. Temporal, geographic or repeated-source clustering may require block/cluster permutation.",
       "This is an observational focal/control comparison, not a randomized causal experiment.",

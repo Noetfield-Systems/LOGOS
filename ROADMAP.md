@@ -88,3 +88,14 @@ Next empirical steps: acquire and checksum a suitable high-resolution river imag
 - R024 compares Daoist wu-wei and Stoic assent as methodological resources and records the “knowledge ladder” / Snakes-and-Ladders meme as a metaphor, not a scientific law or a psychological profile.
 - The former R020 assignment remains unchanged: R020 is the Common Reference Theory. R021–R024 are its subsequent research notes. No private relational, contact, location, message, subjective-state or financial records have been published.
 - Status: all new notes and G31 are drafts/research maps; G31 is not preregistered or executed. No new empirical result is claimed.
+
+## R025 / G32 — Number-family research and frequency measurement (22 December 2026)
+
+- R025 records the full Founder-selected family: 111, 112, 113, 311, 116, 611, 119, 911, 118, 818, 828, 898, 136, 137, 999, 35 and 36.
+- The 35–36 pair is expanded beyond the element table: 35 is the fifth pentagonal number and binomial coefficient C(7,3); 36 is both 6² and the eighth triangular number. They are also Br and Kr, atomic numbers 35 and 36.
+- 136 is T16; 137 is prime and is the integer part of the NIST 2022 CODATA inverse fine-structure constant 137.035999177(21). That decimal contains 035, 999 and 177, but not 136. The last triplet is separately 177=3×59.
+- 111 and 999 have the exact identity 999=9×111=3³×37. 111, 112, 113, 116 and 118 are confirmed atomic numbers; 119 is not a confirmed element.
+- Service-code mappings are country-specific: in Canada 311/611/911 are N11 service codes, while 111 is not; 112, 111, 113, 116, 118, 119 and 999 have other documented jurisdiction-specific uses. 818 and 828 are geographic area codes; 898 remains unresolved in the present official-source review.
+- G18 now accepts a comma-separated predeclared family through --patterns and supports --match-mode exact or substring. Exact whole-field hits are separate from embedded-substring hits; single-pattern behavior remains compatible.
+- G32 defines the primary exact-family and secondary substring-family frequency comparisons using matched, complete G17 logs and shared source/capture strata. G32 is prospective only: no observation windows, preregistration, Founder records or results.
+- No claim is made that the target family has already been observed more often than comparable strings; the question is now operationalized for a prospective study without publishing private records.

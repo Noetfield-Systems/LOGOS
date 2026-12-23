@@ -121,6 +121,11 @@
       "id": "24",
       "title": "The observer's practice: Daoist wu-wei and Stoic assent",
       "file": "research/24-daoist-stoic-observer-practice.md"
+    },
+    {
+      "id": "25",
+      "title": "R025 — Numerical families, 35–36 and 136–137–999",
+      "file": "research/25-number-families-35-36-136-137-999.md"
     }
   ],
   "publications": [
@@ -344,6 +349,12 @@
       "status": "prospective-seven-day-feasibility-protocol-not-preregistered-or-executed",
       "purpose": "Seven-day private feasibility pilot for exact numerical observations and traffic-signal state sequences using the existing G17 recorder and G18 analysis path.",
       "protocol": "experiments/G31-seven-day-pattern-and-signal-observation-protocol.md"
+    },
+    {
+      "id": "G32",
+      "status": "prospective-protocol-not-preregistered-or-executed",
+      "purpose": "Predeclared 17-token number-family frequency comparison with exact-field and literal-substring outcomes kept separate, using existing private G17/G18.",
+      "protocol": "experiments/G32-predeclared-number-family-frequency-protocol.md"
     }
   ]
 }
