@@ -71,3 +71,14 @@ The test fixtures are generated in a temporary directory and deleted; they are n
 ## Traffic-signal observations — G31
 
 The G17 recorder accepts the dedicated `traffic_signal` source type for the prospective [G31 seven-day observation pilot](../experiments/G31-seven-day-pattern-and-signal-observation-protocol.md). Record each signal head separately, use pseudonymous event/head tags, and keep intersection identities and precise locations private. Never record while driving or in a way that creates a road-safety risk. G31 is a protocol-only extension; no Founder observations are stored in this repository.
+
+### G18 — Multi-target numerical family comparisons
+
+The G18 analyzer supports a fixed comma-separated family of literal targets. Keep exact-field and substring matches separate:
+
+    node observatory/numerical-observation-analysis.mjs /private/path/focal.jsonl analyze /private/path/exact-report.json --control /private/path/control.jsonl --patterns 111,112,113,311,116,611,119,911,118,818,828,898,136,137,999,35,36 --match-mode exact --permutations 10000 --seed 20261222
+
+For the separate embedded-string outcome, use the same inputs with `--match-mode substring`. Exact mode requires the entire original value to equal a target; substring mode counts a target appearing inside a longer string. Leading zeros, punctuation and the original representation remain unchanged. The family-level comparison reports per-target hits as descriptive results; token-specific significance requires a separate multiple-testing plan.
+
+The focal and control logs must contain all eligible number-bearing observations under the same capture rules, not only target matches. Both logs and all output JSON remain outside the Git checkout. See [G32](../experiments/G32-predeclared-number-family-frequency-protocol.md).
+
