@@ -97,3 +97,25 @@ See [R016](research/16-fractal-resonance-and-vibrational-structure.md) for the c
 - Princeton Engineering Anomalies Research, institutional archive of its experimental research: https://pearlab.icrl.org/experiments.html. Primary source for the laboratory's own claims; independent assessment remains necessary.
 
 See [R017](research/17-quantum-energy-frequency-and-observer.md) for source roles, distinctions and interpretive limits.
+
+## R018 / R019 — Integrated synthesis and the number 34
+
+- NIST CODATA, inverse fine-structure constant: https://physics.nist.gov/cgi-bin/cuu/Value?alphinv%7Csearch_for=atomnuc.
+- PubChem, selenium element 34 and classification: https://pubchem.ncbi.nlm.nih.gov/element/34.
+- NIH Office of Dietary Supplements, selenium and selenoproteins: https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/.
+- Sewell (1957), “Electron-Image Recording by Xerography,” selenium photoconductivity in xerography, *Nature* 179, 773–774: https://doi.org/10.1038/179773b0.
+- NIST Atomic Spectra Database, neutral mercury lines: https://physics.nist.gov/PhysRefData/Handbook/Tables/mercurytable3.htm; neutral oxygen 777 nm triplet: https://physics.nist.gov/cgi-bin/ASD/lines1.pl?A_out=0&J_out=on&allowed_out=1&bibrefs=1&conf_out=on&de=0&en_unit=0&enrg_out=on&forbid_out=1&format=0&intens_out=on&limits_type=0&line_out=0&low_w=775&max_low_enrg=&max_str=&max_upp_enrg=&min_accur=&min_intens=&min_str=&order_out=0&output=0&page_size=15&show_av=2&show_calc_wl=1&show_obs_wl=1&spectra=O&submit=Retrieve+Data&term_out=on&tsb_value=0&unc_out=1&unit=1&upp_w=779.
+- NIST, persistent neutral-calcium spectral lines: https://www.nist.gov/system/files/documents/srd/jpcrd690.pdf.
+- ISO 16:1975, standard musical tuning pitch A4 = 440 Hz: https://www.iso.org/standard/3601.html.
+- Bachman (2018), Fibonacci phyllotaxis spirals: https://pzacad.pitzer.edu/~dbachman/Papers/FibonacciSpirals.pdf.
+- “The Golden Ratio in Nature: A Tour across Length Scales,” *Symmetry* (2022): https://www.mdpi.com/2073-8994/14/10/2059.
+- Science News, shell spiral measurements and the nautilus/golden-ratio distinction: https://www.sciencenews.org/article/sea-shell-spirals.
+- Al-Ṭabarī, *History*, vol. VII, variant accounts of the Badr count: https://www.muslim-library.com/books/2019/05/en_Tabari_Volume_07.pdf.
+- Ṣaḥīḥ al-Bukhārī 3958–3959, “over three hundred and ten”: https://sunnah.com/bukhari/64/RGD-0000436-C.html.
+- Judges 7:6–8, Gideon's 300 men: https://www.biblegateway.com/passage/?search=Judges%207%3A6-8&version=NRSVUE.
+- Andrew Rippin, “Qur'an,” *Oxford Bibliographies in Islamic Studies*, 114 surahs: https://academic.oup.com/reference/62361/reference-article-abstract/554574878.
+- Chabad.org, Talmudic tradition of 613 mitzvot and later enumeration differences: https://www.chabad.org/library/article_cdo/aid/756399/jewish/The-613-Commandments-Mitzvot.htm.
+- Hasson et al. (2010), “Speaker–listener neural coupling underlies successful communication,” *PNAS*: https://doi.org/10.1073/pnas.1008662107; Hasson et al. (2012), “Brain-to-brain coupling,” *Trends in Cognitive Sciences*: https://doi.org/10.1016/j.tics.2011.12.007.
+- HeartMath Institute, [Energetic communication research overview](https://www.heartmath.org/research/science-of-the-heart/energetic-communication/), an institutional source describing its own exploratory findings; independent replication and alternative explanations remain relevant.
+
+See [R018](research/18-integrated-synthesis-numerical-observer-and-lived-experience.md) for the integrated research map and [R019](research/19-number-34.md) for the number-specific source audit.
