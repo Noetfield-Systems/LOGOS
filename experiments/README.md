@@ -211,3 +211,10 @@ G26 is a text-generation correspondence study and must not be described as a phy
 - [G30 — Algorithmic reflection and feedback](G30-algorithmic-feedback-protocol.md): controlled audit of interaction history, common trends, shared exposure and recommendation feedback.
 
 **Status:** G28–G30 are drafts only; none is preregistered or executed. No participants, platform, private records or results have been collected under these protocols. G26 tests AI-output target correspondence; G27 tests within-person state/context; neither is replaced by these protocols.
+
+## G31 — Seven-day numerical and traffic-signal observation pilot
+
+[Protocol](G31-seven-day-pattern-and-signal-observation-protocol.md) extends the existing local-only G17 recorder and G18 analyzer. The recorder adds a typed traffic_signal source label, tested with synthetic records. The pilot records exact numerical strings, signal states, timestamps and pseudonymous event/head tags. Full signal cycles and available cycle/split/offset data are preferred over single snapshots.
+
+**Status:** protocol draft only; not preregistered or executed; no Founder observations imported; no results. Raw records and media remain outside the Git checkout. Never collect while driving or publish exact routes, intersections, identifiers or third-party data.
+
