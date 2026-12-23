@@ -86,6 +86,22 @@
       "status": "prospective protocol only; not preregistered or executed; no Founder observations imported",
       "source": "experiments/G31-seven-day-pattern-and-signal-observation-protocol.md",
       "development": "observatory/numerical-observations.mjs; observatory/numerical-observations.test.mjs"
+    },
+    {
+      "id": "R025-01",
+      "name": "Founder-selected number-family atlas: 111, 112, 113, 311, 116, 611, 119, 911, 118, 818, 828, 898, 136, 137, 999, 35 and 36",
+      "origin": "Founder-supplied number set; source-backed arithmetic, periodic-table, service-code and numbering-plan audit with AI assistance",
+      "status": "research dossier; exact correspondences documented; no statistical frequency result or common causal mechanism claimed",
+      "source": "research/25-number-families-35-36-136-137-999.md",
+      "development": "research/19-number-34.md; research/21-extended-numerical-atlas.md; REFERENCES.md"
+    },
+    {
+      "id": "G32-01",
+      "name": "Predeclared number-family frequency and context analysis",
+      "origin": "Founder-directed study design and G18 analyzer extension; AI-assisted",
+      "status": "prospective protocol only; not preregistered or executed; no Founder records or results",
+      "source": "experiments/G32-predeclared-number-family-frequency-protocol.md",
+      "development": "observatory/numerical-observation-analysis.mjs; observatory/numerical-observation-analysis.test.mjs"
     }
   ]
 }
