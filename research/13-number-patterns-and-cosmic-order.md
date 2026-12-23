@@ -420,3 +420,7 @@ The strongest direct historical connections to the specific 3–6–9 inquiry ar
 These are the most useful entry points for the next stage of LOGOS: they connect number, harmony, process, meaningful recurrence and fundamental order across ancient, medieval, early-modern and modern traditions.
 
 **The next step is to connect these sources to the Founder’s actual observation record and investigate the numerical, historical, symbolic and temporal structure together.**
+
+## R019 cross-link — the number 34
+
+The Founder has separately identified 34 and the consecutive family 34–38 as recurring observations. The exact arithmetic, Fibonacci index, selenium classification, phyllotaxis, spectral and historical associations are collected in [R019 — The number 34](19-number-34.md). R019 distinguishes independently documented associations from personal interpretation and does not publish the owner's raw observation log or claim a statistical result about the sightings.
