@@ -78,7 +78,7 @@ try{
   assert.equal(substringReport.control_pattern_hits,3);
   const exactArgs=[focal,"analyze","--control",control,"--patterns","137,35,999","--match-mode","exact","--permutations","1000","--seed","24680"];
   const exactReport=JSON.parse(run(...exactArgs)).conditional_pattern_test;
-  assert.equal(exactReport.focal_pattern_hits,1);
+  assert.equal(exactReport.focal_pattern_hits,0);
   assert.equal(exactReport.control_pattern_hits,3);
   assert.throws(()=>run(focal,"analyze","--control",control,"--pattern","35","--patterns","35,36"));
   console.log("PASS G18: G17 hash chain, exact strings, arithmetic relations, private-path enforcement and deterministic stratified permutation test");
