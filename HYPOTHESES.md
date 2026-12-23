@@ -13,7 +13,8 @@ These propositions organize inquiry; they are not validated claims.
 | H07 | Information may be recoverable only through relational or joint structure. | Compare single-channel and joint-channel access under equal observation budgets. |
 | H08 | Discovering reusable mathematical operators can improve discovery on later tasks. | Held-out families, fixed and adaptive libraries, total cost. |
 | H09 | Neural conditions may influence the form of mathematical discovery. | Repeated noninvasive measures and matched tasks; distinguish state from practice effects. |
-| H10 | Mental and physical processes may exhibit relationships not exhausted by current models. | Compare specified coupling, shared drivers, inference and proposed additional channels. |
+| H10 | Mental and physical processes may exhibit relationships not exhausted by current models. | Compare known psychophysiological pathways, shared drivers, inference and separately specified additional-channel models. |
 | H11 | Intelligible mathematical order may admit different ontological or theological interpretations. | Comparative philosophy; distinguish assumptions, implications and empirical predictions if any. |
+| H12 | Under declared conditions, directed mental intention may be associated with a reproducible distributional deviation in an independently generated physical-random process. | G25 randomized intention vs concealed-target controls; calibrated hardware, frozen analysis, and independent replication. |
 
 H10 and H11 include open philosophical possibilities. Do not infer them from H01–H09. Preserve contradictions and null findings.

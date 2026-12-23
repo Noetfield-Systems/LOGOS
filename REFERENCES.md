@@ -79,3 +79,21 @@ These sources contain different kinds of claims and are not interchangeable. Con
 - Open-access experimental study of simply supported plate vibration and Kirchhoff–Love comparison: https://pmc.ncbi.nlm.nih.gov/articles/PMC6812332/.
 
 See [R016](research/16-fractal-resonance-and-vibrational-structure.md) for the cross-domain synthesis and [G21–G23 methods](experiments/README.md) for executable implementations and claim boundaries.
+
+## R017 — Relativistic energy, quantum frequency, observers and mind–body research
+
+- M. Planck (1900), “On the Theory of the Energy Distribution Law of the Normal Spectrum”: https://commons.princeton.edu/josephhenry/wp-content/uploads/sites/71/2021/01/Planck-1900-Distribution-Law.pdf.
+- M. Planck (1901), “On the Law of the Energy Distribution in the Normal Spectrum”: https://quantumid.science/wp-content/uploads/2025/07/Planck-1901-paper.pdf.
+- A. Einstein (1905), “Does the Inertia of a Body Depend upon its Energy-Content?”: https://theory.tifr.res.in/~amol/ed18/lecnotes/E%3Dmc2.html.
+- NIST, exact SI constants and definitions: https://www.nist.gov/si-redefinition/meet-constants and https://www.nist.gov/pml/special-publication-330/sp-330-section-2.
+- Stanford Encyclopedia of Philosophy, [The Equivalence of Mass and Energy](https://plato.stanford.edu/entries/equivME/).
+- OpenStax, [The Compton Effect](https://openstax.org/books/university-physics-volume-3/pages/6-3-the-compton-effect), photon energy and momentum.
+- Stanford Encyclopedia of Philosophy, [Philosophical Issues in Quantum Theory](https://plato.stanford.edu/entries/qt-issues/), measurement problem and interpretations.
+- Max Planck Society Archive (6 January 2025), [Die Person Max Planck und ein zweifelhaftes Zitat](https://www.archiv-berlin.mpg.de/201046/Max-Planck-und-ein-zweifelhaftes-Zitat), source-critical status of the popular “matrix of matter” quotation.
+- Wager & Atlas (2015), “The neuroscience of placebo effects: connecting context, learning and health”: https://www.nature.com/articles/nrn3976.
+- Atlas (2023), “How Instructions, Learning, and Expectations Shape Pain and Neurobiological Responses”: https://doi.org/10.1146/annurev-neuro-101822-122427.
+- Bem & Honorton (1994), Ganzfeld review: https://doi.org/10.1037/0033-2909.115.1.4; Milton & Wiseman (1999), replication review: https://pubmed.ncbi.nlm.nih.gov/10414223/; Tressoldi et al. (2021), later meta-analysis: https://pmc.ncbi.nlm.nih.gov/articles/PMC11134153/. Treat this as a contested literature, not a settled conclusion.
+- Mumford, Rose & Goslin (1995), American Institutes for Research, *An Evaluation of Remote Viewing: Research and Applications*: https://irp.fas.org/program/collect/air1995.pdf.
+- Princeton Engineering Anomalies Research, institutional archive of its experimental research: https://pearlab.icrl.org/experiments.html. Primary source for the laboratory's own claims; independent assessment remains necessary.
+
+See [R017](research/17-quantum-energy-frequency-and-observer.md) for source roles, distinctions and interpretive limits.

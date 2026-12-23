@@ -81,6 +81,11 @@
       "id": "16",
       "title": "Fractal scaling, orbital commensurability and vibrational geometry",
       "file": "research/16-fractal-resonance-and-vibrational-structure.md"
+    },
+    {
+      "id": "17",
+      "title": "Mass, energy, quantum frequency and the observer",
+      "file": "research/17-quantum-energy-frequency-and-observer.md"
     }
   ],
   "publications": [
@@ -262,6 +267,12 @@
       "source": "experiments/G24_number_wave_analysis.py",
       "method": "experiments/G24-method.md",
       "test": "experiments/test_G24_number_wave_analysis.py"
+    },
+    {
+      "id": "G25",
+      "status": "prospective-protocol-not-preregistered-or-executed",
+      "purpose": "Test whether directed intention is associated with a reproducible distributional deviation in an independently generated physical random process; separate physical RNG and automated-dice modules.",
+      "protocol": "experiments/G25-observer-matter-protocol.md"
     }
   ]
 }

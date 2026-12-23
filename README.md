@@ -130,3 +130,9 @@ Preserve surprising observations, alternative explanations and negative results.
 - G24 — [number audit and beat-frequency demo](experiments/G24-method.md).
 
 All outputs are bounded, reproducible experiments. No Founder observation dataset or private log is included in this public repository.
+
+## Quantum foundations, energy and the observer
+
+[R017 — Mass, energy, quantum frequency and the observer](research/17-quantum-energy-frequency-and-observer.md) connects relativistic rest energy, photon energy, characteristic frequency scales, quantum measurement, consciousness research and source-critical history. It separates derivation, physical interpretation, historical record and open hypothesis.
+
+[G25 — Observer–matter interaction protocol](experiments/G25-observer-matter-protocol.md) specifies a prospective, blinded physical-random-process study with separate RNG and automated-dice modules. It is not yet preregistered or executed; no result is claimed.

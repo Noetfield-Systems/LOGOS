@@ -181,3 +181,9 @@ Run:
 
     python experiments/G23_chladni_plate.py --out-dir G23-output
     python -m unittest discover -s experiments -p 'test_G22_G23.py' -v
+
+## G25 — Observer–matter interaction (prospective protocol only)
+
+[Protocol](G25-observer-matter-protocol.md) defines two separately analysed modules: a calibrated physical random-number generator and an automated physical-dice replication. It specifies randomized active/concealed-target conditions, blinding, calibration, raw-data preservation, preregistration, sample-size planning, stopping rules and independent replication.
+
+**Status:** protocol drafted; not preregistered; no device selected or calibrated; no experiment executed; no results. G25 is a research design, not evidence that intention changes random outcomes. Revisit only after device-specific calibration and a frozen power analysis.

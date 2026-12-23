@@ -28,3 +28,11 @@ Report the observed relationship, candidate law, scope, uncertainties and altern
 ## 8. Canonical law recovery
 
 For the restricted class of real quadratic maps f(y)=ay²+by+c with a≠0, the affine change z=ay+b/2 gives z'=z²+C, with C=ac+b/2−b²/4. Thus C classifies these maps up to invertible affine conjugacy. A fitted C is evidence about the fitted model, not an unrestricted identification of the unknown generator. G03 tests this distinction with exact synthetic transitions and alias controls. See [generative equivalence](research/10-generative-equivalence.md).
+
+## 9. Mass, energy and quantum frequency
+
+For an isolated system in its rest frame, rest energy is **E₀ = mc²**. The general relativistic energy–momentum relation is **E² = (pc)² + (mc²)²**. For one photon, **Eγ = hν** and **Eγ = pγc**, with zero invariant rest mass.
+
+Equating photon energy to the rest energy of a massive system gives **hν = mc²** and therefore **mₑq = hν/c²**. This is an energy-equivalent mass, not the photon's invariant rest mass. For two equal-energy photons travelling in opposite directions, total momentum is zero and the composite system has invariant mass **M = 2Eγ/c²**.
+
+The Planck constant **h** has units of action. Its nonzero value sets a quantum scale; it does not, by itself, prove a pixelated spacetime, a minimum length or a literal vibrational ontology of matter. A numerical string is not a frequency without a specified periodic physical signal and time unit. See [R017](research/17-quantum-energy-frequency-and-observer.md) for derivation, historical provenance and interpretation boundaries.
