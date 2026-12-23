@@ -29,19 +29,28 @@ try {
     source_type: "clock",
     capture_method: "direct"
   };
+  const third = {
+    observed_at: "2026-12-14T11:12:00-08:00",
+    value: "AMBER",
+    source_type: "traffic_signal",
+    capture_method: "direct",
+    related_tags: ["G31:test", "signal:anon-01"]
+  };
 
   run("add", JSON.stringify(first));
   run("add", JSON.stringify(second));
+  run("add", JSON.stringify(third));
 
   const verification = JSON.parse(run("verify"));
   assert.equal(verification.valid, true);
-  assert.equal(verification.records, 2);
+  assert.equal(verification.records, 3);
 
   const stats = JSON.parse(run("stats"));
-  assert.equal(stats.records, 2);
+  assert.equal(stats.records, 3);
   assert.equal(stats.exact_values.find((x) => x.value === "00369").count, 1);
   assert.equal(stats.exact_values.find((x) => x.value === "11:11").count, 1);
   assert.equal(stats.source_types.find((x) => x.value === "vehicle_plate").count, 1);
+  assert.equal(stats.source_types.find((x) => x.value === "traffic_signal").count, 1);
   assert.equal(stats.literal_digit_presence["3"], 1);
   assert.equal(stats.literal_digit_presence["6"], 1);
   assert.equal(stats.literal_digit_presence["9"], 1);
