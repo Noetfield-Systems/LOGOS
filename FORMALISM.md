@@ -51,3 +51,22 @@ Similarity is not sufficient to identify the generator. Compare direct transmiss
 
 The earlier symbol \(\nu_i\), described as a consciousness frequency, is not an operational variable until its signal, unit, instrument, construct validity and unique prediction are declared. Use measurable state \(S_i\) in the base model; do not substitute an arbitrary biological or acoustic frequency for consciousness. See [R020 — Common Reference Theory](research/20-common-reference-theory.md) and its prospective [G28–G30 protocols](experiments/README.md).
 
+## 11. Copying, independent convergence and common reference
+
+The compact conceptual form supplied for Common Reference Theory is:
+
+[
+O_i=f_i(R,C_i,
+u_i).
+]
+
+For measurement and testing, use the expanded model in §10, where measurable state (S_i), history (H_i), known exposure (E_i), system parameters (	heta_i) and residual variation are explicit. The term (
+u_i), described as a consciousness frequency, is not operational until a signal, unit, instrument, construct-validity argument and unique prediction are supplied.
+
+Keep three causal/descriptive claims separate:
+
+- Copying: there is a direct or indirect information-transmission path from one system's output to another.
+- Independent convergence: systems reach similar outputs without direct copying, while still potentially sharing constraints, data, trends or common inputs.
+- Common-reference discovery: a predeclared shared structure predicts those outputs better than copying, shared exposure, common causes, constraint-only models and chance on held-out cases.
+
+A resemblance is not yet an equivalence proof, and independent convergence is not yet evidence of a universal field. See R020 for the full hypothesis family and G28–G30 for prospective discriminating protocols.
