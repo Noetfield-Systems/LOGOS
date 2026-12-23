@@ -218,3 +218,15 @@ G26 is a text-generation correspondence study and must not be described as a phy
 
 **Status:** protocol draft only; not preregistered or executed; no Founder observations imported; no results. Raw records and media remain outside the Git checkout. Never collect while driving or publish exact routes, intersections, identifiers or third-party data.
 
+## G32 — Predeclared number-family frequency and context analysis
+
+[R025 — numerical family dossier](../research/25-number-families-35-36-136-137-999.md) maps the mathematics and documented public uses of the requested values. [G32 protocol](G32-predeclared-number-family-frequency-protocol.md) fixes the 17-token set and defines two separate outcomes: exact whole-field match (primary) and literal-substring match (secondary). It requires recording all eligible numeric encounters, including non-target strings, and matched focal/control observation windows.
+
+G18 supports the predeclared family with:
+- `--patterns` for comma-separated literal targets;
+- `--match-mode exact` to compare the entire original value;
+- `--match-mode substring` for a separate embedded-string analysis;
+- per-target hit counts plus a family-level, source/capture-stratified permutation comparison.
+
+**Status:** G32 is prospective only; not preregistered, no matched windows or Founder records imported, no analysis run and no results. This is not a claim that the listed values already occur more often than comparable numbers.
+
