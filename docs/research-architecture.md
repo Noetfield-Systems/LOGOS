@@ -18,3 +18,7 @@ R018/R019 consolidate the numerical-family, source-history, physical-resonance, 
 
 R021 expands the source-backed numerical atlas; R022 separates numerical, signal-state and first-person phenomenological records; R023 maps algorithmic inference and feedback; R024 compares Daoist and Stoic research-practice analogies. G31 extends the existing G17/G18 local-only observation path with a traffic_signal source type and a seven-day feasibility protocol. No second recorder, registry or observation database is introduced. Private Founder records remain outside the public checkout.
 
+## R025 / G32 — Numerical family analysis
+
+R025 extends the number atlas and preserves exact arithmetic, scientific identifiers, jurisdiction-specific service codes and unresolved number assignments as separate provenance classes. G32 uses the existing G17/G18 local-only path. G18 accepts multiple predeclared literal targets and distinguishes exact whole-field matching from substring matching. No second recorder or public store is introduced; G32 is prospective and no Founder observations are imported.
+
