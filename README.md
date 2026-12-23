@@ -147,3 +147,12 @@ All outputs are bounded, reproducible experiments. No Founder observation datase
 ## Common Reference Theory
 
 [R020 — Common Reference Theory](research/20-common-reference-theory.md) asks when independent systems converge because of shared structures, needs, common causes or constraints. It connects mathematical invariants, convergent evolution, commercial discovery, observer-state research, synchronicity and algorithmic feedback without assuming a single universal information field. [G28](experiments/G28-independent-convergence-protocol.md), [G29](experiments/G29-relational-correspondence-protocol.md) and [G30](experiments/G30-algorithmic-feedback-protocol.md) are prospective protocols only. The private G17/G18 observation path remains the sole canonical home for owner-held raw numerical records.
+
+## Extended observation and philosophy research
+
+- [R021 — Extended numerical atlas](research/21-extended-numerical-atlas.md) expands the numerical dossiers across 11, 34–38, superheavy elements 110–119, 137, 313–316, 436, 613/614/619, 114 and 3.14/314.
+- [R022 — Lived pattern observations](research/22-lived-pattern-and-signal-observations.md) documents numerical and traffic-signal observations as separate first-person and engineering data classes.
+- [R023 — Algorithmic reflection and observer loops](research/23-algorithmic-reflection-and-observer-loops.md) connects AI-output observations to inference, shared inputs and recommendation feedback.
+- [R024 — Daoist and Stoic observer practice](research/24-daoist-stoic-observer-practice.md) maps wu-wei, Stoic assent and the knowledge-ladder / Snakes-and-Ladders metaphors.
+- [G31 — Seven-day numerical and traffic-signal pilot](experiments/G31-seven-day-pattern-and-signal-observation-protocol.md) extends the existing private G17/G18 path. It is prospective only; no Founder observations have been imported.
+
