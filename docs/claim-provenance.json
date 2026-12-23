@@ -46,6 +46,46 @@
       "status": "proposed integrative framework and prospective hypothesis family; not an established universal theory or empirical finding",
       "source": "research/20-common-reference-theory.md",
       "development": "HYPOTHESES.md (H15-H17); experiments/G28-independent-convergence-protocol.md; experiments/G29-relational-correspondence-protocol.md; experiments/G30-algorithmic-feedback-protocol.md"
+    },
+    {
+      "id": "R021-01",
+      "name": "Extended source-backed numerical atlas",
+      "origin": "Founder-supplied numerical list; AI-assisted source audit and arithmetic formalization",
+      "status": "source-backed dossier; no causal interpretation of private sightings claimed",
+      "source": "research/21-extended-numerical-atlas.md",
+      "development": "research/19-number-34.md; REFERENCES.md"
+    },
+    {
+      "id": "R022-01",
+      "name": "Lived numerical and synchronized traffic-signal observations research framing",
+      "origin": "Founder-supplied first-person research questions; AI-assisted method synthesis",
+      "status": "public observation framework; raw observation data and private subjective notes not published; no statistical result claimed",
+      "source": "research/22-lived-pattern-and-signal-observations.md",
+      "development": "experiments/G31-seven-day-pattern-and-signal-observation-protocol.md; observatory/numerical-observations.mjs"
+    },
+    {
+      "id": "R023-01",
+      "name": "Algorithmic reflection and observer-loop research note",
+      "origin": "Founder-supplied AI and algorithm correspondence questions; AI-assisted synthesis",
+      "status": "conceptual research map connected to prospective G26/G30; not a finding of thought-reading or nonlocal transmission",
+      "source": "research/23-algorithmic-reflection-and-observer-loops.md",
+      "development": "experiments/G26-ai-target-correspondence-protocol.md; experiments/G30-algorithmic-feedback-protocol.md"
+    },
+    {
+      "id": "R024-01",
+      "name": "Daoist and Stoic observer-practice comparison",
+      "origin": "Founder-supplied philosophical comparison and meme metaphor; AI-assisted source-backed synthesis",
+      "status": "comparative philosophical note; not a psychological profile or identity claim",
+      "source": "research/24-daoist-stoic-observer-practice.md",
+      "development": "REFERENCES.md"
+    },
+    {
+      "id": "G31-01",
+      "name": "Seven-day numerical and traffic-signal observation feasibility protocol",
+      "origin": "Founder-directed research design; AI-assisted implementation and testing",
+      "status": "prospective protocol only; not preregistered or executed; no Founder observations imported",
+      "source": "experiments/G31-seven-day-pattern-and-signal-observation-protocol.md",
+      "development": "observatory/numerical-observations.mjs; observatory/numerical-observations.test.mjs"
     }
   ]
 }
