@@ -31,11 +31,8 @@ For the restricted class of real quadratic maps f(y)=ay²+by+c with a≠0, the a
 
 ## 9. Mass, energy and quantum frequency
 
-For an isolated system in its rest frame, rest energy is (E_0=mc^2). The general relativistic energy–momentum relation is (E^2=(pc)^2+(mc^2)^2). For one photon, (E_gamma=h
-u) and (E_gamma=p_gamma c), with zero invariant rest mass.
+For an isolated system in its rest frame, rest energy is **E₀ = mc²**. The general relativistic energy–momentum relation is **E² = (pc)² + (mc²)²**. For one photon, **Eγ = hν** and **Eγ = pγc**, with zero invariant rest mass.
 
-Equating photon energy to the rest energy of a massive system gives (h
-u=mc^2) and therefore (m_{eq}=h
-u/c^2). This is an energy-equivalent mass, not the photon's invariant rest mass. For two equal-energy photons travelling in opposite directions, total momentum is zero and the composite system has invariant mass (M=2E_gamma/c^2).
+Equating photon energy to the rest energy of a massive system gives **hν = mc²** and therefore **mₑq = hν/c²**. This is an energy-equivalent mass, not the photon's invariant rest mass. For two equal-energy photons travelling in opposite directions, total momentum is zero and the composite system has invariant mass **M = 2Eγ/c²**.
 
-The Planck constant (h) has units of action. Its nonzero value sets a quantum scale; it does not, by itself, prove a pixelated spacetime, a minimum length or a literal vibrational ontology of matter. A numerical string is not a frequency without a specified periodic physical signal and time unit. See [R017](research/17-quantum-energy-frequency-and-observer.md) for derivation, historical provenance and interpretation boundaries.
+The Planck constant **h** has units of action. Its nonzero value sets a quantum scale; it does not, by itself, prove a pixelated spacetime, a minimum length or a literal vibrational ontology of matter. A numerical string is not a frequency without a specified periodic physical signal and time unit. See [R017](research/17-quantum-energy-frequency-and-observer.md) for derivation, historical provenance and interpretation boundaries.
