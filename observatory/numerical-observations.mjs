@@ -16,7 +16,7 @@ if (resolvedPath === checkout || resolvedPath.startsWith(checkout + "/")) {
 
 const SOURCE_TYPES = new Set([
   "clock", "vehicle_plate", "building_number", "phone_number", "receipt",
-  "address", "route_identifier", "document", "screen", "other"
+  "address", "route_identifier", "document", "screen", "traffic_signal", "other"
 ]);
 const CAPTURE_METHODS = new Set([
   "direct", "photograph", "video_frame", "transcription", "imported"
