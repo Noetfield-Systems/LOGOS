@@ -68,7 +68,15 @@ Start with descriptive chronology and data completeness. Then compare event rate
 
 A stronger common-reference account would need to predict new, prospectively recorded correspondences that exceed ordinary shared exposure, known common causes and the agreed baseline. A case study alone cannot establish a universal mechanism.
 
-## 8. Execution record
+
+
+## 9. Founder-originated candidate case and consent boundary
+
+The prior LOGOS conversation references a Founder-originated relational case associated with the number family 777/663. This is recorded here only as a possible owner-held case application, not as a public dataset or verified causal finding. No phone digits, partner identity, messages, locations, income figures, private records or inferred mental states are included in the repository.
+
+The Founder may use the existing private G17/G18 storage to preserve their own contemporaneous observations. The other person's experience, knowledge, intention or state must not be inferred from the Founder's records. Any collection from the other person or comparative relationship participants requires their independent informed consent and a suitable protocol. A retrospective temporal association, including an income change, is not proof of a causal relationship.
+
+## 10. Execution record
 
 - Protocol status: draft only.
 - Preregistration: none.
