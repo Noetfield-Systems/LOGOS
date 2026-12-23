@@ -143,3 +143,7 @@ All outputs are bounded, reproducible experiments. No Founder observation datase
 - [R019 — The number 34](research/19-number-34.md) studies 34 and the 34–38 family across exact arithmetic, Fibonacci phyllotaxis, selenium, spectroscopy and historical number records.
 - [G26 — AI-output target correspondence](experiments/G26-ai-target-correspondence-protocol.md) and [G27 — State–context N-of-1 study](experiments/G27-state-context-n-of-1-protocol.md) add prospective protocols. Both remain unexecuted; no result is claimed.
 - Founder-originated observations and relationship-context notes remain in private owner-held records. No personal observation log or third-party identifier is included in the public corpus.
+
+## Common Reference Theory
+
+[R020 — Common Reference Theory](research/20-common-reference-theory.md) asks when independent systems converge because of shared structures, needs, common causes or constraints. It connects mathematical invariants, convergent evolution, commercial discovery, observer-state research, synchronicity and algorithmic feedback without assuming a single universal information field. [G28](experiments/G28-independent-convergence-protocol.md), [G29](experiments/G29-relational-correspondence-protocol.md) and [G30](experiments/G30-algorithmic-feedback-protocol.md) are prospective protocols only. The private G17/G18 observation path remains the sole canonical home for owner-held raw numerical records.
