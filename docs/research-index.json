@@ -96,6 +96,11 @@
       "id": "19",
       "title": "The number 34 across mathematics, biology, chemistry, spectroscopy and historical symbolism",
       "file": "research/19-number-34.md"
+    },
+    {
+      "id": "20",
+      "title": "Common Reference Theory: shared structures, independent convergence and multiple manifestations",
+      "file": "research/20-common-reference-theory.md"
     }
   ],
   "publications": [
@@ -295,6 +300,24 @@
       "status": "prospective-n-of-1-protocol-not-preregistered-or-executed",
       "purpose": "Randomized within-person state/context crossover with matched attention practice and neutral control; separate subjective, behavioural and external-event measures.",
       "protocol": "experiments/G27-state-context-n-of-1-protocol.md"
+    },
+    {
+      "id": "G28",
+      "status": "prospective-protocol-not-preregistered-or-executed",
+      "purpose": "Independent convergence under shared and varied constraints; blinded structural coding, comparison baselines and held-out prediction.",
+      "protocol": "experiments/G28-independent-convergence-protocol.md"
+    },
+    {
+      "id": "G29",
+      "status": "prospective-private-case-study-protocol-not-preregistered-or-executed",
+      "purpose": "Privacy-first prospective relational-correspondence study with matched windows, explicit denominators and consent requirements.",
+      "protocol": "experiments/G29-relational-correspondence-protocol.md"
+    },
+    {
+      "id": "G30",
+      "status": "prospective-protocol-not-preregistered-or-executed",
+      "purpose": "Controlled audit of recommendation-system reflection, shared exposure and feedback loops; no platform or results selected.",
+      "protocol": "experiments/G30-algorithmic-feedback-protocol.md"
     }
   ]
 }

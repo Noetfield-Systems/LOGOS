@@ -38,6 +38,14 @@
       "status": "research map and protocol integration, not an empirical finding",
       "source": "research/18-integrated-synthesis-numerical-observer-and-lived-experience.md",
       "development": "experiments/G25-observer-matter-protocol.md; experiments/G26-ai-target-correspondence-protocol.md; experiments/G27-state-context-n-of-1-protocol.md"
+    },
+    {
+      "id": "CRT-01",
+      "name": "Common Reference Theory: shared structures, independent convergence and multiple manifestations",
+      "origin": "Founder- and advisor-supplied concepts; AI-assisted synthesis and formalization",
+      "status": "proposed integrative framework and prospective hypothesis family; not an established universal theory or empirical finding",
+      "source": "research/20-common-reference-theory.md",
+      "development": "HYPOTHESES.md (H15-H17); experiments/G28-independent-convergence-protocol.md; experiments/G29-relational-correspondence-protocol.md; experiments/G30-algorithmic-feedback-protocol.md"
     }
   ]
 }

@@ -119,3 +119,17 @@ See [R017](research/17-quantum-energy-frequency-and-observer.md) for source role
 - HeartMath Institute, [Energetic communication research overview](https://www.heartmath.org/research/science-of-the-heart/energetic-communication/), an institutional source describing its own exploratory findings; independent replication and alternative explanations remain relevant.
 
 See [R018](research/18-integrated-synthesis-numerical-observer-and-lived-experience.md) for the integrated research map and [R019](research/19-number-34.md) for the number-specific source audit.
+
+## R020 — Common Reference Theory, common causes, structural realism and convergence
+
+- Stanford Encyclopedia of Philosophy, [Structural Realism](https://plato.stanford.edu/entries/structural-realism/): philosophical positions concerning the epistemic or ontological priority of relations and structures, with major distinctions and objections.
+- Stanford Encyclopedia of Philosophy, [Probabilistic Causation](https://plato.stanford.edu/entries/causation-probabilistic/): Reichenbach's Common Cause Principle and the screening-off account of correlations.
+- Stanford Encyclopedia of Philosophy, [Reichenbach's Common Cause Principle](https://plato.stanford.edu/archives/fall2025/entries/physics-Rpcc/): background, significance and controversies concerning common-cause explanations.
+- Losos, J. B. (2011), [Convergence, Adaptation, and Constraint](https://doi.org/10.1111/j.1558-5646.2011.01289.x), *Evolution* 65(7), 1827–1840.
+- Rosenblum, E. B., Parent, C. E. & Brandt, E. E. (2014), [The Molecular Basis of Phenotypic Convergence](https://doi.org/10.1146/annurev-ecolsys-120213-091851), *Annual Review of Ecology, Evolution, and Systematics* 45, 203–226.
+- Stayton, C. T. (2015), [What does convergent evolution mean? The interpretation of convergence and its implications in the search for limits to evolution](https://pmc.ncbi.nlm.nih.gov/articles/PMC4633856/), *Interface Focus* 5:20150039. Especially relevant to the distinction between observed convergence and inference about its mechanism.
+- Pezzulo, G. et al. (2024), [Neural representation in active inference](https://doi.org/10.1111/nyas.15118), *Annals of the New York Academy of Sciences* 1534, 45–68.
+- Jung, C. G. (1952/1960), [Synchronicity: An Acausal Connecting Principle](https://doi.org/10.2307/j.ctt7s94k), in *The Structure and Dynamics of the Psyche*, Collected Works 8.
+- Sheldrake, R. (1992), [An Experimental Test of the Hypothesis of Formative Causation](https://www.sheldrake.org/research/morphic-resonance/an-experimental-test-of-the-hypothesis-of-formative-causation), *Rivista di Biologia* 85/86, 431–443. Proponent's primary report; not an independent replication or consensus assessment.
+
+See [R020](research/20-common-reference-theory.md) and [G28–G30](experiments/README.md) for the working synthesis and prospective protocols.

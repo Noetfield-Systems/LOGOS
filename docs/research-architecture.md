@@ -9,3 +9,7 @@ Next independent tasks: unlabeled real cross-domain signals, unknown nonlinear m
 ## Integrated numerical and observer research
 
 R018/R019 consolidate the numerical-family, source-history, physical-resonance, consciousness and lived-experience streams without combining their evidence classes. G25 is a physical RNG/dice protocol; G26 is an AI-output correspondence protocol; G27 is a within-person randomized state/context protocol. They are distinct studies with separate outcome definitions. None is executed by virtue of being documented. Private Founder observations remain in the existing G17/G18 local-only data path.
+
+## Common Reference Theory
+
+[R020](../research/20-common-reference-theory.md) is an integrative theory layer over the current corpus, not a duplicate registry, observation engine or execution system. It distinguishes domain-level reference structures, common causes, environmental constraints, shared information exposure and the stronger speculative field-like hypothesis. G28–G30 are prospective protocols; G27 remains the state/context study and G26 remains the AI-output target test. All owner-originated private observations stay in G17/G18 local-only storage.

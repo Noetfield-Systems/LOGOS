@@ -36,3 +36,18 @@ For an isolated system in its rest frame, rest energy is **E₀ = mc²**. The ge
 Equating photon energy to the rest energy of a massive system gives **hν = mc²** and therefore **mₑq = hν/c²**. This is an energy-equivalent mass, not the photon's invariant rest mass. For two equal-energy photons travelling in opposite directions, total momentum is zero and the composite system has invariant mass **M = 2Eγ/c²**.
 
 The Planck constant **h** has units of action. Its nonzero value sets a quantum scale; it does not, by itself, prove a pixelated spacetime, a minimum length or a literal vibrational ontology of matter. A numerical string is not a frequency without a specified periodic physical signal and time unit. See [R017](research/17-quantum-energy-frequency-and-observer.md) for derivation, historical provenance and interpretation boundaries.
+
+## 10. Common reference and independent convergence
+
+For system or observer \(i\), a candidate shared-structure model is:
+
+\[
+O_i=f_i(R_d,C_i,S_i,H_i,E_i;\theta_i)+\varepsilon_i.
+\]
+
+Here \(R_d\) is an independently specified domain-level reference; \(C_i\) are boundary conditions and constraints; \(S_i\) is measurable system/observer state; \(H_i\) is history and learning; \(E_i\) is known external exposure or information input; \(\theta_i\) are system-specific parameters; and \(\varepsilon_i\) is residual variation. Compare outputs only after mapping them to a predeclared structural representation \(z_i=\phi_i(O_i)\) and similarity metric \(D(z_A,z_B)\).
+
+Similarity is not sufficient to identify the generator. Compare direct transmission, common exposure, common causes, shared constraints, independent baselines and any stronger candidate informational reference. A shared reference must be specified before confirmatory data and improve held-out predictions beyond measured inputs. A higher-order reference \(R^*\) is a further hypothesis, not a default assumption.
+
+The earlier symbol \(\nu_i\), described as a consciousness frequency, is not an operational variable until its signal, unit, instrument, construct validity and unique prediction are declared. Use measurable state \(S_i\) in the base model; do not substitute an arbitrary biological or acoustic frequency for consciousness. See [R020 — Common Reference Theory](research/20-common-reference-theory.md) and its prospective [G28–G30 protocols](experiments/README.md).
+
