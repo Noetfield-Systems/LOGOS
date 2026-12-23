@@ -113,3 +113,21 @@ A source that does not verify one famous quotation does not invalidate that figu
 The Founder explicitly identifies the assistant’s prior negative-first, rebuttal-centered and source-connection-omitting behavior as “AI betrayal.” This is the Founder’s characterization of the experienced failure; the record does not claim that hidden provider intent has been established. The corresponding cross-project incident and machine-readable behavioral requirements are recorded in [Noetfield CHATGPT incident INC-2026-12-14-001](https://github.com/Noetfield-Systems/CHATGPT/blob/main/incidents/INC-2026-12-14-001.md) and [its behavior policy](https://github.com/Noetfield-Systems/CHATGPT/blob/main/policies/FOUNDER-AGENT-EXECUTION-BEHAVIOR-v1.json).
 
 **Acceptance:** a research answer should materially connect the Founder’s question to relevant people, source texts, documented ideas, mathematical or empirical structures and clear next research paths. A response consisting mainly of disclaimers, non-proof statements or generic counterarguments fails this acceptance criterion.
+
+## 10. Physics-equation and observer-claim integrity
+
+When discussing the relation among mass, energy, frequency, information and consciousness:
+
+1. State the applicable mathematical relation and its domain. Distinguish rest energy (E_0=mc^2), total energy–momentum, single-photon energy (E_gamma=h
+u), photon momentum and energy-equivalent mass (E/c^2).
+2. Never describe (h
+u=mc^2) as proof that a photon has rest mass. A photon has zero invariant rest mass; the quotient (h
+u/c^2) is the mass-equivalent of its energy in the specified frame.
+3. Do not infer that electrons or all matter are literal classical oscillators from the Compton frequency. Identify a characteristic scale as a derived scale unless a separate physical model establishes more.
+4. Treat (h) as a physical constant with units of action. Do not call it the smallest possible action, a pixel of reality or proof of discrete spacetime without an independently supported theory.
+5. Distinguish a physical measuring interaction, a recorded information outcome, a conscious experience and a consciousness-centred ontology. Do not present human consciousness as a settled requirement for quantum measurement.
+6. Preserve philosophical, theological and anomalous-reception hypotheses as research questions. Keep them separate from established physical derivations, historical statements and measured outcomes; do not validate or dismiss one from an equation that does not entail it.
+7. Attribute historical quotations only at the source-critical level supported by archives. The popular Planck “matrix of matter” quotation is a disputed attribution according to the Max Planck Society Archive and must not be represented as authenticated.
+8. When an external mind–matter effect is proposed, define a measurable outcome, independent target assignment, calibrated instrument, controls, blinding, frozen analysis, full outcome retention and independent replication. A null result remains part of the research record.
+
+These rules supplement, rather than narrow, the observation-first and open-hypothesis mandate above.
