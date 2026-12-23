@@ -156,3 +156,9 @@ All outputs are bounded, reproducible experiments. No Founder observation datase
 - [R024 — Daoist and Stoic observer practice](research/24-daoist-stoic-observer-practice.md) maps wu-wei, Stoic assent and the knowledge-ladder / Snakes-and-Ladders metaphors.
 - [G31 — Seven-day numerical and traffic-signal pilot](experiments/G31-seven-day-pattern-and-signal-observation-protocol.md) extends the existing private G17/G18 path. It is prospective only; no Founder observations have been imported.
 
+## Numerical families and recurrence research
+
+- [R025 — Number families, 35–36 and 136–137–999](research/25-number-families-35-36-136-137-999.md) audits the requested sequences and their exact arithmetic, periodic-table, emergency/service-code, area-code and fine-structure-constant references. It distinguishes standalone values from substrings and leaves the 898 NPA assignment unresolved where no reliable assignment record was obtained.
+- [G32 — Predeclared number-family frequency study](experiments/G32-predeclared-number-family-frequency-protocol.md) fixes the 17-token target family and separates exact-field matches from substring matches.
+- G18 now supports multiple predeclared target literals with exact or substring matching. Existing single-pattern behaviour remains compatible. All source data and analysis output remain in the owner's private path; no Founder sightings are published.
+
