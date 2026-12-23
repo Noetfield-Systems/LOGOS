@@ -6,3 +6,6 @@ The executable path is observation → candidate invariant/law → fitted model 
 
 Next independent tasks: unlabeled real cross-domain signals, unknown nonlinear maps, MDL including calibration and search costs, prospective opportunity histories, surrogate controls, and algorithm invention. Do not claim that these have been completed.
 
+## Integrated numerical and observer research
+
+R018/R019 consolidate the numerical-family, source-history, physical-resonance, consciousness and lived-experience streams without combining their evidence classes. G25 is a physical RNG/dice protocol; G26 is an AI-output correspondence protocol; G27 is a within-person randomized state/context protocol. They are distinct studies with separate outcome definitions. None is executed by virtue of being documented. Private Founder observations remain in the existing G17/G18 local-only data path.

@@ -86,6 +86,16 @@
       "id": "17",
       "title": "Mass, energy, quantum frequency and the observer",
       "file": "research/17-quantum-energy-frequency-and-observer.md"
+    },
+    {
+      "id": "18",
+      "title": "Integrated synthesis: numerical recurrence, resonance, observer and lived experience",
+      "file": "research/18-integrated-synthesis-numerical-observer-and-lived-experience.md"
+    },
+    {
+      "id": "19",
+      "title": "The number 34 across mathematics, biology, chemistry, spectroscopy and historical symbolism",
+      "file": "research/19-number-34.md"
     }
   ],
   "publications": [
@@ -273,6 +283,18 @@
       "status": "prospective-protocol-not-preregistered-or-executed",
       "purpose": "Test whether directed intention is associated with a reproducible distributional deviation in an independently generated physical random process; separate physical RNG and automated-dice modules.",
       "protocol": "experiments/G25-observer-matter-protocol.md"
+    },
+    {
+      "id": "G26",
+      "status": "prospective-protocol-not-preregistered-or-executed",
+      "purpose": "Blinded stateless AI-output target-correspondence study with balanced numerical targets and randomized intention versus neutral-control trials.",
+      "protocol": "experiments/G26-ai-target-correspondence-protocol.md"
+    },
+    {
+      "id": "G27",
+      "status": "prospective-n-of-1-protocol-not-preregistered-or-executed",
+      "purpose": "Randomized within-person state/context crossover with matched attention practice and neutral control; separate subjective, behavioural and external-event measures.",
+      "protocol": "experiments/G27-state-context-n-of-1-protocol.md"
     }
   ]
 }

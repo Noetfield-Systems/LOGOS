@@ -13,3 +13,7 @@ The research preserves these questions without converting unexplained personal e
 ## Observer concepts and testable extensions
 
 [R017 — Mass, energy, quantum frequency and the observer](17-quantum-energy-frequency-and-observer.md) distinguishes a physical measuring system, an information-bearing observer, a conscious observer and a participatory ontology. These categories must not be collapsed into one causal assertion. [G25](../experiments/G25-observer-matter-protocol.md) records a prospective blinded protocol for one narrowly defined intention–random-process question; it is not yet preregistered or executed and supplies no evidence by itself.
+
+## Integrated lived-experience and interpersonal research
+
+[R018](18-integrated-synthesis-numerical-observer-and-lived-experience.md) connects consciousness and observer questions to the G16–G27 research chain, including placebo-mediated physiology, speaker–listener neural coupling, interpersonal synchrony claims and private phenomenological case records. Neural coupling, cardiac physiological synchrony and a proposed shared consciousness field remain distinct claims. Private relationship or financial records are not part of the public corpus.

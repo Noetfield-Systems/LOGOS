@@ -187,3 +187,17 @@ Run:
 [Protocol](G25-observer-matter-protocol.md) defines two separately analysed modules: a calibrated physical random-number generator and an automated physical-dice replication. It specifies randomized active/concealed-target conditions, blinding, calibration, raw-data preservation, preregistration, sample-size planning, stopping rules and independent replication.
 
 **Status:** protocol drafted; not preregistered; no device selected or calibrated; no experiment executed; no results. G25 is a research design, not evidence that intention changes random outcomes. Revisit only after device-specific calibration and a frozen power analysis.
+
+## G26 — AI-output target correspondence (prospective)
+
+[Protocol](G26-ai-target-correspondence-protocol.md) tests whether a privately assigned, balanced numerical target appears as an exact standalone token in stateless AI responses more often during intention than concealed-target neutral-control trials. It specifies frozen model/prompt settings, randomization, leakage controls, blind scoring and independent replication.
+
+**Status:** not preregistered, no model snapshot or prompt frozen, no requests collected, no results.
+
+## G27 — State–context N-of-1 randomized crossover (prospective)
+
+[Protocol](G27-state-context-n-of-1-protocol.md) proposes a randomized active-practice versus neutral-control schedule, with one predeclared primary state or task endpoint and optional, separately analysed contextual observations. It requires equal exposure, all-event logging, time/order controls and private handling of owner-held data.
+
+**Status:** not preregistered, active/control scripts and primary endpoint not frozen, no sessions completed, no results.
+
+G26 is a text-generation correspondence study and must not be described as a physical quantum RNG test. G27 is a within-person behavioural/state study and must not be described as proof that an undefined mental frequency rearranges external events.

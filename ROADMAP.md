@@ -59,3 +59,13 @@ Next empirical steps: acquire and checksum a suitable high-resolution river imag
 - R017 explicitly corrects three recurrent category errors: energy-equivalent mass is not photon rest mass; **h** is not evidence by itself for pixelated spacetime; and an energy-frequency equivalence does not prove that matter is literally a classical vibration or that intention changes external matter.
 - G25 is added as a prospective protocol with separate physical-RNG and automated-dice modules. Next work: select and calibrate the instrument, declare a meaningful effect size, complete power analysis, freeze the protocol and analysis plan, preregister, execute without outcome feedback, and obtain independent replication.
 - G25 has not been preregistered or executed. No device, dataset, p-value or positive/negative result is claimed. Preserve all null and failed runs.
+
+## R018 / R019 and G26 / G27 — Integrated synthesis and numerical family 34 (22 December 2026)
+
+- R018 integrates the existing G16–G25 corpus, numerical recurrence, historical lineages, resonance, quantum measurement, placebo research, interpersonal neural coupling, AI output and private lived-experience streams. It preserves observation, mathematics, historical evidence, interpretation and mechanism as distinct layers.
+- R019 provides a source-backed dossier on 34 and 34–38: exact arithmetic, Fibonacci position, `34/21` approximation to `phi`, selenium atomic number and photoconductivity, sunflower phyllotaxis, spectral associations and historical numerical counts.
+- R019 corrects key factual confusions: selenium is classified as a nonmetal; 436 Hz and 436 nm are different physical quantities; the prominent ~436 nm NIST line is Hg I, while a prominent Ca I line is ~422.673 nm; the oxygen triplet is near 777 nm; Badr reports vary across historical sources and Gideon's 300 men is a separate account.
+- G26 adds a blinded, stateless AI-output target-correspondence protocol with balanced targets, active/control trials and frozen exact-token scoring.
+- G27 adds a randomized within-person state/context crossover protocol with matched exposure, predeclared outcomes and separate subjective, behavioural and external-event records.
+- G26/G27 are protocol-only: not preregistered, not executed, no devices/models locked, and no results claimed. G25 remains the separate physical RNG / automated-dice study.
+- The personal relationship case narrative, exact phone identifiers, private financial records and raw observation logs are not published. They may be studied only in owner-held private records under the existing G17/G18 privacy rules.
