@@ -173,3 +173,28 @@ See [R021](research/21-extended-numerical-atlas.md) for arithmetic calculations,
 
 See [R024](research/24-daoist-stoic-observer-practice.md) for the comparative methodological reading and the limits of the metaphors.
 
+## R025 — Numerical families, services, scientific constants and area codes
+
+- NIST, [Atomic Spectra Database — atomic-number sequence](https://physics.nist.gov/PhysRefData/Handbook/atomic_number.htm): confirms bromine (35), krypton (36), roentgenium (111), copernicium (112), nihonium (113), livermorium (116) and oganesson (118).
+- American Chemical Society, [Periodic Table](https://www.acs.org/explore/periodictable.html): element names, symbols and classifications, including the 34–38 sequence and superheavy elements through 118.
+- NIST CODATA 2022, [Inverse fine-structure constant](https://physics.nist.gov/cgi-bin/cuu/Value?alphinv%7Csearch_for=atomnuc): recommended value 137.035999177(21).
+- NIST, [The fine-structure constant](https://pml.nist.gov/cuu/Constants/alpha.html): dimensionless electromagnetic coupling constant and its relation to approximately 1/137.
+- University of Münster, [Fun facts for number lovers](https://www.uni-muenster.de/Physik.TP/~munsteg/number-lovers.html): historical account of Eddington's 136/137 proposals and Pauli's interest; not a scientific derivation of the constant.
+- CRTC, [Telecom Notice of Consultation 2021-191](https://crtc.gc.ca/eng/archive/2021/2021-191.htm): Canadian N11 codes, including 311 municipal non-emergency services, 611 telecommunications repair and 911 emergency; 111 is not a Canadian N11 code.
+- CRTC, [Telecom Decision 2025-224](https://crtc.gc.ca/eng/archive/2025/2025-224.htm): current Canadian short-code availability and regional N11 service context.
+- NANPA, [Abbreviated Codes](https://www.nanpa.com/numbering/abbreviated-codes): North American N11 services and traditional usage.
+- European Commission, [112 — EU emergency phone number](https://digital-strategy.ec.europa.eu/en/policies/112): EU-wide emergency code.
+- New Zealand Police, [111 Emergency Services](https://www.police.govt.nz/call-111): New Zealand's emergency 111.
+- NHS England, [NHS 111](https://www.england.nhs.uk/urgent-emergency-care/nhs-111/): separate urgent health advice service.
+- International Telecommunication Union, [ITU-T E.129 Important Numbers](https://www.itu.int/net/itu-t/inrdb/e129_important_numbers.aspx): national service codes reported by member states, including examples for 113 and other short codes; entries must be interpreted by country and update date.
+- EUR-Lex, [Commission Implementing Decision 2023/468](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32023D0468): harmonised six-digit social-value numbers beginning with 116.
+- Japan Coast Guard, [118 maritime emergency number](https://www.kaiho.mlit.go.jp/doc/tel118.html): maritime incident and accident reporting.
+- Ofcom, [Call costs guide](https://www.ofcom.org.uk/phones-and-broadband/phone-numbers/how-much-does-a-phone-call-really-cost): 118 directory-enquiry numbers in the UK.
+- Japan Fire and Disaster Management Agency, [119 emergency reporting](https://www.fdma.go.jp/mission/enrichment/kyukyumusen_kinkyutuhou/119.html): fire and ambulance dispatch.
+- UK Government, [999 and 112 national emergency numbers](https://www.gov.uk/guidance/999-and-112-the-uks-national-emergency-numbers): UK emergency call services.
+- California Public Utilities Commission, [818 area-code report](https://docs.cpuc.ca.gov/published/report/24292.htm): 818 history and greater San Fernando Valley service area.
+- NANPA, [Planning Letter PL-641 (10 November 2026)](https://www.nanpa.com/sites/default/files/planning_letters/PL-641_1.pdf): 828 western North Carolina coverage and the planned 451 overlay.
+- NANPA, [NPA Reports and area-code lookup](https://www.nanpa.com/reports/npa-reports): canonical current source for in-service area codes. R025 leaves 898 unresolved because no authoritative assignment record was retrieved in this review.
+
+See [R025](research/25-number-families-35-36-136-137-999.md) for the exact arithmetic, jurisdiction distinctions, and source-status table. See [G32](experiments/G32-predeclared-number-family-frequency-protocol.md) for the prospective recurrence study.
+
