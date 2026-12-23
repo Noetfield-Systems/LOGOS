@@ -22,6 +22,22 @@
       "source": "research/06-information-ocean.md",
       "development": "research/11-comparative-research.md",
       "publicAnchor": "https://github.com/Noetfield-Systems/LOGOS/blob/027b93738903df167394dd66943ccb7a3edd083e/research/06-information-ocean.md"
+    },
+    {
+      "id": "N34-01",
+      "name": "Founder-reported recurring-number inquiry concerning 34 and the consecutive family 34–38",
+      "origin": "Project founder",
+      "status": "first-person research input; public raw observation dataset not included; no statistical finding claimed",
+      "source": "research/19-number-34.md",
+      "development": "observatory/numerical-observations.mjs; observatory/numerical-observation-analysis.mjs"
+    },
+    {
+      "id": "R018-01",
+      "name": "Integrated LOGOS synthesis of numerical recurrence, observer research and lived experience",
+      "origin": "Founder-directed research synthesis; AI-assisted",
+      "status": "research map and protocol integration, not an empirical finding",
+      "source": "research/18-integrated-synthesis-numerical-observer-and-lived-experience.md",
+      "development": "experiments/G25-observer-matter-protocol.md; experiments/G26-ai-target-correspondence-protocol.md; experiments/G27-state-context-n-of-1-protocol.md"
     }
   ]
 }
