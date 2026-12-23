@@ -24,7 +24,7 @@ Example:
 node observatory/numerical-observations.mjs /path/outside/repo/numbers.jsonl add '{"observed_at":"2026-12-14T11:11:00-08:00","value":"11:11","source_type":"clock","capture_method":"direct","context":"Dashboard clock","owner_interpretation":"Personal note recorded at the time"}'
 ```
 
-Supported source types: `clock`, `vehicle_plate`, `building_number`, `phone_number`, `receipt`, `address`, `route_identifier`, `document`, `screen`, `other`.
+Supported source types: `clock`, `vehicle_plate`, `building_number`, `phone_number`, `receipt`, `address`, `route_identifier`, `document`, `screen`, `traffic_signal`, `other`.
 
 Supported capture methods: `direct`, `photograph`, `video_frame`, `transcription`, `imported`.
 
@@ -66,3 +66,8 @@ Run synthetic tests:
     node observatory/numerical-observation-analysis.test.mjs
 
 The test fixtures are generated in a temporary directory and deleted; they are not Founder observations.
+
+
+## Traffic-signal observations — G31
+
+The G17 recorder accepts the dedicated `traffic_signal` source type for the prospective [G31 seven-day observation pilot](../experiments/G31-seven-day-pattern-and-signal-observation-protocol.md). Record each signal head separately, use pseudonymous event/head tags, and keep intersection identities and precise locations private. Never record while driving or in a way that creates a road-safety risk. G31 is a protocol-only extension; no Founder observations are stored in this repository.
