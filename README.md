@@ -136,3 +136,10 @@ All outputs are bounded, reproducible experiments. No Founder observation datase
 [R017 — Mass, energy, quantum frequency and the observer](research/17-quantum-energy-frequency-and-observer.md) connects relativistic rest energy, photon energy, characteristic frequency scales, quantum measurement, consciousness research and source-critical history. It separates derivation, physical interpretation, historical record and open hypothesis.
 
 [G25 — Observer–matter interaction protocol](experiments/G25-observer-matter-protocol.md) specifies a prospective, blinded physical-random-process study with separate RNG and automated-dice modules. It is not yet preregistered or executed; no result is claimed.
+
+## Integrated numerical and lived-experience research
+
+- [R018 — LOGOS integrated synthesis](research/18-integrated-synthesis-numerical-observer-and-lived-experience.md) connects numerical recurrence, source history, resonance, consciousness, lived experience and the active research instruments.
+- [R019 — The number 34](research/19-number-34.md) studies 34 and the 34–38 family across exact arithmetic, Fibonacci phyllotaxis, selenium, spectroscopy and historical number records.
+- [G26 — AI-output target correspondence](experiments/G26-ai-target-correspondence-protocol.md) and [G27 — State–context N-of-1 study](experiments/G27-state-context-n-of-1-protocol.md) add prospective protocols. Both remain unexecuted; no result is claimed.
+- Founder-originated observations and relationship-context notes remain in private owner-held records. No personal observation log or third-party identifier is included in the public corpus.
