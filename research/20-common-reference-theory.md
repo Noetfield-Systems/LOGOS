@@ -265,3 +265,28 @@ The productive next question is not simply whether two things look alike. It is:
 - R018 and R019 in this repository for the prior LOGOS source map, numerical dossier and separation of observation, pattern, interpretation and mechanism.
 
 **AI assistance disclosure:** This synthesis was drafted with AI assistance from founder- and advisor-supplied concepts. The source propositions and research decisions remain attributed as described; the document does not claim independent experimental validation.
+
+## 11. Original minimal model and three-way distinction
+
+The original advisor-supplied notation is preserved as the compact conceptual form:
+
+[
+O_i=f_i(R,C_i,
+u_i).
+]
+
+Here (O_i) is the output of system or observer (i), (R) is the proposed shared reference, (C_i) is the system-specific constraint set, and (
+u_i) is the proposed observer-state or “consciousness-frequency” term. This compact form is a hypothesis sketch, not a complete measurement model. The operational expression in §3 expands it with measurable state, history, known exposure, parameters and residual error. Until a specific signal, unit, instrument and unique predictive contribution are defined, (
+u_i) remains conjectural; the base model uses measured state (S_i).
+
+The theory also distinguishes three routes that can lead to similar outputs:
+
+| Route | Relationship | What must be established |
+|---|---|---|
+| **Copying** | System B uses information, design or an output transmitted from A, directly or through an intermediary. | Historical and informational transmission, including indirect exposure. |
+| **Independent convergence** | A and B reach similar outputs without direct transmission from one another. | Independence of development, while accounting for shared prompts, datasets, trends, environments and constraints. |
+| **Common-reference discovery** | A and B independently recognize or instantiate a predeclared structure that predicts the similarity. | The reference must be specified independently, predict held-out cases and add explanatory value beyond known common causes and constraints. |
+
+Independent convergence is an observed relationship between development paths. Common-reference discovery is a stronger explanatory proposal about what structure accounts for that convergence. One does not automatically entail the other.
+
+These distinctions are the explicit bridge from the five working principles in §2 to the comparison models in §3.1 and the experiments G28–G30.

@@ -101,6 +101,26 @@
       "id": "20",
       "title": "Common Reference Theory: shared structures, independent convergence and multiple manifestations",
       "file": "research/20-common-reference-theory.md"
+    },
+    {
+      "id": "21",
+      "title": "Extended numerical atlas: 11, 34–38, 110–119, 137, 313–316 and related values",
+      "file": "research/21-extended-numerical-atlas.md"
+    },
+    {
+      "id": "22",
+      "title": "Lived pattern observations: numerical recurrence and synchronized signal states",
+      "file": "research/22-lived-pattern-and-signal-observations.md"
+    },
+    {
+      "id": "23",
+      "title": "Algorithmic reflection and observer loops",
+      "file": "research/23-algorithmic-reflection-and-observer-loops.md"
+    },
+    {
+      "id": "24",
+      "title": "The observer's practice: Daoist wu-wei and Stoic assent",
+      "file": "research/24-daoist-stoic-observer-practice.md"
     }
   ],
   "publications": [
@@ -318,6 +338,12 @@
       "status": "prospective-protocol-not-preregistered-or-executed",
       "purpose": "Controlled audit of recommendation-system reflection, shared exposure and feedback loops; no platform or results selected.",
       "protocol": "experiments/G30-algorithmic-feedback-protocol.md"
+    },
+    {
+      "id": "G31",
+      "status": "prospective-seven-day-feasibility-protocol-not-preregistered-or-executed",
+      "purpose": "Seven-day private feasibility pilot for exact numerical observations and traffic-signal state sequences using the existing G17 recorder and G18 analysis path.",
+      "protocol": "experiments/G31-seven-day-pattern-and-signal-observation-protocol.md"
     }
   ]
 }

@@ -74,8 +74,17 @@ Next empirical steps: acquire and checksum a suitable high-resolution river imag
 
 - R020 adds a shared-structure framework across mathematical invariants, customer needs, physical constraints, convergent evolution, observer-state/context, synchronicity and algorithmic feedback. It distinguishes structural convergence and known common causes from the stronger, unverified shared-information-field hypothesis.
 - The operational model is \(O_i=f_i(R_d,C_i,S_i,H_i,E_i;\theta_i)+\varepsilon_i\). The initial \(\nu_i\) / “frequency of consciousness” term is preserved only as a conjectural extension until a signal, unit, instrument and discriminating prediction are specified.
-u_i) / “frequency of consciousness” term is preserved only as a conjectural extension until a signal, unit, instrument and discriminating prediction are specified.
 - H15–H17 add testable hypotheses. G28 specifies independent solution convergence; G29 is a private relational-correspondence case-study protocol; G30 audits algorithmic reflection and feedback pathways.
 - The advisor-proposed “over 70%” convergence prediction is exploratory, not a power-justified finding. Ten participants may support feasibility work but cannot establish the population rate.
 - G28–G30 are protocol drafts only: no preregistration, participants, platform selection, execution or outcomes. G25–G27 remain separate and unchanged.
 - Personal relationship, phone, location, message and financial data remain owner-held and private; no case-specific personal material was added to the public corpus.
+
+## R021–R024 / G31 — Extended numerical, lived-observation, algorithmic and philosophical research (22 December 2026)
+
+- R021 extends R019 with the requested values 11, 114, 137, 313–316, 319, 436, 613, 614, 619, 3.14 and the element-number range 110–119. It also maps the complete element sequence 34–38. It distinguishes 314 Hz from approximately 314.16 rad/s at 50 Hz and records that element 119 remains unconfirmed; RIKEN's synthesis work is ongoing.
+- R022 formalizes numerical observations, traffic-signal state observations and first-person phenomenological context as separate data classes. FHWA cycle/split/offset coordination is included as a concrete mechanism to compare against, without assuming it explains any specific observed route.
+- G31 is a seven-day feasibility protocol using the existing local-only G17 recorder and G18 analyzer. G17 adds a typed traffic_signal source value, with synthetic test coverage; no Founder observations or personal locations are imported.
+- R023 documents the algorithmic-reflection question as three distinct models: direct data access, statistical inference/feedback, and a stronger shared-reference hypothesis. It connects to G26 and G30; neither protocol has been executed.
+- R024 compares Daoist wu-wei and Stoic assent as methodological resources and records the “knowledge ladder” / Snakes-and-Ladders meme as a metaphor, not a scientific law or a psychological profile.
+- The former R020 assignment remains unchanged: R020 is the Common Reference Theory. R021–R024 are its subsequent research notes. No private relational, contact, location, message, subjective-state or financial records have been published.
+- Status: all new notes and G31 are drafts/research maps; G31 is not preregistered or executed. No new empirical result is claimed.

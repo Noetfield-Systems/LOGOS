@@ -133,3 +133,43 @@ See [R018](research/18-integrated-synthesis-numerical-observer-and-lived-experie
 - Sheldrake, R. (1992), [An Experimental Test of the Hypothesis of Formative Causation](https://www.sheldrake.org/research/morphic-resonance/an-experimental-test-of-the-hypothesis-of-formative-causation), *Rivista di Biologia* 85/86, 431–443. Proponent's primary report; not an independent replication or consensus assessment.
 
 See [R020](research/20-common-reference-theory.md) and [G28–G30](experiments/README.md) for the working synthesis and prospective protocols.
+
+## R021 — Extended numerical atlas
+
+- NIST, [Periodic Table of the Elements](https://www.nist.gov/system/files/documents/2024/06/25/NIST_periodictable_June24_iupac.pdf): authoritative table of element names and symbols through atomic number 118, including 34–38 and 110–118.
+- IUPAC, [Periodic Table and procedure for validating new elements](https://iupac.org/what-we-do/periodic-table-of-elements/): formal discovery validation and naming process.
+- RIKEN, [Superheavy Element Research Group](https://www.riken.jp/en/research/labs/rnc/superhvy_elem/): ongoing research into new superheavy elements; see also its [element 119 synthesis programme](https://www.nishina.riken.jp/ouen/en/report9.html).
+- NIST CODATA, [Inverse fine-structure constant](https://physics.nist.gov/cgi-bin/cuu/Value?alphinv%7Csearch_for=atomnuc): 2022 CODATA recommended value 137.035999177(21).
+- Segrè, G. (2009), [Dreams of a quantum pioneer](https://physicsworld.com/a/dreams-of-a-quantum-pioneer/), historical discussion of Pauli, Jung and their interest in the fine-structure constant.
+- International Organization for Standardization, [ISO 16:1975 — Standard tuning frequency](https://www.iso.org/standard/3601.html): standard A4 = 440 Hz; detailed 436 Hz / spectral-line distinctions remain in R019.
+- Andrew Rippin, [Qur'an](https://academic.oup.com/reference/62361/reference-article-abstract/554574878), *Oxford Bibliographies in Islamic Studies*: 114 surahs.
+- Mendy Hecht, [What are the 613 Mitzvot?](https://www.chabad.org/library/article_cdo/aid/756432/jewish/The-613-Commandments-Mitzvot.htm): traditional count and differences among later enumerations.
+- Marc Herman, [The Origins and Use of the 613 Mitzvot](https://thetorah.com/article/the-origins-and-use-of-the-613-mitzvot): historical development and textual issues surrounding the count.
+- University of Oxford, [Circuit Analysis II lecture notes](https://www.robots.ox.ac.uk/~gari/teaching/b18/background_lectures/1P2-Circuit-Analysis-II-L1-L2-Moore.pdf): relation between ordinary frequency and angular frequency, omega = 2 pi f; at 50 Hz, this is approximately 314.16 rad/s, not 314 Hz.
+- International Bureau of Weights and Measures / IOP publication, [Dimensionless units in the SI](https://iopscience.iop.org/article/10.1088/0026-1394/52/1/40): distinction between hertz and angular-frequency units.
+
+See [R021](research/21-extended-numerical-atlas.md) for arithmetic calculations, unit distinctions and the source-backed map of the requested numerical families.
+
+## R022 — Lived observations and synchronized traffic signals
+
+- Federal Highway Administration, [Traffic Signal Timing Manual, Chapter 6](https://ops.fhwa.dot.gov/publications/fhwahop08024/chapter6.htm): cycle length, split, offset and coordinated operation.
+- Federal Highway Administration, [Signalized Intersections Informational Guide](https://highways.fhwa.dot.gov/sites/fhwa.dot.gov/files/2022-06/fhwasa13027.pdf): system-wide coordination and arterial progression.
+- [R022](research/22-lived-pattern-and-signal-observations.md) and [G31](experiments/G31-seven-day-pattern-and-signal-observation-protocol.md) document the observation categories and private pilot method.
+
+## R023 — Algorithmic reflection and observer loops
+
+- [R018](research/18-integrated-synthesis-numerical-observer-and-lived-experience.md): existing source map for observer, AI-output and lived-experience inquiry.
+- [G26](experiments/G26-ai-target-correspondence-protocol.md): blinded stateless AI-output target-correspondence design.
+- [G30](experiments/G30-algorithmic-feedback-protocol.md): controlled recommendation-system feedback and shared-exposure audit.
+- [R023](research/23-algorithmic-reflection-and-observer-loops.md): separates direct access, inference/feedback and stronger common-reference hypotheses.
+
+## R024 — Daoist and Stoic observer practice
+
+- Stanford Encyclopedia of Philosophy, [Daoism](https://plato.stanford.edu/entries/daoism/): Daoist natural practice, wu-wei and interpretive context.
+- Stanford Encyclopedia of Philosophy, [Laozi](https://plato.stanford.edu/archives/spr2024/entries/laozi/): philosophical interpretations of wu-wei and ziran.
+- Epictetus, [Enchiridion 1 — Greek and English text](https://adfonteslibrary.org/work-epictetus-enchiridion): primary-text basis for the distinction between what is and is not up to us.
+- Stanford Encyclopedia of Philosophy, [Epictetus](https://plato.stanford.edu/entries/epictetus/) and [Marcus Aurelius](https://plato.stanford.edu/entries/marcus-aurelius/): Stoic assent, agency and appropriate action.
+- ETH Zurich Library, [Snakes and Ladders](https://library.ethz.ch/en/collections-and-archives/platforms/virtual-exhibitions/Its-all-math-and-games/snakes-and-ladders.html): history and Markov-chain interpretation of the game.
+
+See [R024](research/24-daoist-stoic-observer-practice.md) for the comparative methodological reading and the limits of the metaphors.
+
