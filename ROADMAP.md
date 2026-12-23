@@ -74,7 +74,6 @@ Next empirical steps: acquire and checksum a suitable high-resolution river imag
 
 - R020 adds a shared-structure framework across mathematical invariants, customer needs, physical constraints, convergent evolution, observer-state/context, synchronicity and algorithmic feedback. It distinguishes structural convergence and known common causes from the stronger, unverified shared-information-field hypothesis.
 - The operational model is \(O_i=f_i(R_d,C_i,S_i,H_i,E_i;\theta_i)+\varepsilon_i\). The initial \(\nu_i\) / “frequency of consciousness” term is preserved only as a conjectural extension until a signal, unit, instrument and discriminating prediction are specified.
-u_i) / “frequency of consciousness” term is preserved only as a conjectural extension until a signal, unit, instrument and discriminating prediction are specified.
 - H15–H17 add testable hypotheses. G28 specifies independent solution convergence; G29 is a private relational-correspondence case-study protocol; G30 audits algorithmic reflection and feedback pathways.
 - The advisor-proposed “over 70%” convergence prediction is exploratory, not a power-justified finding. Ten participants may support feasibility work but cannot establish the population rate.
 - G28–G30 are protocol drafts only: no preregistration, participants, platform selection, execution or outcomes. G25–G27 remain separate and unchanged.
