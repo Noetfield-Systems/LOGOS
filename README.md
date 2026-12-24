@@ -162,3 +162,8 @@ All outputs are bounded, reproducible experiments. No Founder observation datase
 - [G32 — Predeclared number-family frequency study](experiments/G32-predeclared-number-family-frequency-protocol.md) fixes the 17-token target family and separates exact-field matches from substring matches.
 - G18 now supports multiple predeclared target literals with exact or substring matching. Existing single-pattern behaviour remains compatible. All source data and analysis output remain in the owner's private path; no Founder sightings are published.
 
+
+
+## QUANTUM LEAP mathematical / structural interface
+
+[R026 — QUANTUM LEAP and LOGOS](research/26-quantum-leap-structural-interface.md) maps QL's human state/history/input/context questions to LOGOS state-space, matrix, operator, nonlinear-dynamics, invariant, and model-comparison methods. It reuses R020, R022, G17/G18 and G27 rather than creating duplicate observation or N-of-1 systems. The note contains no private daily records and makes no claim that a mathematical analogy establishes a shared human/physical mechanism.
