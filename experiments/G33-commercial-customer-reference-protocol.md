@@ -196,7 +196,7 @@ The existing Launch Factory consumer uses this bounded input shape:
     "falsifiable_prediction": "The job code appears in held-out eligible business cohorts above the frozen baseline.",
     "competing_models": ["copying", "shared_exposure", "common_cause", "shared_constraints", "chance"],
     "source_ids": ["SRC-001"],
-    "status": "PRE_REGISTERED"
+    "status": "EXPLORATORY"
   },
   "sources": [
     {"id":"SRC-001","url":"https://example.org/reference","observed_at":"2026-12-20T12:00:00Z","publisher":"Illustrative placeholder","source_kind":"OTHER","claim_scope":"Synthetic reference definition only."},
@@ -217,7 +217,6 @@ The existing Launch Factory consumer uses this bounded input shape:
       "shared_exposures": [],
       "constraints": ["constraint:time"],
       "observed_features": ["feature:standardized-workflow"],
-      "customer_cohort_status": "NON_OVERLAPPING",
       "customer_need_signals": [
         {
           "need_code": "job:rapid-reliable-access",
