@@ -146,7 +146,7 @@ All outputs are bounded, reproducible experiments. No Founder observation datase
 
 ## Common Reference Theory
 
-[R020 — Common Reference Theory](research/20-common-reference-theory.md) asks when independent systems converge because of shared structures, needs, common causes or constraints. It connects mathematical invariants, convergent evolution, commercial discovery, observer-state research, synchronicity and algorithmic feedback without assuming a single universal information field. [G28](experiments/G28-independent-convergence-protocol.md), [G29](experiments/G29-relational-correspondence-protocol.md) and [G30](experiments/G30-algorithmic-feedback-protocol.md) are prospective protocols only. The private G17/G18 observation path remains the sole canonical home for owner-held raw numerical records.
+[R020 — Common Reference Theory](research/20-common-reference-theory.md) asks when independent systems converge because of shared structures, needs, common causes or constraints. It connects mathematical invariants, convergent evolution, commercial discovery, observer-state research, synchronicity and algorithmic feedback without assuming a single universal information field. [G28](experiments/G28-independent-convergence-protocol.md), [G29](experiments/G29-relational-correspondence-protocol.md) and [G30](experiments/G30-algorithmic-feedback-protocol.md) are prospective protocols only. [G33](experiments/G33-commercial-customer-reference-protocol.md) adds a same-market customer-need convergence test and keeps cross-domain analogies (such as McDonald's / AWS) separate. The private G17/G18 observation path remains the sole canonical home for owner-held raw numerical records.
 
 ## Extended observation and philosophy research
 
