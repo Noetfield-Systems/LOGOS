@@ -14,6 +14,10 @@ R018/R019 consolidate the numerical-family, source-history, physical-resonance, 
 
 [R020](../research/20-common-reference-theory.md) is an integrative theory layer over the current corpus, not a duplicate registry, observation engine or execution system. It distinguishes domain-level reference structures, common causes, environmental constraints, shared information exposure and the stronger speculative field-like hypothesis. G28–G30 are prospective protocols; G27 remains the state/context study and G26 remains the AI-output target test. All owner-originated private observations stay in G17/G18 local-only storage.
 
+## G33 — Commercial customer-need convergence
+
+[G33](../experiments/G33-commercial-customer-reference-protocol.md) applies R020 to a measurable market question. It separates the same-market customer-job study from cross-domain functional analogy, audits product-development lineage and shared exposures, uses de-identified customer-cohort evidence, and requires held-out prediction against explicit baselines. Launch Factory is the existing candidate-only consumer; Fieldwork retains its own source/prospect records and each venture retains customer identity and consent. G33 is prospective; no customers, outcomes or business cases have been enrolled or verified.
+
 ## R021–R024 and G31 — Observation and interpretation continuation
 
 R021 expands the source-backed numerical atlas; R022 separates numerical, signal-state and first-person phenomenological records; R023 maps algorithmic inference and feedback; R024 compares Daoist and Stoic research-practice analogies. G31 extends the existing G17/G18 local-only observation path with a traffic_signal source type and a seven-day feasibility protocol. No second recorder, registry or observation database is introduced. Private Founder records remain outside the public checkout.
