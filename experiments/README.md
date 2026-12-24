@@ -202,15 +202,16 @@ Run:
 
 G26 is a text-generation correspondence study and must not be described as a physical quantum RNG test. G27 is a within-person behavioural/state study and must not be described as proof that an undefined mental frequency rearranges external events.
 
-## R020 / G28–G30 — Common Reference Theory programme (prospective)
+## R020 / G28–G30 / G33 — Common Reference Theory programme (prospective)
 
 [R020 — Common Reference Theory](../research/20-common-reference-theory.md) integrates structural convergence, common causes, customer needs, environmental constraints, numerical recurrence, observer-state and informational hypotheses while keeping their mechanisms distinct.
 
 - [G28 — Independent convergence](G28-independent-convergence-protocol.md): compares independently generated solutions under shared and varied constraints. A 10-person pilot is feasibility-only; the advisor-proposed 70% similarity threshold is exploratory until similarity, denominator and power are fixed.
 - [G29 — Relational correspondence](G29-relational-correspondence-protocol.md): private, prospective case-study design with matched windows, complete event/non-event logging, consent and no publication of private relationship data.
 - [G30 — Algorithmic reflection and feedback](G30-algorithmic-feedback-protocol.md): controlled audit of interaction history, common trends, shared exposure and recommendation feedback.
+- [G33 — Commercial customer-need convergence](G33-commercial-customer-reference-protocol.md): compares source-backed customer jobs and product manifestations across independent same-market businesses; McDonald's / AWS remains a cross-domain analogy, not one pooled customer cohort.
 
-**Status:** G28–G30 are drafts only; none is preregistered or executed. No participants, platform, private records or results have been collected under these protocols. G26 tests AI-output target correspondence; G27 tests within-person state/context; neither is replaced by these protocols.
+**Status:** G28–G30 and G33 are drafts only; none is preregistered or executed. No participants, platform, private records or results have been collected under these protocols. G26 tests AI-output target correspondence; G27 tests within-person state/context; neither is replaced by these protocols.
 
 ## G31 — Seven-day numerical and traffic-signal observation pilot
 
