@@ -232,6 +232,8 @@ The existing Launch Factory consumer uses this bounded input shape:
       "domain": "same-market-example",
       "development_history_status": "UNKNOWN",
       "development_sources": ["SRC-B"],
+      "source_ids": ["SRC-B"],
+      "customer_cohort_id": "COHORT-B-AGGREGATE",
       "shared_exposures": ["public-benchmark:EXAMPLE"],
       "constraints": ["constraint:time"],
       "observed_features": ["feature:standardized-workflow"],
