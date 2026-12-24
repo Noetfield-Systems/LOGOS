@@ -2,7 +2,7 @@
 
 **Status:** Prospective protocol; not preregistered, not executed, and no customer or company data/results are claimed.  
 **Theory:** [R020 — Common Reference Theory](../research/20-common-reference-theory.md)  
-**Ontology:** [Discovery Studio 1.1](https://github.com/Noetfield-Systems/sina-governance-SSOT/blob/main/data/DISCOVERY_STUDIO_ONTOLOGY_v1.json)  
+**Ontology:** [Discovery Studio 1.1 proposal · Governance SSOT PR #195](https://github.com/Noetfield-Systems/sina-governance-SSOT/pull/195)  
 **Operational consumer:** Launch Factory's existing Discovery Studio transfer flow; the original venture Company OS owns any customer experiment.
 
 ## 1. Research question
