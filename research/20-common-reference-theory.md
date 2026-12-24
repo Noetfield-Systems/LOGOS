@@ -202,7 +202,7 @@ A useful CRT explanation must satisfy all of the following:
 
 A reference that can be redefined after every outcome, or that explains every possible result, is not yet a discriminating scientific model. A failed prediction should narrow, revise or reject that specific operationalization without erasing the underlying observation record.
 
-## 8. Three prospective research tracks
+## 8. Prospective research tracks
 
 ### 8.1 G28 — Independent convergence under shared and varied constraints
 
@@ -222,6 +222,20 @@ A prospective, owner-controlled case study may test whether predeclared event co
 
 A comparison with ten other relationships is a proposed design option, not an automatic sample size or proof standard. Recruitment, consent, matched exposure, coding and power must be established before such comparison. Financial outcomes, if studied, require independently verifiable records and a separate causal analysis. G29 does not presume that the other person knew, intended or caused any reported correspondence.
 
+### 8.4 G33 — Commercial customer-need convergence
+
+G33 turns the McDonald's / AWS illustration in §4.1 into a disciplined commercial research programme. It separates two lanes:
+
+- **Same-market confirmatory lane:** compare businesses serving a comparable customer segment and job, using a frozen customer-need taxonomy, non-overlapping cohorts where possible, source-backed customer evidence, measurable outcomes and documented development/exposure histories.
+- **Cross-domain analogy lane:** use examples such as standardized food access and on-demand computing only to examine a predeclared higher-level function. These are not one market, one customer cohort or direct replications; their outcome metrics must not be pooled.
+
+The primary question is whether the same functional customer job recurs across distinct business cohorts and whether a predeclared reference predicts held-out cases beyond copying/transmission, shared exposure, common causes, shared constraints, segment baselines and chance. Customer interviews alone are not enough: combine first-party customer language with observable workarounds, repeat behavior, task outcomes or real transactions when available. Keep each evidence mode and its denominator separate.
+
+The protocol requires independent or explicitly unknown cohort overlap, a development-history audit, blinded coding of anonymized need/feature records, a frozen similarity metric, counterexamples and failed peers, and held-out evaluation. It does not equate a shared customer need with independent product development. A company can serve a real shared need and also copy a particular implementation. G33's output is a research classification and candidate transfer hypothesis; the original Company OS and venture retain customer identity, consent, product execution and financial authority.
+
+**Protocol:** [G33 — Commercial customer-need convergence and common-reference validation](../experiments/G33-commercial-customer-reference-protocol.md).  
+**Current status:** prospective draft only; no businesses or customer cohorts are enrolled, no source records have been ingested, and no result is claimed.
+
 ## 9. Integration with LOGOS
 
 | Existing asset | Role inside CRT |
@@ -237,6 +251,7 @@ A comparison with ten other relationships is a proposed design option, not an au
 | G27 | Randomized within-person state/context study |
 | G28 | Independent convergence under shared/varied constraints |
 | G29 | Private relational-correspondence case study |
+| G33 | Commercial customer-need recurrence and predeclared reference prediction across independently documented business cohorts |
 
 CRT does not replace these records or create a second research engine. It is an integrative theory layer over the existing corpus and protocols.
 
@@ -247,6 +262,7 @@ CRT does not replace these records or create a second research engine. It is an 
 - No literal consciousness-frequency parameter has been operationally defined.
 - The convergence threshold and sample size for G28 remain to be determined by power analysis and protocol freeze.
 - G29 has not collected data; private raw records are not part of this public document.
+- G33 is a prospective commercial protocol; no businesses or customer cohorts are enrolled and no market-validation result is claimed.
 - No result from G25, G26 or G27 is implied by this synthesis.
 - No evidence is claimed here for telepathy, a nonlocal information field, algorithmic mind-reading or a causal relationship between a relationship and financial outcomes.
 
