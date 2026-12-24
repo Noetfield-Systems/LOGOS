@@ -32,7 +32,7 @@ The notations have different project-specific meanings. In particular, QL's `H(t
 | Preparation history `hist(t)` | State augmentation / path-dependent input | Test whether a current snapshot is sufficient or history carries incremental information. |
 | Input / perturbation `X(t)` | Input `u(t)` | Declare the input class, timing, intensity/scale, and source. |
 | Context `C(t)` | External conditions `e(t)` and boundary conditions | Separate the external environment from internal constructs. |
-| Observed state/experience `Y(t)` | Output `y(t)) | Specify the observation map, time resolution, missingness, and measurement uncertainty. |
+| Observed state/experience `Y(t)` | Output `y(t)` | Specify the observation map, time resolution, missingness, and measurement uncertainty. |
 | Unobserved influences / error `ε(t)` | Process or observation uncertainty | Do not absorb an unknown mechanism into an invented variable. |
 | Reorganization / State B / persistence | Candidate transition, regime change, and post-input dynamics | Distinguish transition occurrence from retention and stabilization. |
 
