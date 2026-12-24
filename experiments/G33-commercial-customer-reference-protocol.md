@@ -188,6 +188,7 @@ The existing Launch Factory consumer uses this bounded input shape:
     "id": "REF-EXAMPLE-001",
     "domain": "same-market-example",
     "reference_type": "FUNCTIONAL_NEED_OR_JOB",
+    "specified_at": "2026-12-24",
     "operational_definition": "A predeclared, observable customer job.",
     "specified_before_confirmation": true,
     "predicted_manifestations": ["job:rapid-reliable-access"],
@@ -197,12 +198,22 @@ The existing Launch Factory consumer uses this bounded input shape:
     "source_ids": ["SRC-001"],
     "status": "PRE_REGISTERED"
   },
+  "sources": [
+    {"id":"SRC-001","url":"https://example.org/reference","observed_at":"2026-12-20T12:00:00Z","publisher":"Illustrative placeholder","source_kind":"OTHER","claim_scope":"Synthetic reference definition only."},
+    {"id":"SRC-A","url":"https://example.org/system-a","observed_at":"2026-12-20T12:00:00Z","publisher":"Illustrative placeholder","source_kind":"OTHER","claim_scope":"Synthetic system A record only."},
+    {"id":"SRC-A-CUSTOMERS","url":"https://example.org/system-a-cohort","observed_at":"2026-12-20T12:00:00Z","publisher":"Illustrative placeholder","source_kind":"OTHER","claim_scope":"Synthetic aggregate customer evidence only."},
+    {"id":"SRC-B","url":"https://example.org/system-b","observed_at":"2026-12-20T12:00:00Z","publisher":"Illustrative placeholder","source_kind":"OTHER","claim_scope":"Synthetic system B record only."},
+    {"id":"SRC-B-CUSTOMERS","url":"https://example.org/system-b-cohort","observed_at":"2026-12-20T12:00:00Z","publisher":"Illustrative placeholder","source_kind":"OTHER","claim_scope":"Synthetic aggregate customer evidence only."}
+  ],
   "systems": [
     {
       "id": "SYS-A",
       "domain": "same-market-example",
       "development_history_status": "DOCUMENTED_INDEPENDENT",
       "development_sources": ["SRC-A"],
+      "source_ids": ["SRC-A"],
+      "customer_cohort_id": "COHORT-A-AGGREGATE",
+      "customer_cohort_status": "NON_OVERLAPPING",
       "shared_exposures": [],
       "constraints": ["constraint:time"],
       "observed_features": ["feature:standardized-workflow"],
@@ -245,7 +256,12 @@ The existing Launch Factory consumer uses this bounded input shape:
   "held_out_evaluation": {
     "status": "NOT_RUN",
     "data_ref": null,
-    "baseline_results": []
+    "primary_metric": null,
+    "reference_score": null,
+    "best_baseline_score": null,
+    "higher_is_better": null,
+    "uncertainty_summary": null,
+    "source_ids": []
   }
 }
 ```
