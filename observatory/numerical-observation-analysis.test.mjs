@@ -101,15 +101,16 @@ try{
   const corrupted=readFileSync(focal,"utf8").replace('"value":"369-0"','"value":"369-X"');
   writeFileSync(focal,corrupted);assert.throws(()=>run(focal,"verify"));
   const numberFamily = ["111","112","113","311","116","611","119","911","118","818","828","898","136","137","999","35","36"];
-  const makeFamilyRows = values => values.map((value,i)=>({
-    observed_at:"2026-12-15T10:"+String(i).padStart(2,"0")+":00Z",
+  const makeFamilyRows = (values,startMs) => values.map((value,i)=>({
+    observed_at:new Date(startMs+i*1000).toISOString(),
     value,source_type:"vehicle_plate",capture_method:"direct"
   }));
-  write(focal,chain(makeFamilyRows(["111","112","137","999","35","36","742","853"])));
-  write(control,chain(makeFamilyRows(["111","742","853","964","275","386","497","508"])));
+  const familyFocalRows=makeFamilyRows(["111","112","137","999","35","36","742","853"],Date.now()+3*60*60*1000);
+  const familyControlRows=makeFamilyRows(["111","742","853","964","275","386","497","508"],Date.now()+4*60*60*1000);
+  write(focal,chain(familyFocalRows));
+  write(control,chain(familyControlRows));
   const gateFamily=registerStudy("G32-test-exact-family",numberFamily,"exact","mutually_exclusive_per_exposure",
-    makeFamilyRows(["111","112","137","999","35","36","742","853"]),
-    makeFamilyRows(["111","742","853","964","275","386","497","508"]));
+    familyFocalRows,familyControlRows);
   const familyArgs=[focal,"analyze","--control",control,"--manifest",gateFamily.manifestPath,"--closeout",gateFamily.closeoutPath,"--patterns",numberFamily.join(","),"--match-mode","exact","--permutations","1000","--seed","24680"];
   const familyReport=JSON.parse(run(...familyArgs)).conditional_pattern_test;
   assert.deepEqual(familyReport.target_literals,numberFamily);
@@ -121,19 +122,23 @@ try{
   assert.equal(familyReport.focal_target_hits_by_literal.find(x=>x.target==="35").hits,1);
   assert.equal(familyReport.focal_target_hits_by_literal.find(x=>x.target==="36").hits,1);
   assert.equal(JSON.parse(run(...familyArgs)).conditional_pattern_test.two_sided_p_value,familyReport.two_sided_p_value);
-  write(focal,chain(makeFamilyRows(["137.035999177","035","1999","136"])));
-  write(control,chain(makeFamilyRows(["137","35","999","724"])));
+  const substringFocalRows=makeFamilyRows(["137.035999177","035","1999","136"],Date.now()+5*60*60*1000);
+  const substringControlRows=makeFamilyRows(["137","35","999","724"],Date.now()+6*60*60*1000);
+  write(focal,chain(substringFocalRows));
+  write(control,chain(substringControlRows));
   const gateSubstring=registerStudy("G32-test-substring-family",["137","35","999"],"substring","overlap_allowed_no_independence_assumption",
-    makeFamilyRows(["137.035999177","035","1999","136"]),
-    makeFamilyRows(["137","35","999","724"]));
+    substringFocalRows,substringControlRows);
   const substringArgs=[focal,"analyze","--control",control,"--manifest",gateSubstring.manifestPath,"--closeout",gateSubstring.closeoutPath,"--patterns","137,35,999","--match-mode","substring","--permutations","1000","--seed","24680"];
   const substringReport=JSON.parse(run(...substringArgs)).conditional_pattern_test;
   assert.equal(substringReport.target_match_mode,"substring");
   assert.equal(substringReport.focal_pattern_hits,3);
   assert.equal(substringReport.control_pattern_hits,3);
+  const exactFocalRows=makeFamilyRows(["137.035999177","035","1999","136"],Date.now()+7*60*60*1000);
+  const exactControlRows=makeFamilyRows(["137","35","999","724"],Date.now()+8*60*60*1000);
+  write(focal,chain(exactFocalRows));
+  write(control,chain(exactControlRows));
   const gateExact=registerStudy("G32-test-exact-secondary",["137","35","999"],"exact","mutually_exclusive_per_exposure",
-    makeFamilyRows(["137.035999177","035","1999","136"]),
-    makeFamilyRows(["137","35","999","724"]));
+    exactFocalRows,exactControlRows);
   const exactArgs=[focal,"analyze","--control",control,"--manifest",gateExact.manifestPath,"--closeout",gateExact.closeoutPath,"--patterns","137,35,999","--match-mode","exact","--permutations","1000","--seed","24680"];
   const exactReport=JSON.parse(run(...exactArgs)).conditional_pattern_test;
   assert.equal(exactReport.focal_pattern_hits,0);
