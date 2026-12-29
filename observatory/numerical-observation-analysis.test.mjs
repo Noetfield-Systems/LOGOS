@@ -94,6 +94,7 @@ try{
   assert.equal(compared.preregistration_gate.focal_exposures_total,40);
   assert.equal(compared.preregistration_gate.control_exposures_total,40);
   assert.equal(compared.preregistration_gate.target_dependence,"overlap_allowed_no_independence_assumption");
+  assert.equal(compared.target_dependence_diagnostics.independence_assumed,false);
   assert.equal(test.focal_pattern_hits,30);assert.equal(test.control_pattern_hits,10);
   assert.equal(test.shared_strata.length,1);assert.equal(test.excluded_focal_records,0);
   assert(test.two_sided_p_value<0.01);
@@ -143,6 +144,8 @@ try{
   const substringArgs=[focal,"analyze","--control",control,"--manifest",gateSubstring.manifestPath,"--closeout",gateSubstring.closeoutPath,"--patterns","137,35,999","--match-mode","substring","--permutations","1000","--seed","24680"];
   const substringReport=JSON.parse(run(...substringArgs)).conditional_pattern_test;
   assert.equal(substringReport.target_match_mode,"substring");
+  assert.equal(JSON.parse(run(...substringArgs)).target_dependence_diagnostics.focal.multi_target_exposures,1);
+  assert.equal(JSON.parse(run(...substringArgs)).target_dependence_diagnostics.control.multi_target_exposures,0);
   assert.equal(substringReport.focal_pattern_hits,3);
   assert.equal(substringReport.control_pattern_hits,3);
   const exactFocalRows=makeFamilyRows(["137.035999177","035","1999","136"],Date.now()+7*60*60*1000);
