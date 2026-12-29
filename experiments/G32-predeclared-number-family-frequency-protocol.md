@@ -111,3 +111,106 @@ A result above the specified baseline supports only the tested family, windows, 
 - Results: none.
 
 G32 is a prospective frequency-measurement protocol. It does not claim that the listed numbers are already statistically more frequent than comparable values.
+
+
+## 8. Mechanical pre-registration, exposure denominator and closeout gate
+
+G32 confirmatory focal/control analysis is not eligible unless the machine-verifiable registration and closeout artifacts below are present. This gate extends G17/G18; it does not create a second observation recorder or move private observations into Git.
+
+### 8.1 Required pre-registration fields
+
+The private manifest freezes, before either window begins:
+
+- study ID and protocol ID;
+- exact target literals and match mode;
+- target-set hash and match-rule hash;
+- explicit target-dependence declaration;
+- focal and control window IDs, start/end timestamps and equal planned duration;
+- eligible-exposure definition;
+- allowed source types and capture methods;
+- maximum focal/control observation-effort difference;
+- stopping rule and multiple-testing plan.
+
+The dependence declaration is mandatory and has no default:
+
+| Match mode | Required `target_dependence` | Interpretation |
+|---|---|---|
+| `exact` | `mutually_exclusive_per_exposure` | One complete field can equal at most one distinct target literal. |
+| `substring` | `overlap_allowed_no_independence_assumption` | One field may contain multiple target literals. Do not multiply per-target probabilities as if independent. |
+
+The family-level primary endpoint remains one binary exposure-level outcome: at least one frozen target literal matched. Per-token counts are descriptive unless separately registered with an appropriate multiplicity plan.
+
+### 8.2 Prepare and publish the hash-only receipt
+
+Create the draft JSON outside the repository. It must include the fields above. Then run:
+
+```sh
+node observatory/G32-preregistration.mjs prepare \
+  /private/G32-draft.json \
+  /private/G32-manifest.json \
+  observatory/preregistration-receipts/G32-study-001.json
+```
+
+The command writes the private manifest and a receipt containing only protocol/study identifiers and hashes. Commit and push only that receipt file before either observation window starts:
+
+```sh
+git add observatory/preregistration-receipts/G32-study-001.json
+git commit -m "preregister G32 study digest"
+git push
+```
+
+After the commit is available in the LOGOS checkout, seal the private manifest with the exact commit SHA:
+
+```sh
+node observatory/G32-preregistration.mjs seal \
+  /private/G32-manifest.json <receipt-commit-sha>
+```
+
+The G18 gate verifies the committed receipt content and Git commit time from the local repository history. This provides repository provenance; Git commit time is not a trusted timestamping authority, so stronger external timestamping would require a separate trusted timestamp service.
+
+### 8.3 Closeout: actual denominator and complete-capture attestation
+
+Record every eligible numerical exposure under the registered source/capture rules, including non-target values. After both windows end, create the private closeout:
+
+```sh
+node observatory/G32-preregistration.mjs closeout \
+  /private/G32-manifest.json \
+  /private/focal.jsonl \
+  /private/control.jsonl \
+  <focal-effort-seconds> <control-effort-seconds> \
+  --capture-complete /private/G32-closeout.json
+```
+
+`exposures_total` is computed from the number of G17 records in each complete window log. The closeout also stores the raw-log SHA-256 hashes, final G17 chain hashes and actual observation effort. The explicit `--capture-complete` flag is an operator attestation that all eligible encounters are represented; software can verify record counts, integrity, timing and strata, but cannot independently observe an omitted real-world encounter.
+
+### 8.4 Confirmatory analysis is fail-closed
+
+A focal/control G18 command must now include both `--manifest` and `--closeout`, as well as an explicit `--match-mode exact|substring`. Before the permutation test runs, the validator checks:
+
+1. target-set, match-rule, sampling-plan and manifest hashes;
+2. hash-only repository receipt content and commit time preceding both windows;
+3. matching planned window durations and every observed/recorded timestamp;
+4. closeout record counts against the actual G17 files and raw-file hashes;
+5. explicit complete-capture attestation and observation-effort tolerance;
+6. identical focal/control source-type × capture-method strata;
+7. exact agreement between CLI target literals/match mode and the frozen manifest.
+
+Any failed check aborts the inferential run before a p-value is computed. A new target family or scoring rule requires a new study ID, manifest digest and receipt. It cannot be retrofitted into an existing confirmatory window.
+
+The validator command can be run independently:
+
+```sh
+node observatory/G32-preregistration.mjs validate \
+  /private/G32-manifest.json \
+  /private/G32-closeout.json \
+  /private/focal.jsonl \
+  /private/control.jsonl
+```
+
+### 8.5 Execution status
+
+- Existing G32 target family and exact/substring definitions: documented.
+- G32 manifest/receipt/closeout gate: implemented in `observatory/G32-preregistration.mjs`.
+- G18 inferential comparison integration: implemented; comparison without manifest/closeout is rejected.
+- Real Founder windows, receipt commit, focal/control records and closeout: **not yet created**.
+- Human/field result: **none claimed**.
