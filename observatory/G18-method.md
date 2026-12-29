@@ -9,7 +9,7 @@ G18 extends G17 without changing its JSONL format. It verifies the SHA-256 hash 
 Given a predeclared literal substring, the optional test shuffles focal/control labels within shared source_type × capture_method strata, preserves sample sizes and reports a weighted difference in hit rates with a two-sided Monte Carlo p-value and plus-one correction.
 
 ~~~sh
-node observatory/numerical-observation-analysis.mjs /private/path/focal.jsonl analyze /private/path/G18-report.json --control /private/path/control.jsonl --pattern 369 --permutations 10000 --seed 20261214
+node observatory/numerical-observation-analysis.mjs /private/path/focal.jsonl analyze /private/path/G18-report.json --control /private/path/control.jsonl --pattern 369 --match-mode substring --permutations 10000 --seed 20261214
 node observatory/numerical-observation-analysis.test.mjs
 ~~~
 
