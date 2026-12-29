@@ -138,6 +138,8 @@ The dependence declaration is mandatory and has no default:
 | `exact` | `mutually_exclusive_per_exposure` | One complete field can equal at most one distinct target literal. |
 | `substring` | `overlap_allowed_no_independence_assumption` | One field may contain multiple target literals. Do not multiply per-target probabilities as if independent. |
 
+G18 also reports the empirical target-dependence structure: literal-containment pairs, number/rate of exposures matching multiple targets, and pairwise co-occurrence counts separately for focal and control windows. This replaces a guessed scalar dependence parameter such as `rho` with observed overlap diagnostics; it does not claim that the diagnostics alone identify a complete joint probability model.
+
 The family-level primary endpoint remains one binary exposure-level outcome: at least one frozen target literal matched. Per-token counts are descriptive unless separately registered with an appropriate multiplicity plan.
 
 ### 8.2 Prepare and publish the hash-only receipt
