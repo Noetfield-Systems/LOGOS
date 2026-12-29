@@ -5,7 +5,7 @@ import { createHash } from "node:crypto";
 import { resolve } from "node:path";
 
 const args = process.argv.slice(2), positional = [];
-const options = { control: null, pattern: null, patterns: null, matchMode: "substring", permutations: 10000, seed: 20261214 };
+const options = { control: null, pattern: null, patterns: null, matchMode: null, permutations: 10000, seed: 20261214 };
 for (let i = 0; i < args.length; i++) {
   const arg = args[i];
   if (["--control", "--pattern", "--patterns", "--match-mode", "--permutations", "--seed"].includes(arg)) {
@@ -26,10 +26,11 @@ if (!filePath || !["analyze", "verify"].includes(command) ||
     !Number.isInteger(options.seed) ||
     (!!options.control !== (targetPatterns.length > 0)) ||
     (options.pattern !== null && options.patterns !== null) ||
-    !["exact", "substring"].includes(options.matchMode) ||
+    (options.control !== null && !["exact", "substring"].includes(options.matchMode)) ||
+    (options.matchMode !== null && !["exact", "substring"].includes(options.matchMode)) ||
     targetPatterns.some(x => typeof x !== "string" || x.length === 0) ||
     new Set(targetPatterns).size !== targetPatterns.length) {
-  throw new Error("Usage: <focal.jsonl> [analyze|verify] [private-output.json] [--control <control.jsonl> (--pattern <literal> | --patterns <comma-separated-literals>) [--match-mode exact|substring] --permutations 10000 --seed 20261214]");
+  throw new Error("Usage: <focal.jsonl> [analyze|verify] [private-output.json] [--control <control.jsonl> (--pattern <literal> | --patterns <comma-separated-literals>) --match-mode exact|substring --permutations 10000 --seed 20261214]");
 }
 const matchesTarget = value => options.matchMode === "exact"
   ? targetPatterns.includes(value)
