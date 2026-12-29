@@ -90,10 +90,21 @@ try{
   const argv=[focal,"analyze","--control",control,"--manifest",gate369.manifestPath,"--closeout",gate369.closeoutPath,"--pattern","369","--match-mode","substring","--permutations","4000","--seed","12345"];
   const compared=JSON.parse(run(...argv)), test=compared.conditional_pattern_test;
   assert.equal(compared.status,"source_stratified_focal_control_permutation");
+  assert.equal(compared.preregistration_gate.status,"preregistered_confirmatory");
+  assert.equal(compared.preregistration_gate.focal_exposures_total,40);
+  assert.equal(compared.preregistration_gate.control_exposures_total,40);
+  assert.equal(compared.preregistration_gate.target_dependence,"overlap_allowed_no_independence_assumption");
   assert.equal(test.focal_pattern_hits,30);assert.equal(test.control_pattern_hits,10);
   assert.equal(test.shared_strata.length,1);assert.equal(test.excluded_focal_records,0);
   assert(test.two_sided_p_value<0.01);
   assert.equal(JSON.parse(run(...argv)).conditional_pattern_test.two_sided_p_value,test.two_sided_p_value);
+  const tamperedCloseout=JSON.parse(readFileSync(gate369.closeoutPath,"utf8"));
+  tamperedCloseout.windows.focal.exposures_total+=1;
+  writeFileSync(gate369.closeoutPath,JSON.stringify(tamperedCloseout,null,2));
+  assert.throws(()=>run(...argv));
+  tamperedCloseout.windows.focal.exposures_total-=1;
+  writeFileSync(gate369.closeoutPath,JSON.stringify(tamperedCloseout,null,2));
+  assert.throws(()=>run(focal,"analyze","--control",control,"--manifest",gate369.manifestPath,"--closeout",gate369.closeoutPath,"--pattern","369","--match-mode","exact","--permutations","1000","--seed","12345"));
   assert.throws(()=>run(focal,"analyze","--control",control,"--pattern","369","--permutations","1000","--seed","12345"));
   assert.throws(()=>run(focal,"analyze","--control",control,"--pattern","369","--match-mode","substring","--permutations","1000","--seed","12345"));
   assert.throws(()=>run(focal,"analyze","--control",control));
@@ -140,6 +151,8 @@ try{
   write(control,chain(exactControlRows));
   const gateExact=registerStudy("G32-test-exact-secondary",["137","35","999"],"exact","mutually_exclusive_per_exposure",
     exactFocalRows,exactControlRows);
+  assert.throws(()=>createCloseout(gateExact.manifestPath,focal,control,60,60,join(dir,"incomplete-closeout.json"),false));
+
   const exactArgs=[focal,"analyze","--control",control,"--manifest",gateExact.manifestPath,"--closeout",gateExact.closeoutPath,"--patterns","137,35,999","--match-mode","exact","--permutations","1000","--seed","24680"];
   const exactReport=JSON.parse(run(...exactArgs)).conditional_pattern_test;
   assert.equal(exactReport.focal_pattern_hits,0);
