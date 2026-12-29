@@ -49,7 +49,8 @@ function registerStudy(studyId, targetLiterals, matchMode, targetDependence, foc
   execFileSync("git",["commit","-m","register synthetic G32 test "+studyId],{cwd:repoDir,stdio:"ignore"});
   const commit=execFileSync("git",["rev-parse","HEAD"],{cwd:repoDir,encoding:"utf8"}).trim();
   sealManifest(manifestPath,commit,repoDir);
-  createCloseout(manifestPath,focal,control,60,60,closeoutPath,true);
+  const finalWindowEnd=Math.max(fEnd,cEnd);
+  createCloseout(manifestPath,focal,control,60,60,closeoutPath,true,new Date(finalWindowEnd+1000).toISOString());
   return {manifestPath,closeoutPath};
 }
 function chain(payloads){
