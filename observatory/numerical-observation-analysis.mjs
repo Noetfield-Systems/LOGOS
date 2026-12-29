@@ -141,6 +141,47 @@ function permutation(focal, control) {
     ]
   };
 }
+function targetDependenceDiagnostics(focalRows, controlRows, literals, mode) {
+  const matchSet = row => literals.filter(target =>
+    mode === "exact" ? row.payload.value === target : row.payload.value.includes(target)
+  );
+  const summarize = rows => {
+    const sets = rows.map(matchSet);
+    const multi = sets.filter(set => set.length > 1).length;
+    const pairs = [];
+    for (let i = 0; i < literals.length; i += 1) {
+      for (let j = i + 1; j < literals.length; j += 1) {
+        const left = literals[i], right = literals[j];
+        const cooccurrences = sets.filter(set => set.includes(left) && set.includes(right)).length;
+        pairs.push({ left, right, cooccurrences });
+      }
+    }
+    return {
+      exposures: rows.length,
+      multi_target_exposures: multi,
+      multi_target_exposure_rate: rows.length ? multi / rows.length : null,
+      pairwise_cooccurrences: pairs
+    };
+  };
+  const literalContainmentPairs = [];
+  for (let i = 0; i < literals.length; i += 1) {
+    for (let j = i + 1; j < literals.length; j += 1) {
+      const left = literals[i], right = literals[j];
+      if (left.includes(right) || right.includes(left)) {
+        literalContainmentPairs.push({ left, right, relation: "literal_substring_containment" });
+      }
+    }
+  }
+  return {
+    unit: "one complete G17 value field (one exposure)",
+    match_mode: mode,
+    independence_assumed: false,
+    literal_containment_pairs: literalContainmentPairs,
+    focal: summarize(focalRows),
+    control: summarize(controlRows)
+  };
+}
+
 function analyze(rows, lastHash, controlRows, controlHash) {
   const obs = rows.map((r,i)=>({
     index:i, value:r.payload.value, source_type:r.payload.source_type,
@@ -208,7 +249,10 @@ else {
     repositoryRoot: process.cwd()
   }) : null;
   const report=analyze(rows,lastHash,controls,controlHash);
-  if (preregistrationGate) report.preregistration_gate = preregistrationGate;
+  if (preregistrationGate) {
+    report.preregistration_gate = preregistrationGate;
+    report.target_dependence_diagnostics = targetDependenceDiagnostics(rows, controls, targetPatterns, options.matchMode);
+  }
   const text=JSON.stringify(report,null,2)+"\n";
   if(outputPath)writeFileSync(resolve(outputPath),text,{mode:0o600});
   console.log(text.trimEnd());
