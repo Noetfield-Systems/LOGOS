@@ -1,0 +1,13 @@
+{
+  "protocol": "LOGOS-G34-v1",
+  "model": "synchronous local averaging on fixed undirected graphs",
+  "interpretation_limit": "synthetic demonstration of topology-dependent relational convergence; not evidence of consciousness, cosmic information, synchronicity, or a universal physical law",
+  "parameters": { "n": 24, "steps": 320, "coupling": 0.25, "seed": 20261229 },
+  "initialVariance": 0.07887046586532237,
+  "summary": {
+    "isolated": { "componentCount": 24, "globalVariance": 0.07887046586532237, "withinComponentVariance": 0, "betweenComponentVariance": 0.07887046586532234, "varianceReduction": 0 },
+    "ring": { "componentCount": 1, "globalVariance": 0.000054895268515578765, "withinComponentVariance": 0.00005489526851557878, "betweenComponentVariance": 0, "varianceReduction": 0.9993039819416141 },
+    "twoCluster": { "componentCount": 2, "globalVariance": 0.007108440401889675, "withinComponentVariance": 4.085036636832587e-12, "betweenComponentVariance": 0.00710844039780463, "varianceReduction": 0.9098719612734645 },
+    "complete": { "componentCount": 1, "globalVariance": 3.0814879110195774e-33, "withinComponentVariance": 3.081487911019576e-33, "betweenComponentVariance": 0, "varianceReduction": 1 }
+  }
+}
