@@ -109,7 +109,7 @@ try{
   assert.throws(()=>run(focal,"analyze","--control",control,"--pattern","369","--match-mode","substring","--permutations","1000","--seed","12345"));
   assert.throws(()=>run(focal,"analyze","--control",control));
   assert.throws(()=>run(focal,"analyze","--control",control,"--pattern","369","--permutations","10"));
-  assert.throws(()=>run(resolve("observatory/private.jsonl"),"verify"));
+  assert.throws(()=>run(join(repoDir,"observatory","private.jsonl"),"verify"));
   const corrupted=readFileSync(focal,"utf8").replace('"value":"369-0"','"value":"369-X"');
   writeFileSync(focal,corrupted);assert.throws(()=>run(focal,"verify"));
   const numberFamily = ["111","112","113","311","116","611","119","911","118","818","828","898","136","137","999","35","36"];
