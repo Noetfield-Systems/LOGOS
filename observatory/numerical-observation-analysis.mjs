@@ -3,15 +3,18 @@
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { resolve } from "node:path";
+import { validateStudy } from "./G32-preregistration.mjs";
 
 const args = process.argv.slice(2), positional = [];
-const options = { control: null, pattern: null, patterns: null, matchMode: "substring", permutations: 10000, seed: 20261214 };
+const options = { control: null, manifest: null, closeout: null, pattern: null, patterns: null, matchMode: null, permutations: 10000, seed: 20261214 };
 for (let i = 0; i < args.length; i++) {
   const arg = args[i];
-  if (["--control", "--pattern", "--patterns", "--match-mode", "--permutations", "--seed"].includes(arg)) {
+  if (["--control", "--manifest", "--closeout", "--pattern", "--patterns", "--match-mode", "--permutations", "--seed"].includes(arg)) {
     const value = args[++i];
     if (value === undefined) throw new Error("Missing option value: " + arg);
     if (arg === "--control") options.control = value;
+    else if (arg === "--manifest") options.manifest = value;
+    else if (arg === "--closeout") options.closeout = value;
     else if (arg === "--pattern") options.pattern = value;
     else if (arg === "--patterns") options.patterns = value.split(",").map(x => x.trim());
     else if (arg === "--match-mode") options.matchMode = value;
@@ -25,11 +28,14 @@ if (!filePath || !["analyze", "verify"].includes(command) ||
     !Number.isInteger(options.permutations) || options.permutations < 100 ||
     !Number.isInteger(options.seed) ||
     (!!options.control !== (targetPatterns.length > 0)) ||
+    (!!options.control !== !!options.manifest) ||
+    (!!options.control !== !!options.closeout) ||
     (options.pattern !== null && options.patterns !== null) ||
-    !["exact", "substring"].includes(options.matchMode) ||
+    (options.control !== null && !["exact", "substring"].includes(options.matchMode)) ||
+    (options.matchMode !== null && !["exact", "substring"].includes(options.matchMode)) ||
     targetPatterns.some(x => typeof x !== "string" || x.length === 0) ||
     new Set(targetPatterns).size !== targetPatterns.length) {
-  throw new Error("Usage: <focal.jsonl> [analyze|verify] [private-output.json] [--control <control.jsonl> (--pattern <literal> | --patterns <comma-separated-literals>) [--match-mode exact|substring] --permutations 10000 --seed 20261214]");
+  throw new Error("Usage: <focal.jsonl> [analyze|verify] [private-output.json] [--control <control.jsonl> --manifest <private-manifest.json> --closeout <private-closeout.json> (--pattern <literal> | --patterns <comma-separated-literals>) --match-mode exact|substring --permutations 10000 --seed 20261214]");
 }
 const matchesTarget = value => options.matchMode === "exact"
   ? targetPatterns.includes(value)
@@ -42,6 +48,8 @@ function privatePath(path, label) {
 }
 const input = privatePath(filePath, "Private observation data");
 const controlPath = options.control ? privatePath(options.control, "Control observation data") : null;
+const manifestPath = options.manifest ? privatePath(options.manifest, "Private G32 manifest") : null;
+const closeoutPath = options.closeout ? privatePath(options.closeout, "Private G32 closeout") : null;
 if (outputPath) privatePath(outputPath, "G18 output");
 const sha = (x) => createHash("sha256").update(JSON.stringify(x)).digest("hex");
 function load(path) {
@@ -133,6 +141,47 @@ function permutation(focal, control) {
     ]
   };
 }
+function targetDependenceDiagnostics(focalRows, controlRows, literals, mode) {
+  const matchSet = row => literals.filter(target =>
+    mode === "exact" ? row.payload.value === target : row.payload.value.includes(target)
+  );
+  const summarize = rows => {
+    const sets = rows.map(matchSet);
+    const multi = sets.filter(set => set.length > 1).length;
+    const pairs = [];
+    for (let i = 0; i < literals.length; i += 1) {
+      for (let j = i + 1; j < literals.length; j += 1) {
+        const left = literals[i], right = literals[j];
+        const cooccurrences = sets.filter(set => set.includes(left) && set.includes(right)).length;
+        pairs.push({ left, right, cooccurrences });
+      }
+    }
+    return {
+      exposures: rows.length,
+      multi_target_exposures: multi,
+      multi_target_exposure_rate: rows.length ? multi / rows.length : null,
+      pairwise_cooccurrences: pairs
+    };
+  };
+  const literalContainmentPairs = [];
+  for (let i = 0; i < literals.length; i += 1) {
+    for (let j = i + 1; j < literals.length; j += 1) {
+      const left = literals[i], right = literals[j];
+      if (left.includes(right) || right.includes(left)) {
+        literalContainmentPairs.push({ left, right, relation: "literal_substring_containment" });
+      }
+    }
+  }
+  return {
+    unit: "one complete G17 value field (one exposure)",
+    match_mode: mode,
+    independence_assumed: false,
+    literal_containment_pairs: literalContainmentPairs,
+    focal: summarize(focalRows),
+    control: summarize(controlRows)
+  };
+}
+
 function analyze(rows, lastHash, controlRows, controlHash) {
   const obs = rows.map((r,i)=>({
     index:i, value:r.payload.value, source_type:r.payload.source_type,
@@ -190,7 +239,21 @@ function analyze(rows, lastHash, controlRows, controlHash) {
 const rows=load(input), lastHash=verify(rows), controls=controlPath?load(controlPath):null, controlHash=controls?verify(controls):null;
 if(command==="verify") console.log(JSON.stringify({valid:true,records:rows.length,last_hash:lastHash}));
 else {
-  const report=analyze(rows,lastHash,controls,controlHash), text=JSON.stringify(report,null,2)+"\n";
+  const preregistrationGate = controls ? validateStudy({
+    manifestPath,
+    closeoutPath,
+    focalPath: input,
+    controlPath,
+    targetLiterals: targetPatterns,
+    matchMode: options.matchMode,
+    repositoryRoot: process.cwd()
+  }) : null;
+  const report=analyze(rows,lastHash,controls,controlHash);
+  if (preregistrationGate) {
+    report.preregistration_gate = preregistrationGate;
+    report.target_dependence_diagnostics = targetDependenceDiagnostics(rows, controls, targetPatterns, options.matchMode);
+  }
+  const text=JSON.stringify(report,null,2)+"\n";
   if(outputPath)writeFileSync(resolve(outputPath),text,{mode:0o600});
   console.log(text.trimEnd());
 }
