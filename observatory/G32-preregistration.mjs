@@ -301,7 +301,7 @@ export function sealManifest(manifestPath, commitSha, repositoryRoot = process.c
   return manifest.registration_receipt;
 }
 
-export function createCloseout(manifestPath, focalPath, controlPath, focalEffort, controlEffort, closeoutPath, captureComplete = false) {
+export function createCloseout(manifestPath, focalPath, controlPath, focalEffort, controlEffort, closeoutPath, captureComplete = false, closedAt = new Date().toISOString()) {
   if (captureComplete !== true) {
     throw new Error("Closeout requires the explicit --capture-complete attestation that every eligible exposure was recorded.");
   }
@@ -318,7 +318,7 @@ export function createCloseout(manifestPath, focalPath, controlPath, focalEffort
     protocol_id: PROTOCOL_ID,
     study_id: manifest.study_id,
     manifest_sha256: manifest.manifest_sha256,
-    closed_at: new Date().toISOString(),
+    closed_at: closedAt,
     capture_complete: true,
     capture_attestation: "operator_attests_all_eligible_exposures_in_both_predeclared_windows_are_present",
     windows: {
