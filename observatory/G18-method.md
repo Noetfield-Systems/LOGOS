@@ -32,6 +32,8 @@ node observatory/numerical-observation-analysis.test.mjs
 
 The integrated pre-registration gate validates target-set and rule hashes, the hash-only Git receipt and its commit time, both planned windows, all observed/recorded timestamps, closeout exposure totals, raw log hashes, capture-completeness attestation, actual observation effort and exact source/capture-stratum coverage. A failed check aborts before the permutation p-value is calculated.
 
+The report also includes target-dependence diagnostics: literal containment pairs, multi-target exposure counts/rates, and pairwise co-occurrences in focal and control logs. No independence assumption or default scalar `rho` is imposed.
+
 For the prepare/seal/closeout lifecycle, see [G32 — Predeclared number-family frequency and context analysis](../experiments/G32-predeclared-number-family-frequency-protocol.md) and [G32 pre-registration utility](G32-preregistration.mjs).
 
 A complete-capture flag is an operator attestation; software cannot independently observe omitted real-world encounters. Git commit history supplies repository provenance, not a trusted timestamp authority. The permutation remains an observational focal/control comparison and requires exchangeability within the registered strata; temporal, source, geographic or repeated-source clustering may require a registered block/cluster design.
