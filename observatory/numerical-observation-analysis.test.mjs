@@ -39,13 +39,14 @@ try{
     value:i<hits?"369-"+i:"824-"+i,source_type:"vehicle_plate",capture_method:"direct"
   }));
   write(focal,chain(build(40,8,30)));write(control,chain(build(40,9,10)));
-  const argv=[focal,"analyze","--control",control,"--pattern","369","--permutations","4000","--seed","12345"];
+  const argv=[focal,"analyze","--control",control,"--pattern","369","--match-mode","substring","--permutations","4000","--seed","12345"];
   const compared=JSON.parse(run(...argv)), test=compared.conditional_pattern_test;
   assert.equal(compared.status,"source_stratified_focal_control_permutation");
   assert.equal(test.focal_pattern_hits,30);assert.equal(test.control_pattern_hits,10);
   assert.equal(test.shared_strata.length,1);assert.equal(test.excluded_focal_records,0);
   assert(test.two_sided_p_value<0.01);
   assert.equal(JSON.parse(run(...argv)).conditional_pattern_test.two_sided_p_value,test.two_sided_p_value);
+  assert.throws(()=>run(focal,"analyze","--control",control,"--pattern","369","--permutations","1000","--seed","12345"));
   assert.throws(()=>run(focal,"analyze","--control",control));
   assert.throws(()=>run(focal,"analyze","--control",control,"--pattern","369","--permutations","10"));
   assert.throws(()=>run(resolve("observatory/private.jsonl"),"verify"));
