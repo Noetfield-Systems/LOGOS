@@ -93,6 +93,9 @@ function validateDraft(draft) {
   }
   if (draft.protocol_id !== PROTOCOL_ID) throw new Error("protocol_id must be G32.");
   requireString(draft.study_id, "study_id");
+  if (draft.registered_at !== undefined && !isTimestamp(draft.registered_at)) {
+    throw new Error("registered_at must be an ISO-8601 timestamp with an explicit timezone.");
+  }
   if (!/^[A-Za-z0-9][A-Za-z0-9._-]{2,79}$/.test(draft.study_id)) {
     throw new Error("study_id must be 3–80 safe filename characters.");
   }
@@ -230,7 +233,18 @@ function verifyGitReceipt(manifest, repositoryRoot) {
   return { commit_at: commitAt, commit_sha: receipt.commit_sha };
 }
 
+function assertOutsideRepository(path, label, repositoryRoot) {
+  const root = resolve(repositoryRoot);
+  const full = resolve(path);
+  const rel = relative(root, full);
+  if (rel === "" || (!rel.startsWith(".." + sep) && rel !== ".." && !isAbsolute(rel))) {
+    throw new Error(label + " must remain outside the Git checkout.");
+  }
+}
+
 export function prepareManifest(draftPath, manifestPath, receiptOutputPath, repositoryRoot = process.cwd()) {
+  assertOutsideRepository(draftPath, "Private G32 draft", repositoryRoot);
+  assertOutsideRepository(manifestPath, "Private G32 manifest", repositoryRoot);
   const draft = loadJson(draftPath, "G32 draft");
   validateDraft(draft);
   const receiptPath = "observatory/preregistration-receipts/" + draft.study_id + ".json";
@@ -276,6 +290,9 @@ export function sealManifest(manifestPath, commitSha, repositoryRoot = process.c
   }
   const commitAt = gitOutput(["show", "-s", "--format=%cI", commitSha], repositoryRoot);
   if (!isTimestamp(commitAt)) throw new Error("Invalid Git commit timestamp.");
+  if (Date.parse(manifest.registered_at) > Date.parse(commitAt)) {
+    throw new Error("The prepared manifest timestamp is later than its registration commit.");
+  }
   const committedText = gitOutput(["show", commitSha + ":" + manifest.registration_receipt_path], repositoryRoot);
   const committedReceipt = JSON.parse(committedText);
   if (committedReceipt.protocol_id !== PROTOCOL_ID ||
@@ -301,7 +318,10 @@ export function sealManifest(manifestPath, commitSha, repositoryRoot = process.c
   return manifest.registration_receipt;
 }
 
-export function createCloseout(manifestPath, focalPath, controlPath, focalEffort, controlEffort, closeoutPath, captureComplete = false, closedAt = new Date().toISOString()) {
+export function createCloseout(manifestPath, focalPath, controlPath, focalEffort, controlEffort, closeoutPath, captureComplete = false, closedAt = new Date().toISOString(), repositoryRoot = process.cwd()) {
+  for (const [path, label] of [[manifestPath, "Private G32 manifest"], [focalPath, "Private focal log"], [controlPath, "Private control log"], [closeoutPath, "Private G32 closeout"]]) {
+    assertOutsideRepository(path, label, repositoryRoot);
+  }
   if (captureComplete !== true) {
     throw new Error("Closeout requires the explicit --capture-complete attestation that every eligible exposure was recorded.");
   }
@@ -371,7 +391,11 @@ export function validateStudy({ manifestPath, closeoutPath, focalPath, controlPa
       canonicalJson([...manifest.target_literals].sort()) !== canonicalJson([...targetLiterals].sort())) {
     throw new Error("CLI target literals or match mode differ from the frozen pre-registration.");
   }
+  if (!isTimestamp(manifest.registered_at)) throw new Error("Manifest registered_at timestamp is invalid.");
   const receipt = verifyGitReceipt(manifest, repositoryRoot);
+  if (Date.parse(manifest.registered_at) > Date.parse(receipt.commit_at)) {
+    throw new Error("Manifest registered_at is later than the hash-only registration commit.");
+  }
   const registeredAt = Date.parse(receipt.commit_at);
   const windows = manifest.windows;
   for (const key of ["focal", "control"]) {
