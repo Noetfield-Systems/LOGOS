@@ -66,6 +66,7 @@ function requireUniqueStringArray(value, field) {
 function manifestCore(manifest) {
   const core = { ...manifest };
   delete core.registration_receipt;
+  delete core.registered_at;
   delete core.manifest_sha256;
   return core;
 }
@@ -93,7 +94,7 @@ function validateDraft(draft) {
   }
   if (draft.protocol_id !== PROTOCOL_ID) throw new Error("protocol_id must be G32.");
   requireString(draft.study_id, "study_id");
-  if (draft.registered_at !== undefined && !isTimestamp(draft.registered_at)) {
+  if (draft.registered_at !== undefined && draft.registered_at !== null && !isTimestamp(draft.registered_at)) {
     throw new Error("registered_at must be an ISO-8601 timestamp with an explicit timezone.");
   }
   if (!/^[A-Za-z0-9][A-Za-z0-9._-]{2,79}$/.test(draft.study_id)) {
@@ -255,7 +256,8 @@ export function prepareManifest(draftPath, manifestPath, receiptOutputPath, repo
   const manifest = {
     schema_version: 1,
     ...draft,
-    registered_at: new Date().toISOString(),
+    registered_at: null,
+    prepared_at: new Date().toISOString(),
     match_algorithm: MATCH_ALGORITHM,
     registration_receipt_path: receiptPath,
     registration_receipt: null
@@ -290,9 +292,7 @@ export function sealManifest(manifestPath, commitSha, repositoryRoot = process.c
   }
   const commitAt = gitOutput(["show", "-s", "--format=%cI", commitSha], repositoryRoot);
   if (!isTimestamp(commitAt)) throw new Error("Invalid Git commit timestamp.");
-  if (Date.parse(manifest.registered_at) > Date.parse(commitAt)) {
-    throw new Error("The prepared manifest timestamp is later than its registration commit.");
-  }
+  if (!isTimestamp(commitAt)) throw new Error("Invalid Git registration commit timestamp.");
   const committedText = gitOutput(["show", commitSha + ":" + manifest.registration_receipt_path], repositoryRoot);
   const committedReceipt = JSON.parse(committedText);
   if (committedReceipt.protocol_id !== PROTOCOL_ID ||
@@ -307,6 +307,7 @@ export function sealManifest(manifestPath, commitSha, repositoryRoot = process.c
       throw new Error("Receipt commit must precede the " + key + " observation window.");
     }
   }
+  manifest.registered_at = commitAt;
   manifest.registration_receipt = {
     repository_full_name: REPO_FULL_NAME,
     path: manifest.registration_receipt_path,
@@ -393,8 +394,9 @@ export function validateStudy({ manifestPath, closeoutPath, focalPath, controlPa
   }
   if (!isTimestamp(manifest.registered_at)) throw new Error("Manifest registered_at timestamp is invalid.");
   const receipt = verifyGitReceipt(manifest, repositoryRoot);
-  if (Date.parse(manifest.registered_at) > Date.parse(receipt.commit_at)) {
-    throw new Error("Manifest registered_at is later than the hash-only registration commit.");
+  if (!isTimestamp(manifest.registered_at) ||
+      Date.parse(manifest.registered_at) !== Date.parse(receipt.commit_at)) {
+    throw new Error("Manifest registered_at must equal the sealed hash-only Git commit timestamp.");
   }
   const registeredAt = Date.parse(receipt.commit_at);
   const windows = manifest.windows;
