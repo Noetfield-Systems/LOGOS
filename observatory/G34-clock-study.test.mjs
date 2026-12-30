@@ -159,7 +159,7 @@ try {
   assert.ok(Number.isFinite(report.hypergeometric_upper_tail_p_value));
   assert.ok(report.hypergeometric_upper_tail_p_value >= 0 && report.hypergeometric_upper_tail_p_value <= 1);
 
-  const sourceRows = readFileSync(logPath, 'utf8').trim().split(/\\r?\\n/).map(line => JSON.parse(line));
+  const sourceRows = readFileSync(logPath, 'utf8').trim().split(/\r?\n/).map(line => JSON.parse(line));
   let previousHash = null;
   const missedRows = sourceRows.map((row, index) => {
     const { hash, ...body } = row;
@@ -176,7 +176,7 @@ try {
   });
   const missedLogPath = join(privateDir, 'missed-attempts.jsonl');
   const missedCloseoutPath = join(privateDir, 'missed-closeout.json');
-  writeFileSync(missedLogPath, missedRows.map(row => JSON.stringify(row)).join('\\n') + '\\n');
+  writeFileSync(missedLogPath, missedRows.map(row => JSON.stringify(row)).join('\n') + '\\n');
   createCloseout(manifestPath, schedulePath, missedLogPath, missedCloseoutPath, repo, closedAt);
   const missedReport = analyzeStudy(manifestPath, schedulePath, missedLogPath, missedCloseoutPath, repo);
   assert.equal(missedReport.status, 'descriptive_only_due_to_missed_attempts');
