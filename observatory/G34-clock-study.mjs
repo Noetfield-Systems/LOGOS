@@ -349,7 +349,7 @@ export function validateAttemptRecords(schedule, rows, requireComplete = true) {
       }
     } else if (row.status === 'missed') {
       requireString(row.missed_reason, 'missed_reason');
-      if (Date.parse(row.recorded_at) <= Date.parse(planned.planned_at)) throw new Error('A missed attempt must be recorded after its planned cue time.');
+      if (Date.parse(row.recorded_at) < Date.parse(planned.planned_at)) throw new Error('A missed attempt must be recorded after its planned cue time.');
       if (row.actual_at !== null || row.observed_value !== null) throw new Error('Missed attempts cannot contain an observed time/value.');
     } else {
       throw new Error('Unknown attempt status.');
