@@ -64,10 +64,10 @@ Reversing a digit sequence preserves the multiset of its digits. Therefore it ne
 | `314` | `413` | 8 | 8 | 99 = 9 × 11 |
 | `144` | `441` | 9 | 9 | 297 = 9 × 33 |
 
-For a base-10 integer (n=sum_{i=0}^{k}d_i10^i), because (10equiv1pmod 9),
+For a base-10 integer \(n=\sum_{i=0}^{k}d_i10^i\), because \(10\equiv1\pmod 9\),
 
-[
-nequivsum_{i=0}^{k}d_ipmod 9.
+\[
+n\equiv\sum_{i=0}^{k}d_i\pmod 9.
 ]
 
 Thus digit sum and digital root describe a residue class modulo 9. They are useful exact arithmetic summaries, but they compress many different integers into the same equivalence class. Equality of digital roots is much weaker than equality of values and does not identify a shared generator.
@@ -123,11 +123,11 @@ The public LOGOS corpus must not contain the Founder's private source images, ex
 
 A value can have a real documented use without that use explaining why a person encountered the value. The following associations are source-specific:
 
-- **34:** atomic number of selenium and the Fibonacci value (F_9=34); these facts are already analysed in R019.
+- **34:** atomic number of selenium and the Fibonacci value \(F_9=34\); these facts are already analysed in R019.
 - **113 and 114:** atomic numbers of nihonium (Nh) and flerovium (Fl), respectively; see R021 and the NIST/IUPAC periodic-table references there.
 - **311:** a North American N11 code used for municipal non-emergency services in participating jurisdictions; availability and exact service depend on jurisdiction. It is not a universal meaning of every occurrence of the string 311; see R025 and its CRTC source map.
-- **3.14:** a common finite decimal approximation to (pi). It is not (pi) itself.
-- **314:** appears as a rounded numerical value in the angular-frequency calculation (omega=2pi f) for a 50 Hz signal: (100piapprox314.159 mathrm{rad/s}). That is angular frequency in radians per second, not 314 Hz; see R021.
+- **3.14:** a common finite decimal approximation to \(\pi\). It is not \(\pi\) itself.
+- **314:** appears as a rounded numerical value in the angular-frequency calculation \(\omega=2\pi f\) for a 50 Hz signal: \(100\pi\approx314.159\ \mathrm{rad/s}\). That is angular frequency in radians per second, not 314 Hz; see R021.
 - **43, 411 and 413:** R028 treats these as members of the researcher's proposed string family and as reversal/transform partners where specified. No additional cultural, physical or administrative meaning is assigned here without a precise jurisdiction, source and claim.
 
 These mappings belong to different classification systems: number theory, the periodic table, telecommunications numbering and engineering. Their co-presence in a number atlas is a source-map, not evidence of a common energy or common cause.
@@ -142,14 +142,14 @@ Physical energy is a measurable quantity with a defined system and unit, such as
 
 ### 5.2 Frequency and resonance
 
-Frequency is the rate of a repetitive event, measured in hertz (Hz = s(^{-1})); a frequency claim therefore requires an actual periodic signal and a time base. Angular frequency is a different quantity, conventionally expressed in radians per second. A string such as `314` is not automatically 314 Hz, and `3.14` is not a measured oscillation.
+Frequency is the rate of a repetitive event, measured in hertz \(\mathrm{Hz}=\mathrm{s}^{-1}\); a frequency claim therefore requires an actual periodic signal and a time base. Angular frequency is a different quantity, conventionally expressed in radians per second. A string such as `314` is not automatically 314 Hz, and `3.14` is not a measured oscillation.
 
 For a photon, the established relation is:
 
-[
-E_gamma=h
-u,
-]
+\[
+E_\gamma=h\nu,
+\]
+
 
 where (h) is the Planck constant and (
 u) is the photon's frequency. This relation does not say that every number, every form of energy, or every subjective sense of resonance is a photon frequency. R017 gives the broader derivation and limits.
