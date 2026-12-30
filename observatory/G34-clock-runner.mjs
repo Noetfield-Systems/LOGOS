@@ -5,11 +5,10 @@
  * A clock attempt is timestamped when the operator submits the display value.
  */
 import { createInterface } from 'node:readline/promises';
-import { loadAndVerifyAttempts, validateAttemptRecords } from './G34-clock-study.mjs';
+import { appendAttempt, loadAndVerifyAttempts, validateAttemptRecords, validateSchedule } from './G34-clock-study.mjs';
 import { readFileSync, existsSync } from 'node:fs';
 import { resolve, relative, sep, isAbsolute } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { appendAttempt, validateSchedule } from './G34-clock-study.mjs';
 
 function privatePath(path, label, root) {
   const full=resolve(path), rel=relative(resolve(root),full);
@@ -26,11 +25,11 @@ export async function runClockSchedule(schedulePath,logPath,io={}) {
   const logFile=privatePath(logPath,'Private G34 attempt log',root);
   const schedule=JSON.parse(readFileSync(scheduleFile,'utf8'));
   validateSchedule(schedule);
+  const ask=io.ask;
   if(!ask && !io.input && !process.stdin.isTTY) throw new Error('G34 neutral-cue runner requires an interactive terminal.');
   const input=io.input??process.stdin, output=io.output??process.stdout;
   const now=io.now??(()=>Date.now());
   const wait=io.wait??delay;
-  const ask=io.ask;
   const existing=existsSync(logFile)?loadAndVerifyAttempts(logFile):{rows:[]};
   validateAttemptRecords(schedule,existing.rows,false);
   const ids=new Set(existing.rows.map(row=>row.attempt_id));
