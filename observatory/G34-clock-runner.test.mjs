@@ -92,7 +92,7 @@ try{
   assert.equal(missed.missed_this_run,1);
   assert.equal(loadAndVerifyAttempts(missedLogPath).rows[0].status,'missed');
 
-  assert.throws(()=>runClockSchedule(study.schedulePath,join(privateDir,'bad-manifest.json'),logPath,{
+  await assert.rejects(runClockSchedule(study.schedulePath,join(privateDir,'bad-manifest.json'),logPath,{
     repositoryRoot:repo,ask:async()=>'',now:()=>planned,wait:async()=>{},output:{write:()=>{}}
   }),/G34 manifest not found/);
 }finally{
