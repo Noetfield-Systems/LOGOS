@@ -76,6 +76,14 @@ assert.equal(synthetic.focal.substring_1111,1);
 assert.equal(synthetic.cluster_analysis.status,'cluster_level_observational_permutation');
 assert.ok(Number.isFinite(synthetic.cluster_analysis.permutation_p_value_two_sided));
 assert.equal(synthetic.cluster_analysis.bootstrap_replicates,1000);
+const effortMismatch=analyzeG34BData(focalSynthetic,controlSynthetic,syntheticConfig,3600,5000);
+assert.equal(effortMismatch.cluster_analysis.status,'descriptive_only_effort_mismatch');
+assert.equal(effortMismatch.cluster_analysis.inference_eligible,false);
+const oneClusterFocal=g17Rows(['111','222'],'onefocal',syntheticConfig.windows.focal.start_at);
+const oneClusterControl=g17Rows(['333','444'],'onecontrol',syntheticConfig.windows.control.start_at);
+const insufficient=analyzeG34BData(oneClusterFocal,oneClusterControl,syntheticConfig,3600,3600);
+assert.equal(insufficient.cluster_analysis.status,'descriptive_only_insufficient_independent_clusters');
+assert.equal(insufficient.cluster_analysis.permutation_p_value,null);
 
 const crossWindowDuplicate=g17Rows(['111','222'],'foc',syntheticConfig.windows.control.start_at);
 assert.throws(()=>analyzeG34BData(focalSynthetic,crossWindowDuplicate,syntheticConfig,3600,3600),/Each pseudonymous cluster tag/);
