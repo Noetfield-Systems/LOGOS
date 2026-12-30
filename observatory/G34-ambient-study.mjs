@@ -271,6 +271,21 @@ function mulberry32(seed) {
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
   };
 }
+function validateClusterIsolation(focalRows, controlRows) {
+  const allocation = new Map();
+  for (const [window, rows] of [['focal', focalRows], ['control', controlRows]]) {
+    for (const row of rows) {
+      const id = extractClusterId(row.payload);
+      const stratum = row.payload.source_type + '\u001f' + row.payload.capture_method;
+      const value = window + '\u001f' + stratum;
+      if (allocation.has(id) && allocation.get(id) !== value) {
+        throw new Error('Each pseudonymous cluster tag must belong to exactly one window and one source/capture stratum; use a new tag or a paired design.');
+      }
+      allocation.set(id, value);
+    }
+  }
+  return true;
+}
 function aggregateClusters(rows, windowId) {
   const clusters = new Map();
   for (const row of rows) {
@@ -434,6 +449,7 @@ export function analyzeAmbientStudy(manifestPath,focalPath,controlPath,closeoutP
   }
   rowsWithinWindow(focal.rows,manifest.windows.focal,'focal',manifest.sampling_plan);
   rowsWithinWindow(control.rows,manifest.windows.control,'control',manifest.sampling_plan);
+  validateClusterIsolation(focal.rows,control.rows);
   const a=aggregateClusters(focal.rows,'focal'), b=aggregateClusters(control.rows,'control');
   const keysA=new Set(a.map(c=>c.cluster_key)), keysB=new Set(b.map(c=>c.cluster_key));
   for(const key of keysA) if(keysB.has(key)) throw new Error('The same pseudonymous source cluster appears in both windows; use a paired protocol instead.');
@@ -465,6 +481,7 @@ export function appendG17ChainRecord(existingRows,payload,recordedAt=new Date().
 export function analyzeG34BData(focalRows,controlRows,manifest,effortA,effortB) {
   rowsWithinWindow(focalRows,manifest.windows.focal,'focal',manifest.sampling_plan);
   rowsWithinWindow(controlRows,manifest.windows.control,'control',manifest.sampling_plan);
+  validateClusterIsolation(focalRows,controlRows);
   const a=aggregateClusters(focalRows,'focal'),b=aggregateClusters(controlRows,'control');
   const keysA=new Set(a.map(c=>c.cluster_key)),keysB=new Set(b.map(c=>c.cluster_key));
   for(const key of keysA) if(keysB.has(key)) throw new Error('Same cluster appears in focal and control.');
