@@ -1,6 +1,6 @@
 # G35 — Prospective 3–4 numeric-family observation study
 
-**Protocol version:** 0.1 · 30 December 2026  
+**Protocol version:** 0.2 · 30 December 2026  
 **Status:** Design draft only; not preregistered, not field-executed, and no results. A G35-specific machine-verifiable registration/closeout gate is not yet implemented.  
 **Research note:** [R028 — The 3–4 numeric-pattern family](../research/28-the-3-4-numeric-pattern-family.md).  
 **Canonical observation instrument:** Existing [G17/G18 private recorder and analyzer](../observatory/README.md).  
@@ -14,7 +14,7 @@ A separate descriptive workstream documents predeclared digit reversals and deci
 
 ## 2. Frozen candidate family
 
-The current Founder-supplied literal set is:
+The current Founder-supplied literal set (expanded to version 0.2 before registration or field collection) is:
 
 [
 F={34,43,113,311,114,411,3.13,3.14,4.13,314,413}.
@@ -43,7 +43,7 @@ The following transformation families are fixed for the initial descriptive audi
 
 | Transformation | Predeclared relation |
 |---|---|
-| Digit reversal | `34↔43`, `113↔311`, `114↔411`, `314↔413` |
+| Digit reversal | `34↔43`, `113↔311`, `114↔411`, `314↔413`, `144↔441` |
 | Decimal-separator removal | `3.13→313`, `3.14→314`, `4.13→413` |
 | Reversal after decimal-separator removal | `3.14→314↔413←4.13` |
 | Palindrome diagnostic | `3.13→313`; the normalized digit string reads the same in either direction |
@@ -140,3 +140,10 @@ A null result does not erase a first-person experience or its reported meaning. 
 | Statistical, physical-energy or causal result | None claimed |
 
 **Decision:** G35 is a research design, not an executed experiment. Do not report results until the implementation dependency, study registration and prospective collection gates are complete.
+
+
+## 10. Version 0.2 amendment — 144 and 441
+
+On 30 December 2026, the Founder identified 144 as especially important and 441 as an occasional related value. They are added as two separate exact-field literals and as a predeclared reversal pair. The pair is mathematically distinctive in several exact ways: 144=12²=F₁₂; 441=21²; both have digit sum 9 and digital root 9; and 441−144=297=9×33. The equal digit sum/root is mechanically implied by digit reversal and is not counted as independent evidence. The square and Fibonacci properties are arithmetic classifications, not evidence of an energetic mechanism.
+
+This amendment predates G35 preregistration and field collection. No prior G35 results exist to be reanalysed. Freeze version 0.2 before preparing any manifest; after registration, any further target change requires a new version/study ID and must not overwrite the sealed family.
