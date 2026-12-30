@@ -101,10 +101,12 @@ Next empirical steps: acquire and checksum a suitable high-resolution river imag
 - No claim is made that the target family has already been observed more often than comparable strings; the question is now operationalized for a prospective study without publishing private records.
 
 
-## R027 / G34 — 111, 1111 and 11:11 (Phase 2 · 30 December 2026)
+## R027 / G34 — 111, 1111 and 11:11 (Phase 3 · 30 December 2026)
 
-- [R027](research/27-111-and-1111.md) adds the base-b consecutive-repunit coprimality identity; a source genealogy separating Virtue's 2008 online 3+1 rule, the *Angel Numbers 101* chunking rule, Walmsley's later 1111 page and Solara's clock-time Doorway stream; a five-experiment repdigit-psychology review; and exact 12h/24h clock-display base rates.
-- [G34 v2](experiments/G34-111-1111-observation-protocol.md) splits clock-display sampling (G34-A) from ambient number-bearing sources (G34-B). It forbids transferring the clock probability to plates, receipts, addresses or identifiers; preserves exact strings; reuses G17/G18 for ambient records; and leaves G32 unchanged.
-- [G34 clock baseline calculator](observatory/G34-clock-baseline.mjs) and deterministic tests are implemented. Commands: `node observatory/G34-clock-baseline.mjs 12h 365 1,5,10,20`, `node observatory/G34-clock-baseline.mjs 24h 365 1,5,10,20`, and `node observatory/G34-clock-baseline.test.mjs`.
-- Status: calculator and unit tests implemented; clock attempt-level collector/schedule generator and G34-specific registration/closeout are not implemented. Ambient source-specific nulls are not set. No Founder records, preregistration, field analysis or causal/physical result is claimed.
+- [R027](research/27-111-and-1111.md) consolidates exact arithmetic, source genealogy, repdigit psychology, physical-energy boundaries and the G34 measurement architecture.
+- [G34 v3](experiments/G34-111-1111-observation-protocol.md) separates clock-display sampling from ambient-number sources and documents each executable workflow.
+- G34-A: [clock study engine](observatory/G34-clock-study.mjs), schedule generation without replacement, IANA timezone/DST-aware actual-minute population, private hash-chained attempt capture, hash-only pre-registration receipt, commit-time seal, closeout and exact finite-population hypergeometric analysis.
+- G34-B: [ambient study engine](observatory/G34-ambient-study.mjs), G17 chain validation, fixed exact target family 111/1111, pseudonymous independent cluster requirements, source/capture stratification, cluster-level permutation, cluster bootstrap interval, effort gate, and hash-only preregistration.
+- [G34-A tests](observatory/G34-clock-study.test.mjs) and [G34-B tests](observatory/G34-ambient-study.test.mjs) include DST, exact matching, receipt sealing, record integrity, closeout and tamper tests. [G34 validation workflow](.github/workflows/g34-validation.yml) targets Node 26 Active LTS.
+- Remaining operational gaps: no always-on clock notification runner; no real observation windows, receipts, private datasets or field analysis. Source-generation nulls for a particular ambient class must be justified by its own sampling process. No Founder observation result or causal/physical claim is made.
 
