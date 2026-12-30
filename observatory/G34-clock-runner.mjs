@@ -9,6 +9,7 @@ import { appendAttempt, loadAndVerifyAttempts, validateAttemptRecords, validateS
 import { readFileSync, existsSync } from 'node:fs';
 import { resolve, relative, sep, isAbsolute } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { execFileSync } from 'node:child_process';
 
 function privatePath(path, label, root) {
   const full=resolve(path), rel=relative(resolve(root),full);
@@ -16,6 +17,48 @@ function privatePath(path, label, root) {
     throw new Error(label+' must remain outside the Git checkout.');
   }
   return full;
+}
+
+const NEUTRAL_NOTIFICATION_TITLE = 'LOGOS G34 research';
+const NEUTRAL_NOTIFICATION_BODY = 'A scheduled clock observation is due. Check your selected clock, then enter the exact displayed value in the open G34 terminal.';
+
+function appleScriptString(value) {
+  return '"' + value.replace(/\\/g, '\\\\').replace(/"/g, '\\"').replace(/\r?\n/g, ' ') + '"';
+}
+export function sendNativeCue(platform = process.platform, notify = execFileSync) {
+  try {
+    if (platform === 'darwin') {
+      const script = 'display notification ' + appleScriptString(NEUTRAL_NOTIFICATION_BODY) +
+        ' with title ' + appleScriptString(NEUTRAL_NOTIFICATION_TITLE);
+      notify('osascript', ['-e', script], { stdio: 'ignore', timeout: 5000 });
+      return { sent: true, platform, method: 'osascript' };
+    }
+    if (platform === 'win32') {
+      const ps = [
+        'Add-Type -AssemblyName System.Windows.Forms',
+        '$title = ' + JSON.stringify(NEUTRAL_NOTIFICATION_TITLE),
+        '$body = ' + JSON.stringify(NEUTRAL_NOTIFICATION_BODY),
+        '[void][System.Windows.Forms.MessageBox]::Show($body,$title,[System.Windows.Forms.MessageBoxButtons]::OK,[System.Windows.Forms.MessageBoxIcon]::Information)'
+      ].join('; ');
+      const encoded = Buffer.from(ps, 'utf16le').toString('base64');
+      notify('powershell.exe', ['-NoLogo', '-NoProfile', '-NonInteractive', '-EncodedCommand', encoded],
+        { stdio: 'ignore', timeout: 60000 });
+      return { sent: true, platform, method: 'windows-message-box' };
+    }
+    if (platform === 'linux') {
+      notify('notify-send', ['--app-name=LOGOS G34', '--urgency=normal', NEUTRAL_NOTIFICATION_TITLE, NEUTRAL_NOTIFICATION_BODY],
+        { stdio: 'ignore', timeout: 5000 });
+      return { sent: true, platform, method: 'notify-send' };
+    }
+    return { sent: false, platform, reason: 'unsupported platform; terminal cue remains available' };
+  } catch (error) {
+    return {
+      sent: false,
+      platform,
+      reason: 'native notification unavailable; terminal cue remains available',
+      error: error?.code ?? error?.message ?? 'notification command failed'
+    };
+  }
 }
 function delay(ms) { return new Promise(resolvePromise=>setTimeout(resolvePromise,Math.max(0,Math.min(ms,60000)))); }
 
@@ -32,11 +75,12 @@ export async function runClockSchedule(schedulePath,manifestPath,logPath,io={}) 
   const input=io.input??process.stdin, output=io.output??process.stdout;
   const now=io.now??(()=>Date.now());
   const wait=io.wait??delay;
+  const notify=io.notify??(()=>sendNativeCue());
   const existing=existsSync(logFile)?loadAndVerifyAttempts(logFile):{rows:[]};
   validateAttemptRecords(schedule,existing.rows,false);
   const ids=new Set(existing.rows.map(row=>row.attempt_id));
   const rl=ask?null:createInterface({input,output});
-  let observed=0,missed=0,already=0;
+  let observed=0,missed=0,already=0,notificationsSent=0,notificationsUnavailable=0;
   try {
     for(const attempt of schedule.attempts) {
       if(ids.has(attempt.attempt_id)) { already+=1; continue; }
@@ -63,6 +107,9 @@ export async function runClockSchedule(schedulePath,manifestPath,logPath,io={}) 
         missed+=1; ids.add(attempt.attempt_id);
         continue;
       }
+      const notification=notify();
+      if(notification?.sent) notificationsSent+=1;
+      else notificationsUnavailable+=1;
       output.write('\u0007\nG34 check now. Look at your selected clock and enter the exact displayed time as shown. Do not inspect the private schedule.\n');
       let answer='';
       try {
@@ -100,7 +147,7 @@ export async function runClockSchedule(schedulePath,manifestPath,logPath,io={}) 
   } finally {
     if(rl) rl.close();
   }
-  const summary={study_id:schedule.study_id,attempts_total:schedule.attempts.length,already_recorded:already,observed_this_run:observed,missed_this_run:missed,remaining:schedule.attempts.length-ids.size};
+  const summary={study_id:schedule.study_id,attempts_total:schedule.attempts.length,already_recorded:already,observed_this_run:observed,missed_this_run:missed,native_notifications_sent:notificationsSent,native_notifications_unavailable:notificationsUnavailable,remaining:schedule.attempts.length-ids.size};
   output.write(JSON.stringify(summary,null,2)+'\n');
   return summary;
 }
