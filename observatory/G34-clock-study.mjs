@@ -90,7 +90,8 @@ export function displayValueAt(timestamp, timeZone, displayFormat) {
   const hour24 = Number(parts.hour);
   const minute = Number(parts.minute);
   const hour = displayFormat === '12h' ? ((hour24 + 11) % 12) + 1 : hour24;
-  return String(hour).padStart(2, '0') + ':' + String(minute).padStart(2, '0');
+  const hourText = displayFormat === '12h' ? String(hour) : String(hour).padStart(2, '0');
+  return hourText + ':' + String(minute).padStart(2, '0');
 }
 function minuteAligned(value, field) {
   if (!isTimestamp(value) || Date.parse(value) % 60000 !== 0) {
