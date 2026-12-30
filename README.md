@@ -181,7 +181,7 @@ All outputs are bounded, reproducible experiments. No Founder observation datase
 
 ### G34-A runner and timezone reproducibility
 
-- [Neutral cue runner](observatory/G34-clock-runner.mjs) now verifies the sealed pre-registration manifest before prompting, keeps future timestamps private, records observed/missed attempts, and avoids duplicate prompts on restart. It is an interactive process, not a persistent OS notification service.
+- [Neutral cue runner](observatory/G34-clock-runner.mjs) verifies the sealed pre-registration manifest before prompting, keeps future timestamps private, records observed/missed attempts, and avoids duplicate prompts on restart. It emits native cues on Windows/macOS/Linux, with a terminal fallback; it is manually launched and does not install itself as a background service or provide an Android client.
 - Schedule metadata includes Node, ICU and tzdb versions; schedule validation requires the same ICU/tzdb environment, because time-zone rules alter the actual local 11:11 population.
 - The 2026 British Columbia switch to permanent UTC−7 Pacific Time is covered in the R027 timezone note. The G34 regression tests cover Vancouver's permanent-time transition and the autumn DST fallback in New York.
 

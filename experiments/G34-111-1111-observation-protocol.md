@@ -345,7 +345,7 @@ G34-A includes schedule generation, exact attempt recording, closeout and analys
 node observatory/G34-clock-runner.mjs /private/G34-clock-schedule.json /private/G34-clock-manifest.json /private/G34-clock-attempts.jsonl
 ~~~
 
-The runner verifies the seal, keeps future sample times hidden, prompts only when each sample is due, records responses and missed checks, and safely skips previously recorded attempt IDs on restart. It requires the process to remain running and a live operator; it does not install persistent desktop/mobile notifications or run as a background service. A terminal process or external reminder that reveals future target times would weaken the design. If the registered time is missed, it is recorded as missed; never reconstruct a result from memory.
+At each due cue it attempts a native notification on Windows (PowerShell information dialog), macOS (AppleScript notification), or Linux (the `notify-send` utility). The notification text is neutral: it does not reveal the scheduled timestamp, target number or future schedule. If the native mechanism is unavailable, the runner falls back to a terminal bell and prompt. The runner verifies the seal, keeps future sample times hidden, records responses and missed checks, and safely skips previously recorded attempt IDs on restart. It is a manually launched foreground process; it does not install itself at login or provide an Android client. Keep the process running and a live operator available throughout the registered window. A terminal process or external reminder that reveals future target times would weaken the design. If the registered time is missed, it is recorded as missed; never reconstruct a result from memory.
 
 ## 10. G34-B — executable source-specific ambient-number analysis
 
@@ -446,7 +446,7 @@ The analysis verifies G17 hash chains, exact registered windows, source/capture 
 | G34-A append-only attempt hash chain and strict local-minute validation | Implemented |
 | G34-A complete-capture closeout and hypergeometric analysis | Implemented |
 | G34-A missed-attempt fail-closed rule | Implemented |
-| G34-A neutral interactive cue runner | Implemented; no always-on OS notification service or mobile client |
+| G34-A neutral interactive cue runner | Implemented with native Windows/macOS/Linux cues and terminal fallback; process must be launched manually; no Android client |
 | G34-B exact literal source-specific sampling plan | Implemented as a configurable pre-registration schema |
 | G34-B cluster-level stratified permutation and bootstrap interval | Implemented |
 | G34-B source-type/capture stratification, cluster separation and effort gate | Implemented |

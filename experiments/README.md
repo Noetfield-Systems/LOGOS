@@ -261,4 +261,4 @@ node observatory/G34-clock-baseline.test.mjs
 **Status:** both research instruments and synthetic tests are implemented. No real G34 window is registered or executed; all private schedules, manifests, attempt logs, G17 records and reports remain outside the Git checkout. No Founder observations or result are claimed.
 
 
-The G34-A operator-facing prompt runner is [G34-clock-runner.mjs](../observatory/G34-clock-runner.mjs). It requires a sealed private manifest and intentionally never prints future scheduled timestamps. It runs interactively and is not a persistent mobile/desktop notification service.
+The G34-A operator-facing cue runner is [G34-clock-runner.mjs](../observatory/G34-clock-runner.mjs). It requires a sealed private manifest and never prints future scheduled timestamps. It uses native Windows/macOS/Linux desktop cues when available, with a terminal fallback; it is manually launched, foreground and not an Android app or auto-start service.
