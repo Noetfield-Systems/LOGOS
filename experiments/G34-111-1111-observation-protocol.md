@@ -446,7 +446,7 @@ The analysis verifies G17 hash chains, exact registered windows, source/capture 
 | G34-A append-only attempt hash chain and strict local-minute validation | Implemented |
 | G34-A complete-capture closeout and hypergeometric analysis | Implemented |
 | G34-A missed-attempt fail-closed rule | Implemented |
-| G34-A neutral interactive cue runner | Implemented; no always-on OS notification service or mobile client |
+| G34-A neutral interactive cue runner | Implemented with native Windows/macOS/Linux cues and terminal fallback; process must be launched manually; no Android client |
 | G34-B exact literal source-specific sampling plan | Implemented as a configurable pre-registration schema |
 | G34-B cluster-level stratified permutation and bootstrap interval | Implemented |
 | G34-B source-type/capture stratification, cluster separation and effort gate | Implemented |
