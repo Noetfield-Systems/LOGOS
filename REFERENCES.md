@@ -198,3 +198,24 @@ See [R024](research/24-daoist-stoic-observer-practice.md) for the comparative me
 
 See [R025](research/25-number-families-35-36-136-137-999.md) for the exact arithmetic, jurisdiction distinctions, and source-status table. See [G32](experiments/G32-predeclared-number-family-frequency-protocol.md) for the prospective recurrence study.
 
+
+
+## R027 — 111, 1111, 11:11, modern numerology and perceived recurrence
+
+- Wolfram MathWorld, [Repunit](https://mathworld.wolfram.com/Repunit.html): base-(b) repunit definition and ((b^n-1)/(b-1)) formula.
+- Stanford Encyclopedia of Philosophy, [Pythagoreanism](https://plato.stanford.edu/entries/pythagoreanism/): scholarly treatment of number doctrine, Tetractys and source issues.
+- F. M. Cornford (1923), [“Mysticism and Science in the Pythagorean Tradition”](https://doi.org/10.1017/S0009838800014774), *The Classical Quarterly* 17(1), 1–12.
+- Andrew Gregory (2015), [“The Pythagoreans: number and numerology”](https://discovery.ucl.ac.uk/id/eprint/1529408/1/Pythagoreans-number%26numerology.pdf): historical criticism of later attributions and modern numerological practices.
+- Doreen Virtue, [*Angel Numbers*](https://books.google.com/books?id=aVzynQEACAAJ), Hay House, 2005: bibliographic record of a popular contemporary angel-number guide.
+- Doreen Virtue, [“Angel Numbers”](https://spiritlibrary.com/doreen-virtue/angel-numbers), published 5 July 2008: primary practitioner source for the interpretation of 111.
+- Solara / NVisible, [The 11:11 Doorway](https://1111doorway.org/) and [11:11 Questions](https://nvisible.com/1111/Questions.html): primary sources for that movement's modern Doorway narrative; not independent verification of a physical portal.
+- Dictionary.com, [Angel Number](https://www.dictionary.com/culture/pop-culture/angel-number): secondary source on the modern term and its popularization.
+- Astrology.com, [1111 Angel Number Meaning](https://www.astrology.com/numerology/angel-numbers/1111-meaning), and Numerology.com, [Master Numbers](https://www.numerology.com/articles/about-numerology/master-numbers/): examples of contemporary interpretations and non-uniform rules.
+- NIST, [Joule](https://www.nist.gov/glossary-term/26261): SI unit of energy, work and heat.
+- Ben Zimmer (2019), [“Frequency illusion” in the OED](https://languagelog.ldc.upenn.edu/nll/?p=42180): history and definition of the selective-attention term.
+- Raymond S. Nickerson (1998), [“Confirmation Bias: A Ubiquitous Phenomenon in Many Guises”](https://doi.org/10.1037/1089-2680.2.2.175), *Review of General Psychology* 2(2), 175–220.
+- Jennifer A. Whitson and Adam D. Galinsky (2008), [“Lacking control increases illusory pattern perception”](https://doi.org/10.1126/science.1159845), *Science* 322(5898), 115–117; [PubMed record](https://pubmed.ncbi.nlm.nih.gov/18832647/) records a 10 December 2026 erratum, [PMID 43165693](https://pubmed.ncbi.nlm.nih.gov/43165693/), whose correction text remains to be inspected.
+- Jeremy Genovese (2017), [“A Test of Numerology: Do Birth Numbers Predict Nobel Prize Winners?”](https://www.jasnh.com/pdf/Vol13-No2-article2.pdf), *Journal of Articles in Support of the Null Hypothesis* 13(2). This tests birth-number prediction, not 111/1111 sightings or all numerological systems.
+
+See [R027](research/27-111-and-1111.md) for source roles, evidence levels, claim boundaries and the full synthesis. See [G34](experiments/G34-111-1111-observation-protocol.md) for the prospective observation protocol.
+
