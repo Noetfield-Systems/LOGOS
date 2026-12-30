@@ -290,7 +290,7 @@ function aggregateClusters(rows, windowId) {
   const clusters = new Map();
   for (const row of rows) {
     const p = row.payload;
-    const id = p.source_type + '\u001f' + p.capture_method + '\u001f' + extractClusterId(p);
+    const id = extractClusterId(p);
     if (!clusters.has(id)) clusters.set(id, {
       cluster_key: id, source_type: p.source_type, capture_method: p.capture_method,
       exposures: 0, exact_hits: 0, substring_hits: 0, hits_111: 0, hits_1111: 0
