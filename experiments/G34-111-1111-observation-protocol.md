@@ -209,3 +209,238 @@ A p-value or low model probability does not establish an external message, causa
 | Statistical or causal findings | None |
 
 **No personal observation data were imported, inferred or published.** G34 v2 is an upgraded design and a tested mathematical baseline calculator; it is not an executed human observation study.
+
+
+
+
+
+---
+
+# G34 version 3 — complete instrumented protocol
+
+**Phase 3 implementation record · 30 December 2026**
+
+G34 now has two executable but independent instruments. The clock stream and the ambient-number stream must never be pooled.
+
+## 9. G34-A — executable clock schedule, preregistration, attempt log and analysis
+
+Files:
+- [G34 clock instrument](../observatory/G34-clock-study.mjs)
+- [G34 clock end-to-end tests](../observatory/G34-clock-study.test.mjs)
+- [G34 simple baseline calculator](../observatory/G34-clock-baseline.mjs)
+- [G34 baseline tests](../observatory/G34-clock-baseline.test.mjs)
+
+### 9.1 Statistical model
+
+The current G34-A instrument samples unique absolute UTC minute slots **without replacement** from one preregistered time interval. Each sampled instant is converted to local wall-clock display using the registered IANA time zone and 12-hour/24-hour format. The instrument enumerates all eligible minute slots in the actual UTC window, so spring-forward and fall-back days are represented by their real number of instants rather than an assumed 1,440 local minutes.
+
+Let:
+- \(M\) be the total eligible UTC minute slots in the registered window;
+- \(T\) be those slots whose registered local display is exactly 11:11;
+- \(n\) be the number of unique minute slots selected;
+- \(x\) be the number of valid observed 11:11 displays.
+
+Under uniform sampling without replacement:
+
+\[
+X\sim\operatorname{Hypergeometric}(M,T,n)
+\]
+
+\[
+E[X]=n\frac{T}{M}.
+\]
+
+The primary inferential statistic is the exact finite-population upper-tail probability \(P(X\ge x)\). It is not a binomial approximation. The output also provides the observed proportion, expected count, observed/expected ratio and a Wilson interval for the completed observations.
+
+This probability model is conditional on the actual UTC window, time zone and display format. It does not model unscheduled clock checks or any ambient number-bearing source.
+
+### 9.2 Schedule generation
+
+Create a private JSON config outside the Git checkout. Example schema:
+
+~~~json
+{
+  "study_id": "g34-clock-study-001",
+  "start_at": "2027-01-10T08:00:00.000Z",
+  "end_at": "2027-02-10T08:00:00.000Z",
+  "time_zone": "America/Vancouver",
+  "display_format": "12h",
+  "checks": 60,
+  "max_delay_seconds": 30
+}
+~~~
+
+Start and end must be explicit-offset ISO-8601 timestamps aligned to exact UTC minute boundaries. Supported window length is up to 400 days; the maximum schedule size is 100,000 attempts. The sample uses a cryptographic random seed and Floyd's uniform sampling algorithm without replacement. The seed is retained only in the private schedule; a SHA-256 commitment and schedule digest are included in the hash-only public receipt.
+
+~~~sh
+node observatory/G34-clock-study.mjs schedule /private/G34-clock-config.json /private/G34-clock-schedule.json
+~~~
+
+Do not publish or commit the private config, schedule, random seed or attempt file.
+
+### 9.3 Hash-only preregistration and seal
+
+Prepare the private manifest and the hash-only receipt at the exact repository path shown by the command:
+
+~~~sh
+node observatory/G34-clock-study.mjs prepare /private/G34-clock-schedule.json /private/G34-clock-manifest.json "$PWD"
+~~~
+
+Commit and push **only** the receipt file, before the start of the registered window:
+
+~~~sh
+git add observatory/preregistration-receipts/G34-g34-clock-study-001.json
+git commit -m "preregister G34-A clock study"
+git push
+~~~
+
+Use the exact resulting receipt commit SHA to seal the private manifest:
+
+~~~sh
+node observatory/G34-clock-study.mjs seal /private/G34-clock-manifest.json <receipt-commit-sha> "$PWD"
+~~~
+
+The seal verifies the committed receipt contents and checks that the Git committer timestamp precedes the registered window. Git commit time is repository provenance, not a trusted third-party timestamp authority. If a stronger external timestamp is required, use an independent RFC 3161 or equivalent timestamping service and preserve its receipt separately.
+
+### 9.4 Attempt capture
+
+For each scheduled attempt, record exactly one result. Example successful check:
+
+~~~sh
+node observatory/G34-clock-study.mjs record /private/G34-clock-schedule.json /private/G34-clock-attempts.jsonl G34A-000001 2027-01-10T08:00:12.000Z 12:00
+~~~
+
+Example missed check:
+
+~~~sh
+node observatory/G34-clock-study.mjs record /private/G34-clock-schedule.json /private/G34-clock-attempts.jsonl G34A-000002 --missed "Device unavailable"
+~~~
+
+The actual timestamp must be within the registered delay tolerance and within the same local displayed minute as the scheduled sample. The displayed value is validated against the registered time zone and display format. Duplicate attempt IDs, wrong values and out-of-window attempts are rejected. Every attempt, including a missed one, has to be represented in the hash-chained private log.
+
+### 9.5 Closeout and analysis
+
+After the registered window ends:
+
+~~~sh
+node observatory/G34-clock-study.mjs closeout /private/G34-clock-manifest.json /private/G34-clock-schedule.json /private/G34-clock-attempts.jsonl /private/G34-clock-closeout.json "$PWD"
+node observatory/G34-clock-study.mjs analyze /private/G34-clock-manifest.json /private/G34-clock-schedule.json /private/G34-clock-attempts.jsonl /private/G34-clock-closeout.json "$PWD"
+~~~
+
+Closeout verifies every scheduled attempt has exactly one observed or missed entry, validates the registration receipt, and commits raw-log hashes into the private closeout. Analysis revalidates the manifest, seed, exact schedule, Git receipt, attempt provenance, hash chain and closeout digest.
+
+**Fail-closed rule:** if any scheduled attempt is missed, the tool suppresses the inferential p-value and reports descriptive results and missingness only. This avoids pretending that potentially non-random missing checks are random non-hits. A complete schedule and all completed observations are required for the registered hypergeometric test.
+
+### 9.6 Operational limitation
+
+G34-A includes schedule generation, exact attempt recording, closeout and analysis. It does not yet include an always-on desktop/mobile notification service. The operator must arrange neutral, non-target-revealing prompts from the private schedule and keep the schedule itself concealed until each cue. A terminal process or external reminder that reveals future target times would weaken the design. If the registered time is missed, record it as missed; never reconstruct a result from memory.
+
+## 10. G34-B — executable source-specific ambient-number analysis
+
+Files:
+- [G34-B ambient instrument](../observatory/G34-ambient-study.mjs)
+- [G34-B end-to-end tests](../observatory/G34-ambient-study.test.mjs)
+- [G17 recorder and G18 context](../observatory/README.md)
+
+### 10.1 Fixed primary endpoint
+
+G34-B fixes the exact primary literals to:
+
+\[
+T_{G34B}=\{\texttt{"111"},\texttt{"1111"}\}.
+\]
+
+The primary exposure-level outcome is one if a complete observed field exactly equals either target. Exact 1111 is not an exact 111 match. Substring outcomes are separately descriptive: 1111 contains the substring 111, so one field may match both substrings. Substring overlap is never treated as two independent exposures or as a second confirmatory test.
+
+### 10.2 Source-generation and sampling rule
+
+A user must freeze:
+- eligible exposure definition;
+- focal and control windows of equal planned duration;
+- allowed G17 source types and capture methods;
+- one independent sampling-cluster definition;
+- the maximum permitted difference in focal/control observation effort;
+- stopping and multiplicity rules;
+- analysis seed, permutation count and bootstrap count.
+
+There is no universal ambient-number probability. A four-digit integer draw, a receipt total, a licence plate and an address do not share a default uniform sample space. G34-B therefore does not assign a generic chance rate to 111 or 1111.
+
+### 10.3 Independent cluster unit
+
+Every G17 record must carry exactly one pseudonymous tag in related_tags with the form:
+
+~~~json
+"related_tags": ["g34-cluster:opaque-token"]
+~~~
+
+Use a random or otherwise non-identifying token representing the predeclared independent sampling cluster (for example, a receipt batch or a source-day unit). Repeated exposures within the same unit share the same tag. Do not use names, full licence plates, account numbers, phone numbers, addresses, routes or third-party identifiers as cluster tags.
+
+A cluster cannot appear in both focal and control windows under this unpaired protocol. If the same physical source must be measured in both windows, design a paired protocol rather than reusing G34-B's unpaired permutation test.
+
+The analysis aggregates records into clusters within each source-type × capture-method stratum. A stratum is eligible for inference only when it has at least two independent clusters in both windows. Other strata are reported as excluded. If no eligible stratum remains, or actual effort differs by more than the preregistered limit, the report is descriptive only.
+
+### 10.4 Cluster-level inference
+
+The primary inferential method permutes focal/control labels among independent clusters within each common source/capture stratum, preserving the number of clusters in each window. The statistic is the exposure-weighted, source-stratified difference in exact-family hit rates (focal minus control). The report includes:
+- exact hits by token and family;
+- substring counts and overlap diagnostics;
+- exposures and cluster counts by window;
+- included and excluded source/capture strata;
+- observed weighted rate difference;
+- two-sided cluster-label permutation p-value;
+- cluster bootstrap 95% percentile interval;
+- actual observation effort and its relative difference.
+
+This is an observational comparison. Its null requires independent clusters and exchangeability of cluster outcomes across the matched windows within each declared stratum. The permutation does not randomize real-world exposure or establish causation. If the cluster definition is not defensible, the correct result is descriptive only.
+
+### 10.5 G34-B commands
+
+The config JSON stays private. It must identify protocol_id G34, stream G34-B-ambient, exact targets ["111","1111"], equal-duration focal/control windows, sampling_plan, permutations, bootstrap_replicates, analysis_seed, stopping_rule and multiple_testing_plan.
+
+Prepare the manifest and hash-only receipt:
+
+~~~sh
+node observatory/G34-ambient-study.mjs prepare /private/G34B-config.json /private/G34B-manifest.json "$PWD"
+~~~
+
+Commit and push only the hash-only receipt under observatory/preregistration-receipts/, before either window begins. Then seal:
+
+~~~sh
+node observatory/G34-ambient-study.mjs seal /private/G34B-manifest.json <receipt-commit-sha> "$PWD"
+~~~
+
+After complete focal/control G17 logs have been recorded, create the closeout with positive actual effort seconds and the explicit capture-complete attestation:
+
+~~~sh
+node observatory/G34-ambient-study.mjs closeout /private/G34B-manifest.json /private/focal.jsonl /private/control.jsonl 3600 3600 /private/G34B-closeout.json "$PWD" --capture-complete
+~~~
+
+Generate the private analysis report:
+
+~~~sh
+node observatory/G34-ambient-study.mjs analyze /private/G34B-manifest.json /private/focal.jsonl /private/control.jsonl /private/G34B-closeout.json "$PWD" /private/G34B-report.json
+~~~
+
+The analysis verifies G17 hash chains, exact registered windows, source/capture eligibility, cluster tags, focal/control cluster separation, receipt, closeout, raw-log hashes and effort. Reports contain counts and statistical summaries only; they do not export the original values, cluster tags or personal notes.
+
+## 11. Integrated completion gates and known limits
+
+| Component | Implementation status |
+|---|---|
+| R027 mathematical, historical, psychological and claim-boundary synthesis | Complete for current source review; not a final theory of meaning |
+| G34-A timezone-aware UTC minute population and DST-aware target counting | Implemented |
+| G34-A cryptographic-seed, uniform no-replacement schedule | Implemented |
+| G34-A public hash-only receipt / private manifest / Git pre-window seal | Implemented |
+| G34-A append-only attempt hash chain and strict local-minute validation | Implemented |
+| G34-A complete-capture closeout and hypergeometric analysis | Implemented |
+| G34-A missed-attempt fail-closed rule | Implemented |
+| G34-A notification/alert runner | Not implemented; use neutral external prompts without exposing future target times |
+| G34-B exact literal source-specific sampling plan | Implemented as a configurable pre-registration schema |
+| G34-B cluster-level stratified permutation and bootstrap interval | Implemented |
+| G34-B source-type/capture stratification, cluster separation and effort gate | Implemented |
+| G34-B real source-generation model for a particular plate, receipt or address system | Must be specified for that source; not universal |
+| Real observation windows, preregistration receipts and field records | None supplied |
+| Personal observation results | None analysed or claimed |
+
+**Completion boundary:** G34 is now a complete, executable research instrument for its declared clock and ambient observational questions. The empirical study itself remains unexecuted because no real focal/control observation windows or private records have been supplied. Implementation completeness must not be confused with an empirical finding.
+
