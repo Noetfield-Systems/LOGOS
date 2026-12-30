@@ -101,9 +101,10 @@ Next empirical steps: acquire and checksum a suitable high-resolution river imag
 - No claim is made that the target family has already been observed more often than comparable strings; the question is now operationalized for a prospective study without publishing private records.
 
 
-## R027 / G34 — 111, 1111 and 11:11 (30 December 2026)
+## R027 / G34 — 111, 1111 and 11:11 (Phase 2 · 30 December 2026)
 
-- [R027](research/27-111-and-1111.md) audits the exact decimal arithmetic and repunit structure, traces documented classical number symbolism separately from modern 11:11 and angel-number movements, evaluates what “energy” can mean physically, and summarizes psychological candidate mechanisms with source-quality caveats.
-- [G34](experiments/G34-111-1111-observation-protocol.md) defines a prospective observation design for the exact strings **111, 1111, 11:11**. It reuses G17/G18, does not modify G32's frozen target family, and keeps private observations outside Git.
-- Status: source-backed dossier complete for this phase; G34 is not preregistered or executed. G34-specific machine-verifiable registration/closeout must be implemented before any confirmatory focal/control inference. No Founder observation dataset or causal/physical result is claimed.
+- [R027](research/27-111-and-1111.md) adds the base-b consecutive-repunit coprimality identity; a source genealogy separating Virtue's 2008 online 3+1 rule, the *Angel Numbers 101* chunking rule, Walmsley's later 1111 page and Solara's clock-time Doorway stream; a five-experiment repdigit-psychology review; and exact 12h/24h clock-display base rates.
+- [G34 v2](experiments/G34-111-1111-observation-protocol.md) splits clock-display sampling (G34-A) from ambient number-bearing sources (G34-B). It forbids transferring the clock probability to plates, receipts, addresses or identifiers; preserves exact strings; reuses G17/G18 for ambient records; and leaves G32 unchanged.
+- [G34 clock baseline calculator](observatory/G34-clock-baseline.mjs) and deterministic tests are implemented. Commands: `node observatory/G34-clock-baseline.mjs 12h 365 1,5,10,20`, `node observatory/G34-clock-baseline.mjs 24h 365 1,5,10,20`, and `node observatory/G34-clock-baseline.test.mjs`.
+- Status: calculator and unit tests implemented; clock attempt-level collector/schedule generator and G34-specific registration/closeout are not implemented. Ambient source-specific nulls are not set. No Founder records, preregistration, field analysis or causal/physical result is claimed.
 

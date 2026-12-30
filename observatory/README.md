@@ -82,3 +82,18 @@ For the separate embedded-string outcome, use the same inputs with `--match-mode
 
 The focal and control logs must contain all eligible number-bearing observations under the same capture rules, not only target matches. Both logs and all output JSON remain outside the Git checkout. See [G32](../experiments/G32-predeclared-number-family-frequency-protocol.md).
 
+
+
+## G34 — clock-display probability baseline
+
+[G34 protocol](../experiments/G34-111-1111-observation-protocol.md) separates clock-time sampling from ambient number observations. The calculator [G34-clock-baseline.mjs](G34-clock-baseline.mjs) gives the per-check probability, expected count, probability of at least one target check, and 50% / 95% sample-size thresholds for a fixed 12-hour or 24-hour digital display.
+
+Run:
+
+~~~sh
+node observatory/G34-clock-baseline.mjs 12h 365 1,5,10,20
+node observatory/G34-clock-baseline.mjs 24h 365 1,5,10,20
+node observatory/G34-clock-baseline.test.mjs
+~~~
+
+The model assumes independent, uniform sampling over the 1,440 minute-of-day slots and a fixed display format. It is not a schedule generator, observation collector or inferential test of actual field data. Do not use it for routine or target-conditioned checks, or as a probability model for licence plates, receipts, addresses or other ambient numeric sources. The calculator's tests use synthetic deterministic inputs only; no Founder data is involved.

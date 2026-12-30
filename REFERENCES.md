@@ -219,3 +219,19 @@ See [R025](research/25-number-families-35-36-136-137-999.md) for the exact arith
 
 See [R027](research/27-111-and-1111.md) for source roles, evidence levels, claim boundaries and the full synthesis. See [G34](experiments/G34-111-1111-observation-protocol.md) for the prospective observation protocol.
 
+
+
+## R027 / G34 — Phase-2 additions: repdigits, source genealogy and clock base rates
+
+- OEIS, [A010785 — Repdigit numbers](https://oeis.org/A010785): mathematical term and repdigit sequence reference.
+- Honda, H., Matsunaga, S. & Ueda, K. (2020), [“Special Number or a Mere Numerical Array? Effect of Repdigits on Judgments and Choices”](https://doi.org/10.3389/fpsyg.2020.01551), *Frontiers in Psychology* 11:1551. Five behavioural experiments on subjective preference, rarity and probability judgments; not a study of angelic messages or personal sightings.
+- Doreen Virtue, [“Angel Numbers”](https://spiritlibrary.com/doreen-virtue/angel-numbers), Spirit Library: primary practitioner page containing the 111 entry and its separate four-digit rule (first three digits plus last digit).
+- Doreen Virtue, *Angel Numbers 101: The Meaning of 111, 123, 444, and Other Number Sequences* (Hay House, 2008), [Google Books bibliographic record](https://books.google.com/books?id=VubWMoeco1cC): source for its 0–999 reference list and multi-part sequence guidance. The accessible text reviewed in R027 was a third-party-hosted scan; the official bibliographic record is linked here.
+- Joanne Walmsley, [Angel Number 1111](https://sacredscribesangelnumbers.blogspot.com/2012/08/angel-number-1111.html): practitioner page, first posted in 2012 and later revised; primary evidence for her current interpretation.
+- KnowTheAngels Editorial Team (25 September 2026), [Why Do People Keep Seeing 1111, and How Is It Interpreted?](https://knowtheangels.com/angel-numbers/1111/): recent secondary source map comparing Virtue, Walmsley, Solara and numerology readings; not peer-reviewed historical authority.
+- Solara / NVisible, [The 11:11 Doorway](https://1111doorway.org/): primary source for the movement's clock-time / Doorway account.
+- Walter D. Pullen, archived Usenet repost, [“The Next Major Planetary Activation — 11:11 January 11, 1992”](https://www.v-j-enterprises.com/gate1111.html), timestamped 11 November 1991: contemporaneous evidence that the activation announcement circulated by that date; not proof of sole origin.
+- Ben Zimmer (2019), [“Frequency illusion” in the OED](https://languagelog.ldc.upenn.edu/nll/?p=42180): account of Arnold Zwicky's term and selective-attention phenomenon.
+- Whitson & Galinsky (2008), [“Lacking control increases illusory pattern perception”](https://doi.org/10.1126/science.1159845): retain with the December 10, 2026 PubMed erratum flag already recorded under R027; inspect the correction before relying on the original paper without qualification.
+
+The R027 and G34 files distinguish primary practitioner sources, secondary source genealogy, mathematical references and empirical psychology. Do not treat any one source category as authority for another.
