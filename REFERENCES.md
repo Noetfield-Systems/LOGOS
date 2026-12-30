@@ -232,7 +232,7 @@ See [R027](research/27-111-and-1111.md) for source roles, evidence levels, claim
 - Solara / NVisible, [The 11:11 Doorway](https://1111doorway.org/): primary source for the movement's clock-time / Doorway account.
 - Walter D. Pullen, archived Usenet repost, [“The Next Major Planetary Activation — 11:11 January 11, 1992”](https://www.v-j-enterprises.com/gate1111.html), timestamped 11 November 1991: contemporaneous evidence that the activation announcement circulated by that date; not proof of sole origin.
 - Ben Zimmer (2019), [“Frequency illusion” in the OED](https://languagelog.ldc.upenn.edu/nll/?p=42180): account of Arnold Zwicky's term and selective-attention phenomenon.
-- Whitson & Galinsky (2008), [“Lacking control increases illusory pattern perception”](https://doi.org/10.1126/science.1159845): retain with the December 10, 2026 PubMed erratum flag already recorded under R027; inspect the correction before relying on the original paper without qualification.
+- Whitson & Galinsky (2008), [“Lacking control increases illusory pattern perception”](https://doi.org/10.1126/science.1159845): its [10 December 2026 erratum](https://pubmed.ncbi.nlm.nih.gov/43165693/) is indexed by PubMed (DOI 10.1126/science.aeo7900). The full correction text was not available in the reviewed indexed records; do not rely on the original report without checking the publisher's notice.
 
 The R027 and G34 files distinguish primary practitioner sources, secondary source genealogy, mathematical references and empirical psychology. Do not treat any one source category as authority for another.
 
