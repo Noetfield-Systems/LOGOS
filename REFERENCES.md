@@ -251,3 +251,13 @@ The R027 and G34 files distinguish primary practitioner sources, secondary sourc
 - National Research Council Canada, [Time zones and daylight saving time](https://www.cnrc.canada.ca/en/certifications-evaluations-standards/canadas-official-time/time-zones-daylight-saving-time): official current summary of Canadian time standards, including B.C. Pacific Time at UTC−7 year-round.
 - G34 timezone regression coverage uses the IANA America/New_York zone for the conventional autumn fallback; the clock engine reads timezone rules from the registered runtime's ICU/tzdb version.
 
+## R028 / G35 — The 3–4 numeric-pattern family
+
+- National Institute of Standards and Technology (NIST), [SP 330 — The International System of Units (SI), Section 2](https://www.nist.gov/pml/special-publication-330/sp-330-section-2): SI defining constants and unit relationships, including the Planck constant.
+- NIST, [SI Units — Time](https://www.nist.gov/pml/owm/si-units-time): hertz as cycles per second and its equivalence to s⁻¹.
+- NIST, [Glossary: Frequency](https://csrc.nist.gov/glossary/term/frequency): frequency as the rate of a repetitive event and reciprocal of its period.
+- Aoyama Gakuin University, [Discrete Mathematics I — Modular Arithmetic](https://www.sw.it.aoyama.ac.jp/2025/Math1/lecture13.html): digit sums and digital roots as congruence modulo b−1.
+- Simmons, J. P., Nelson, L. D. & Simonsohn, U. (2011), [“False-positive psychology: undisclosed flexibility in data collection and analysis allows presenting anything as significant”](https://doi.org/10.1177/0956797611417632), *Psychological Science* 22(11), 1359–1366.
+- Gelman, A. & Loken, E. (2013), [“The garden of forking paths: why multiple comparisons can be a problem”](https://stat.columbia.edu/~gelman/research/unpublished/forking.pdf): researcher degrees of freedom and data-dependent analytic choices.
+
+R028 uses these references for unit definitions, modular arithmetic and confirmatory-design safeguards. They do not validate a universal symbolic meaning or a physical-energy interpretation of any number string.
