@@ -1,12 +1,12 @@
 # R028 — The 3–4 numeric-pattern family: arithmetic, representations, energy claims and testable recurrence
 
 **Research note R028 · 30 December 2026 · Founder-originated research question; AI-assisted source audit**  
-**Status:** Exploratory mathematical and methodological synthesis. No private Founder observation dataset is included; no recurrence-rate, physical-energy or causal result is claimed.  
+**Status:** Exploratory mathematical and methodological synthesis; the 144/441 extension is a dated addendum to the initial family. No private Founder observation dataset is included; no recurrence-rate, physical-energy or causal result is claimed.  
 **Related work:** [R017 — Mass, energy, quantum frequency and the observer](17-quantum-energy-frequency-and-observer.md) · [R019 — Number 34](19-number-34.md) · [R020 — Common Reference Theory](20-common-reference-theory.md) · [R021 — Extended numerical atlas](21-extended-numerical-atlas.md) · [R022 — Lived pattern observations](22-lived-pattern-and-signal-observations.md) · [R025 — Numerical families](25-number-families-35-36-136-137-999.md) · [G17/G18 — Private observation and analysis](../observatory/README.md) · [G35 — Prospective study protocol](../experiments/G35-3-4-numeric-pattern-study-protocol.md).
 
 ## Abstract
 
-The Founder has proposed a recurring numerical family organized around the digits **3** and **4**, including the strings `34`, `43`, `113`, `311`, `114`, `411`, `3.13`, `3.14`, `4.13`, `314` and `413`. The Founder describes this family as carrying particular energetic significance.
+The Founder has proposed a recurring numerical family organized around the digits **3** and **4**, including the strings `34`, `43`, `113`, `311`, `114`, `411`, `3.13`, `3.14`, `4.13`, `314`, `413`, `144` and `441`. The Founder describes this family as carrying particular energetic significance.
 
 R028 separates five questions that must not be collapsed:
 
@@ -28,7 +28,7 @@ R028 records the Founder-supplied family as a research input. It does not publis
 
 ### 2.1 Founder-supplied literal set
 
-The current proposed family is:
+The current proposed family (expanded by Founder direction on 30 December 2026; not yet preregistered) is:
 
 [
 F={34,43,113,311,114,411,3.13,3.14,4.13,314,413}.
@@ -73,7 +73,31 @@ Thus digit sum and digital root describe a residue class modulo 9. They are usef
 
 For decimal strings such as `3.14`, the table's arithmetic is calculated only after explicitly removing the punctuation to obtain the digit string `314`. This is a custom string normalization, not the ordinary integer digital root of the real number 3.14. The rule must be frozen before confirmatory analysis.
 
-### 2.4 A useful negative distinction
+### 2.4 The 144 ↔ 441 pair: reversal, square structure and Fibonacci position
+
+The Founder identifies **144** as a particularly important member of the wider family and reports that **441** also appears at times. Their relationship has several exact mathematical properties:
+
+| Property | 144 | 441 |
+|---|---:|---:|
+| Digit reversal | `144` ↔ `441` | Exact reversal pair |
+| Prime factorization | (2^4\times3^2) | (3^2\times7^2) |
+| Perfect-square form | (12^2) | (21^2) |
+| Digit sum | 9 | 9 |
+| Decimal digital root | 9 | 9 |
+
+Additional exact relations:
+
+[
+441-144=297=9\times33=3^3\times11.
+]
+
+The square roots, 12 and 21, are themselves digit reversals. Under the standard Fibonacci indexing (F_0=0, F_1=1), **144 is (F_{12})**. These are exact number-theoretic properties; the Fibonacci fact applies to 144 and does not imply that 441 is a Fibonacci number.
+
+As with the other reversal pairs, the identical digit sums and digital roots are a consequence of preserving the same three digits. They are not independent pieces of statistical evidence. The square and Fibonacci classifications are separate exact properties, but their appearance in a dossier does not explain why a person encounters either string.
+
+The Founder describes 144 (and sometimes 441) as especially significant within the proposed pattern family. This is retained as a Founder-reported salience/meaning statement. No physical energy, frequency, symbolic universality or causal mechanism is inferred from the arithmetic.
+
+### 2.5 A useful negative distinction
 
 `3.13` and `3.14` become `313` and `314) under decimal-separator removal. They are adjacent integer strings, their digit sums are 7 and 8, and their digital roots differ. The proposed family therefore does not reduce to one universal digital-root class. R028 preserves both matching and non-matching relationships rather than selecting only the equalities.
 
@@ -85,7 +109,7 @@ The new family overlaps with established LOGOS work:
 |---|---|---|
 | [R019 — Number 34](19-number-34.md) | 34's factorization, Fibonacci position, digital root, selenium/element-34 association, historical and symbolic source boundaries | Adds 43 as an explicitly defined reversal comparison; does not repeat the full 34 dossier |
 | [R021 — Extended numerical atlas](21-extended-numerical-atlas.md) | 3.14 as a finite approximation to (pi); 314 as an integer; 314.159 rad/s as (100pi) for a 50 Hz system; 114 and 313 in scientific/historical contexts | Connects those source-backed entries to the Founder-supplied 3–4 string family while preserving unit and source boundaries |
-| [R025 — Number families](25-number-families-35-36-136-137-999.md) | 113 as atomic number 113, 311 in the North American N11 service-code context, and exact arithmetic for the listed integers | Adds the reversal pairing 113↔311 and extends the set with 411, 413 and decimal forms |
+| [R025 — Number families](25-number-families-35-36-136-137-999.md) | 113 as atomic number 113, 311 in the North American N11 service-code context, and exact arithmetic for the listed integers | Adds the reversal pairing 113↔311 and extends the set with 411, 413, decimal forms and the 144↔441 pair |
 | [R017 — Quantum energy and frequency](17-quantum-energy-frequency-and-observer.md) | Distinguishes (E=mc^2), photon (E=h
 u), mass-equivalent energy, measured frequency and observer interpretations | Supplies the physical-science boundary for the phrase “energetic numbers” |
 | [R022 — Lived pattern observations](22-lived-pattern-and-signal-observations.md) | Separates numerical observations, external signal states and first-person phenomenology | Preserves the Founder's subjective energetic interpretation as a separate report, not an observed physical quantity |
@@ -175,7 +199,7 @@ Use the existing G17 private recorder. Preserve the original string, decimal poi
 
 ### Phase 2 — Separate outcomes
 
-- **Primary:** exact full-field hits to the predeclared literal family.
+- **Primary:** exact full-field hits to the predeclared 13-string literal family.
 - **Secondary:** literal-substring hits, reported separately from exact-field hits.
 - **Structural/descriptive:** reversal, decimal-separator normalization, palindrome, digit sum and digital-root relations. These are derived attributes, not replacements for the original source strings.
 - **Phenomenological:** contemporaneous personal meaning or felt salience, if voluntarily reported.
@@ -225,3 +249,8 @@ Report the complete denominator, all non-target records, missingness, effort, so
 | Recurrence-rate or causal result | None claimed |
 
 **Conclusion:** LOGOS now has a precise, source-bounded research object: a Founder-specified 3–4 string family and a small set of explicit transformations. Its arithmetic structure is established; whether it is unusually recurrent, subjectively salient in a repeatable way, or related to a measurable physical process remains open. The next legitimate step is a privacy-preserving, predeclared study—not an assumption that a numerical resemblance already proves an energetic mechanism.
+
+
+### Addendum · 30 December 2026 — 144 and 441
+
+The Founder identified 144 as one of the most important numbers in the family and 441 as an occasional related value. They are added to the exploratory family and to the proposed G35 target list before any G35 field collection or preregistration. The arithmetic and evidence boundaries are documented in §2.4. This is a prospective protocol amendment, not a new observation from the order-tracker screenshot and not evidence of a physical-energy mechanism.
