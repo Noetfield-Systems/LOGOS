@@ -167,3 +167,10 @@ All outputs are bounded, reproducible experiments. No Founder observation datase
 ## QUANTUM LEAP mathematical / structural interface
 
 [R026 — QUANTUM LEAP and LOGOS](research/26-quantum-leap-structural-interface.md) maps QL's human state/history/input/context questions to LOGOS state-space, matrix, operator, nonlinear-dynamics, invariant, and model-comparison methods. It reuses R020, R022, G17/G18 and G27 rather than creating duplicate observation or N-of-1 systems. The note contains no private daily records and makes no claim that a mathematical analogy establishes a shared human/physical mechanism.
+
+
+## 111, 1111 and repeated-number observation
+
+- [R027 — 111 and 1111: mathematical structure, historical symbolism, contemporary numerology and perceived recurrence](research/27-111-and-1111.md) separates exact arithmetic, historical sources, modern 11:11/angel-number interpretations, physical energy claims and psychological candidate mechanisms.
+- [G34 — Prospective 111 / 1111 / 11:11 observation protocol](experiments/G34-111-1111-observation-protocol.md) reuses G17/G18 and preserves exact strings. It is a protocol proposal only; no personal observations have been imported and no statistical result is claimed.
+
