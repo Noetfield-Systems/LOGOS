@@ -423,8 +423,12 @@ export function analyzeAmbientStudy(manifestPath,focalPath,controlPath,closeoutP
     closeout.study_id!==manifest.study_id || closeout.manifest_sha256!==manifest.manifest_sha256 ||
     closeout.focal.log_sha256!==focal.raw_sha256 || closeout.control.log_sha256!==control.raw_sha256 ||
     closeout.focal.records!==focal.rows.length || closeout.control.records!==control.rows.length ||
-    closeout.capture_complete!==true || !isTimestamp(closeout.closed_at) ||
+    closeout.capture_complete!==true ||
+    closeout.capture_attestation!=='operator_attests_all_eligible_exposures_in_both_registered_windows_are_present' ||
+    !isTimestamp(closeout.closed_at) ||
     Date.parse(closeout.closed_at)<Math.max(Date.parse(manifest.windows.focal.end_at),Date.parse(manifest.windows.control.end_at)) ||
+    !Number.isFinite(closeout.focal.effort_seconds) || closeout.focal.effort_seconds<=0 ||
+    !Number.isFinite(closeout.control.effort_seconds) || closeout.control.effort_seconds<=0 ||
     closeout.focal.last_hash!==focal.last_hash || closeout.control.last_hash!==control.last_hash) {
     throw new Error('G34-B closeout does not match manifest and raw G17 logs.');
   }
