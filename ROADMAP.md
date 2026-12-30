@@ -99,3 +99,11 @@ Next empirical steps: acquire and checksum a suitable high-resolution river imag
 - G18 now accepts a comma-separated predeclared family through --patterns and supports --match-mode exact or substring. Exact whole-field hits are separate from embedded-substring hits; single-pattern behavior remains compatible.
 - G32 defines the primary exact-family and secondary substring-family frequency comparisons using matched, complete G17 logs and shared source/capture strata. G32 is prospective only: no observation windows, preregistration, Founder records or results.
 - No claim is made that the target family has already been observed more often than comparable strings; the question is now operationalized for a prospective study without publishing private records.
+
+
+## R027 / G34 — 111, 1111 and 11:11 (30 December 2026)
+
+- [R027](research/27-111-and-1111.md) audits the exact decimal arithmetic and repunit structure, traces documented classical number symbolism separately from modern 11:11 and angel-number movements, evaluates what “energy” can mean physically, and summarizes psychological candidate mechanisms with source-quality caveats.
+- [G34](experiments/G34-111-1111-observation-protocol.md) defines a prospective observation design for the exact strings **111, 1111, 11:11**. It reuses G17/G18, does not modify G32's frozen target family, and keeps private observations outside Git.
+- Status: source-backed dossier complete for this phase; G34 is not preregistered or executed. G34-specific machine-verifiable registration/closeout must be implemented before any confirmatory focal/control inference. No Founder observation dataset or causal/physical result is claimed.
+

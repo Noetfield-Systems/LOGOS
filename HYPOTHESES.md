@@ -26,3 +26,9 @@ These propositions organize inquiry; they are not validated claims.
 | H20 | A predeclared functional/customer-need reference may predict recurring need and product-manifestation structures across independently documented businesses beyond copying, shared exposure, common causes, shared constraints and chance. | G33 same-market cohort comparison, frozen need/feature ontology, development and cohort-overlap audit, blinded coding, baseline comparison and held-out business/cohort testing. |
 
 H10 and H11 include open philosophical possibilities. H12–H20 are prospective empirical hypotheses, not findings. H19 tests a predeclared observation-rate question; it does not presume a shared mechanism or assign meaning to an individual encounter. H18 is a test of a specific traffic-engineering account for signal-state observations, not a universal explanation for every report. H15–H17 and H20 belong to the Common Reference Theory programme (R020); H16 is the stronger informational hypothesis and must not be inferred from ordinary structural convergence. H20 tests commercial need/reference prediction and does not treat different-domain analogies as one market cohort. Do not infer them from H01–H11. Preserve contradictions and null findings.
+
+
+| H21 | In prospectively sampled, matched observation windows, the exact strings **111, 1111 and 11:11** may show different occurrence rates after accounting for source type, capture method, observation effort and complete eligible exposure. | G34 frozen exact-string protocol; full non-target denominator; separate substring analysis; G34-compatible registration/closeout; cluster-aware analysis and independent replication. |
+
+H21 is a prospective observation-rate hypothesis only. It does not presume an angelic message, manifestation effect, physical energy, shared information field or causal mechanism. G34 is not preregistered or executed, and it must not silently expand or replace G32/H19.
+
