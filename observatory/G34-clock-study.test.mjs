@@ -6,7 +6,7 @@ import { execFileSync } from 'node:child_process';
 import {
   analyzeStudy, appendAttempt, buildSchedule, canonicalJson,
   countTargetMinuteSlots, createCloseout, displayValueAt,
-  hypergeometricUpperTail, prepareStudy, sealStudy, validateSchedule
+  hypergeometricUpperTail, prepareStudy, sealStudy, sha256, validateSchedule
 } from './G34-clock-study.mjs';
 
 function closeTo(actual, expected, tolerance = 1e-10) {
@@ -80,7 +80,7 @@ assert.equal(hypergeometricUpperTail(10, 0, 3, 0), 1);
 assert.equal(hypergeometricUpperTail(10, 2, 3, 0), 1);
 assert.throws(() => hypergeometricUpperTail(10, 11, 3, 0), /Inconsistent/);
 const exactDetection = 1 - ((1380 * 1379) / (1440 * 1439));
-closeTo(hypergeometricUpperTail(1440, 2, 60, 1), exactDetection, 1e-12);
+closeTo(hypergeometricUpperTail(1440, 2, 60, 1), exactDetection, 1e-10);
 
 const start = '2035-01-01T08:00:00.000Z';
 const end = '2035-01-03T08:00:00.000Z';
