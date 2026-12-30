@@ -84,6 +84,16 @@ const noCluster=[appendG17ChainRecord([],{
 },'2035-01-01T00:00:05.000Z')];
 assert.throws(()=>analyzeG34BData(noCluster,controlSynthetic,syntheticConfig,3600,3600),/exactly one g34-cluster/);
 
+const crossStratumFirst=appendG17ChainRecord([],{
+  observed_at:'2035-01-01T00:00:00.000Z',value:'111',source_type:'receipt',capture_method:'direct',
+  related_tags:['g34-cluster:shared-cluster']
+},'2035-01-01T00:00:05.000Z');
+const crossStratumSecond=appendG17ChainRecord([crossStratumFirst],{
+  observed_at:'2035-01-01T00:01:00.000Z',value:'222',source_type:'document',capture_method:'direct',
+  related_tags:['g34-cluster:shared-cluster']
+},'2035-01-01T00:01:05.000Z');
+assert.throws(()=>analyzeG34BData([crossStratumFirst,crossStratumSecond],controlSynthetic,syntheticConfig,3600,3600),/exactly one window and one source\/capture stratum/);
+
 const root=mkdtempSync(join(tmpdir(),'g34-ambient-test-'));
 const repo=join(root,'repo'), privateDir=join(root,'private');
 mkdirSync(privateDir,{recursive:true}); setupRepo(repo);
