@@ -178,7 +178,8 @@ export function buildSchedule(config, options = {}) {
     protocol_id: PROTOCOL_ID,
     stream: 'G34-A-clock',
     study_id: config.study_id,
-    generated_at: (options.generatedAt ?? new Date()).toISOString(),
+    generated_at: options.generatedAt instanceof Date ? options.generatedAt.toISOString() : (options.generatedAt ?? new Date().toISOString()),
+    runtime: { node: process.version, icu: process.versions.icu ?? null, tzdb: process.versions.tz ?? null },
     time_zone: config.time_zone,
     display_format: config.display_format,
     target_display: MATCH_LITERAL,
@@ -340,6 +341,7 @@ export function validateAttemptRecords(schedule, rows, requireComplete = true) {
       if (!isTimestamp(row.actual_at) || typeof row.observed_value !== 'string') throw new Error('Observed attempt is missing its actual time/value.');
       const delay = Math.abs(Date.parse(row.actual_at) - Date.parse(planned.planned_at)) / 1000;
       if (Date.parse(row.actual_at) < Date.parse(planned.planned_at) ||
+          Date.parse(row.actual_at) < Date.parse(schedule.start_at) || Date.parse(row.actual_at) >= Date.parse(schedule.end_at) ||
           delay > schedule.sampling.max_delay_seconds ||
           displayValueAt(row.actual_at, schedule.time_zone, schedule.display_format) !==
           displayValueAt(planned.planned_at, schedule.time_zone, schedule.display_format) ||
@@ -407,6 +409,7 @@ export function appendAttempt(schedulePath, logPath, attemptId, result, reposito
     const actualMinute = displayValueAt(result.actual_at, schedule.time_zone, schedule.display_format);
     const delay = Math.abs(Date.parse(result.actual_at) - Date.parse(attempt.planned_at)) / 1000;
     if (Date.parse(result.actual_at) < Date.parse(attempt.planned_at) ||
+        Date.parse(result.actual_at) < Date.parse(schedule.start_at) || Date.parse(result.actual_at) >= Date.parse(schedule.end_at) ||
         delay > schedule.sampling.max_delay_seconds || plannedMinute !== actualMinute) {
       throw new Error('Actual observation must occur within the registered delay and the same local displayed minute.');
     }
@@ -429,6 +432,17 @@ export function appendAttempt(schedulePath, logPath, attemptId, result, reposito
   mkdirSync(dirname(resolve(logPath)), { recursive: true });
   appendFileSync(logPath, JSON.stringify(row) + '\n', { flag: 'a' });
   return row;
+}
+export function verifySealedStudy(manifestPath, schedule, repositoryRoot = process.cwd()) {
+  ensurePrivatePath(manifestPath, 'Private G34 manifest', repositoryRoot);
+  validateSchedule(schedule);
+  const manifest = readJson(manifestPath, 'G34 manifest');
+  validateManifest(manifest);
+  verifyReceipt(manifest, repositoryRoot);
+  if (manifest.study_id !== schedule.study_id || manifest.schedule_sha256 !== schedule.schedule_sha256) {
+    throw new Error('Sealed manifest does not match this private schedule.');
+  }
+  return { study_id: manifest.study_id, manifest_sha256: manifest.manifest_sha256, registered_at: manifest.registered_at };
 }
 function validateManifest(manifest) {
   if (manifest.protocol_id !== PROTOCOL_ID || manifest.stream !== 'G34-A-clock' ||
