@@ -61,7 +61,7 @@ export async function runClockSchedule(schedulePath,logPath,io={}) {
         missed+=1; ids.add(attempt.attempt_id);
         continue;
       }
-      output.write('\u0007\nG34 check now. Look at your selected clock and enter only the displayed time (for example 1:11 or 11:11). Do not inspect the private schedule.\n');
+      output.write('\u0007\nG34 check now. Look at your selected clock and enter the exact displayed time as shown. Do not inspect the private schedule.\n');
       let answer='';
       try {
         answer=(ask?await ask():await rl.question('Displayed time, or MISSED:reason: ')).trim();
