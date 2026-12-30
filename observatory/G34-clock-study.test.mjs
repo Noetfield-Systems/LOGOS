@@ -63,6 +63,7 @@ assert.equal(ordinary.total_minute_slots, 1440);
 assert.equal(ordinary.target_minute_slots, 2);
 assert.equal(displayValueAt('2026-12-01T19:11:00.000Z', 'America/Vancouver', '12h'), '11:11');
 assert.equal(displayValueAt('2026-12-01T19:11:00.000Z', 'America/Vancouver', '24h'), '11:11');
+assert.equal(displayValueAt('2026-12-01T09:11:00.000Z', 'America/Vancouver', '12h'), '1:11');
 
 const pop = 10, targets = 2, draws = 3;
 closeTo(hypergeometricUpperTail(pop, targets, draws, 1), 8 / 15);
