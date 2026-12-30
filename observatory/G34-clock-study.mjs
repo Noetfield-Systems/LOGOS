@@ -324,7 +324,7 @@ export function sealStudy(manifestPath, commitSha, repositoryRoot = process.cwd(
   return manifest.registration_receipt;
 }
 
-function validateAttemptRecords(schedule, rows) {
+function validateAttemptRecords(schedule, rows, requireComplete = true) {
   const byId = new Map(schedule.attempts.map(item => [item.attempt_id, item]));
   const seen = new Set();
   for (const row of rows) {
@@ -352,7 +352,7 @@ function validateAttemptRecords(schedule, rows) {
       throw new Error('Unknown attempt status.');
     }
   }
-  if (seen.size !== schedule.attempts.length) throw new Error('Attempt log is incomplete; every scheduled attempt needs an observed or missed record.');
+  if (requireComplete && seen.size !== schedule.attempts.length) throw new Error('Attempt log is incomplete; every scheduled attempt needs an observed or missed record.');
   return true;
 }
 
@@ -383,6 +383,7 @@ export function appendAttempt(schedulePath, logPath, attemptId, result, reposito
   const attempt = schedule.attempts.find(item => item.attempt_id === attemptId);
   if (!attempt) throw new Error('Unknown attempt_id: ' + attemptId);
   const prior = existsSync(logPath) ? loadAndVerifyAttempts(logPath).rows : [];
+  validateAttemptRecords(schedule, prior, false);
   if (prior.some(row => row.attempt_id === attemptId)) throw new Error('This attempt_id has already been recorded.');
   const core = {
     protocol_id: PROTOCOL_ID,
@@ -459,6 +460,7 @@ export function createCloseout(manifestPath, schedulePath, logPath, closeoutPath
   }
   const manifest = readJson(manifestPath, 'G34 manifest');
   validateManifest(manifest);
+  verifyReceipt(manifest, repositoryRoot);
   const schedule = readJson(schedulePath, 'G34 schedule');
   validateSchedule(schedule);
   if (schedule.schedule_sha256 !== manifest.schedule_sha256) throw new Error('Schedule does not match registered manifest.');
