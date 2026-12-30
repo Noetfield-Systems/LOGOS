@@ -173,7 +173,7 @@ All outputs are bounded, reproducible experiments. No Founder observation datase
 
 - [R027 — 111 and 1111](research/27-111-and-1111.md) includes exact repunit structure, source genealogy, repdigit psychology, clock base rates and claim/evidence boundaries.
 - [G34 v3 protocol](experiments/G34-111-1111-observation-protocol.md) defines independent executable streams for clock sampling (G34-A) and ambient source records (G34-B); G32 remains unchanged.
-- [G34-A clock instrument](observatory/G34-clock-study.mjs) implements schedule generation, hash-only preregistration/seal, attempt capture, closeout and finite-population analysis. [End-to-end tests](observatory/G34-clock-study.test.mjs).
+- [G34-A clock instrument](observatory/G34-clock-study.mjs) implements schedule generation, hash-only preregistration/seal, attempt capture, closeout and finite-population analysis. [Neutral cue runner](observatory/G34-clock-runner.mjs) performs sealed, target-blind prompting without exposing future sample times. [End-to-end tests](observatory/G34-clock-study.test.mjs) and [runner tests](observatory/G34-clock-runner.test.mjs).
 - [G34-B ambient instrument](observatory/G34-ambient-study.mjs) implements source-specific preregistration, G17 provenance validation, pseudonymous cluster analysis, stratified permutation and bootstrap intervals. [End-to-end tests](observatory/G34-ambient-study.test.mjs).
 - [G34 validation workflow](.github/workflows/g34-validation.yml) checks Node 26 compatibility and runs all G34 tests. No real observation data have been imported; no field result is claimed.
 
