@@ -369,6 +369,9 @@ export function appendAttempt(schedulePath, logPath, attemptId, result, reposito
     if (result.observed_value !== actualMinute) {
       throw new Error('Observed display does not match the registered time zone and recorded actual timestamp.');
     }
+    if (!Number.isFinite(Date.parse(core.recorded_at)) || Date.parse(core.recorded_at) < Date.parse(result.actual_at)) {
+      throw new Error('recorded_at cannot precede actual_at.');
+    }
     core.actual_at = result.actual_at;
     core.observed_value = result.observed_value;
   } else if (result.status === 'missed') {
@@ -410,7 +413,7 @@ function verifyReceipt(manifest, repositoryRoot) {
     throw new Error('Git registration commit timestamp is invalid or not before the study window.');
   }
 }
-export function createCloseout(manifestPath, schedulePath, logPath, closeoutPath, repositoryRoot = process.cwd()) {
+export function createCloseout(manifestPath, schedulePath, logPath, closeoutPath, repositoryRoot = process.cwd(), closedAt = new Date().toISOString()) {
   for (const [path, label] of [[manifestPath, 'Private G34 manifest'], [schedulePath, 'Private G34 schedule'],
       [logPath, 'Private G34 attempts'], [closeoutPath, 'Private G34 closeout']]) {
     ensurePrivatePath(path, label, repositoryRoot);
@@ -424,6 +427,9 @@ export function createCloseout(manifestPath, schedulePath, logPath, closeoutPath
   const ids = new Set(log.rows.map(row => row.attempt_id));
   if (ids.size !== schedule.attempts.length || schedule.attempts.some(item => !ids.has(item.attempt_id))) {
     throw new Error('Closeout requires exactly one record for every scheduled attempt, including explicit missed records.');
+  }
+  if (!isTimestamp(closedAt) || Date.parse(closedAt) < Date.parse(manifest.end_at)) {
+    throw new Error('Closeout timestamp must be at or after the registered observation window end.');
   }
   const observed = log.rows.filter(row => row.status === 'observed').length;
   const missed = log.rows.length - observed;
@@ -442,7 +448,7 @@ export function createCloseout(manifestPath, schedulePath, logPath, closeoutPath
     attempts_observed: observed,
     attempts_missed: missed,
     target_hits_observed: hits,
-    closed_at: new Date().toISOString(),
+    closed_at: closedAt,
     capture_complete: true
   };
   writeFileSync(resolve(closeoutPath), JSON.stringify(closeout, null, 2) + '\n', { flag: 'wx' });
@@ -485,8 +491,10 @@ export function hypergeometricUpperTail(population, targetSlots, draws, observed
     terms.push(logChoose(targetSlots, x) +
       logChoose(population - targetSlots, draws - x) - denominator);
   }
-  const peak = Math.max(...terms);
-  const sum = terms.reduce((acc, value) => acc + Math.exp(value - peak), 0);
+  let peak = -Infinity;
+  for (const value of terms) if (value > peak) peak = value;
+  let sum = 0;
+  for (const value of terms) sum += Math.exp(value - peak);
   return Math.min(1, Math.exp(peak) * sum);
 }
 export function wilsonInterval(successes, total, z = 1.959963984540054) {
@@ -597,7 +605,7 @@ function cli() {
     if (args.length !== 3) throw new Error(cliUsage());
     output = sealStudy(args[0], args[1], args[2]);
   } else if (command === 'record') {
-    if (args.length !== 6) throw new Error(cliUsage());
+    if (args.length !== 5) throw new Error(cliUsage());
     const [schedulePath, logPath, attemptId, actualAt, value] = args;
     output = actualAt === '--missed'
       ? appendAttempt(schedulePath, logPath, attemptId, { status: 'missed', missed_reason: value }, root)
