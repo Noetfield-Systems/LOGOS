@@ -79,6 +79,8 @@ closeTo(hypergeometricUpperTail(pop, targets, draws, 2), 1 / 15);
 assert.equal(hypergeometricUpperTail(10, 0, 3, 0), 1);
 assert.equal(hypergeometricUpperTail(10, 2, 3, 0), 1);
 assert.throws(() => hypergeometricUpperTail(10, 11, 3, 0), /Inconsistent/);
+const exactDetection = 1 - ((1380 * 1379) / (1440 * 1439));
+closeTo(hypergeometricUpperTail(1440, 2, 60, 1), exactDetection, 1e-12);
 
 const start = '2035-01-01T08:00:00.000Z';
 const end = '2035-01-03T08:00:00.000Z';
@@ -149,6 +151,30 @@ try {
   assert.equal(report.attempts_missed, 0);
   assert.ok(Number.isFinite(report.hypergeometric_upper_tail_p_value));
   assert.ok(report.hypergeometric_upper_tail_p_value >= 0 && report.hypergeometric_upper_tail_p_value <= 1);
+
+  const sourceRows = readFileSync(logPath, 'utf8').trim().split(/\\r?\\n/).map(line => JSON.parse(line));
+  let previousHash = null;
+  const missedRows = sourceRows.map((row, index) => {
+    const { hash, ...body } = row;
+    body.previous = previousHash;
+    if (index === 0) {
+      body.status = 'missed';
+      body.actual_at = null;
+      body.observed_value = null;
+      body.missed_reason = 'Synthetic missed-attempt regression.';
+    }
+    const nextHash = sha256(canonicalJson(body));
+    previousHash = nextHash;
+    return { ...body, hash: nextHash };
+  });
+  const missedLogPath = join(privateDir, 'missed-attempts.jsonl');
+  const missedCloseoutPath = join(privateDir, 'missed-closeout.json');
+  writeFileSync(missedLogPath, missedRows.map(row => JSON.stringify(row)).join('\\n') + '\\n');
+  createCloseout(manifestPath, schedulePath, missedLogPath, missedCloseoutPath, repo, closedAt);
+  const missedReport = analyzeStudy(manifestPath, schedulePath, missedLogPath, missedCloseoutPath, repo);
+  assert.equal(missedReport.status, 'descriptive_only_due_to_missed_attempts');
+  assert.equal(missedReport.hypergeometric_upper_tail_p_value, null);
+  assert.equal(missedReport.attempts_missed, 1);
 
   const logText = readFileSync(logPath, 'utf8');
   const logRows = logText.trim().split(/\r?\n/).map(line => JSON.parse(line));
