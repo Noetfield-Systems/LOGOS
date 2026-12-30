@@ -78,7 +78,7 @@ assert.ok(Number.isFinite(synthetic.cluster_analysis.permutation_p_value_two_sid
 assert.equal(synthetic.cluster_analysis.bootstrap_replicates,1000);
 
 const crossWindowDuplicate=g17Rows(['111','222'],'foc',syntheticConfig.windows.control.start_at);
-assert.throws(()=>analyzeG34BData(focalSynthetic,crossWindowDuplicate,syntheticConfig,3600,3600),/Same cluster/);
+assert.throws(()=>analyzeG34BData(focalSynthetic,crossWindowDuplicate,syntheticConfig,3600,3600),/Each pseudonymous cluster tag/);
 const noCluster=[appendG17ChainRecord([],{
   observed_at:'2035-01-01T00:00:00.000Z',value:'111',source_type:'receipt',capture_method:'direct',related_tags:[]
 },'2035-01-01T00:00:05.000Z')];
@@ -92,7 +92,8 @@ const crossStratumSecond=appendG17ChainRecord([crossStratumFirst],{
   observed_at:'2035-01-01T00:01:00.000Z',value:'222',source_type:'document',capture_method:'direct',
   related_tags:['g34-cluster:shared-cluster']
 },'2035-01-01T00:01:05.000Z');
-assert.throws(()=>analyzeG34BData([crossStratumFirst,crossStratumSecond],controlSynthetic,syntheticConfig,3600,3600),/exactly one window and one source\/capture stratum/);
+const crossStratumConfig={...syntheticConfig,sampling_plan:{...syntheticConfig.sampling_plan,source_types:['receipt','document']}};
+assert.throws(()=>analyzeG34BData([crossStratumFirst,crossStratumSecond],controlSynthetic,crossStratumConfig,3600,3600),/exactly one window and one source\/capture stratum/);
 
 const root=mkdtempSync(join(tmpdir(),'g34-ambient-test-'));
 const repo=join(root,'repo'), privateDir=join(root,'private');
