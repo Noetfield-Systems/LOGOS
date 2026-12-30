@@ -30,9 +30,9 @@ R028 records the Founder-supplied family as a research input. It does not publis
 
 The current proposed family (expanded by Founder direction on 30 December 2026; not yet preregistered) is:
 
-[
-F={34,43,113,311,114,411,3.13,3.14,4.13,314,413,144,441}.
-]
+\[
+F=\{34,43,113,311,114,411,3.13,3.14,4.13,314,413,144,441\}.
+\]
 
 These are **strings with their original punctuation**, not one undifferentiated set of integers. In particular, `3.14`, `4.13` and `314` are distinct literal representations and must remain distinct in the raw observation record.
 
@@ -63,7 +63,6 @@ Reversing a digit sequence preserves the multiset of its digits. Therefore it ne
 | `114` | `411` | 6 | 6 | 297 = 9 × 33 |
 | `314` | `413` | 8 | 8 | 99 = 9 × 11 |
 | `144` | `441` | 9 | 9 | 297 = 9 × 33 |
-| `144` | `441` | 9 | 9 | 297 = 9 × 33 |
 
 For a base-10 integer (n=sum_{i=0}^{k}d_i10^i), because (10equiv1pmod 9),
 
@@ -82,18 +81,18 @@ The Founder identifies **144** as a particularly important member of the wider f
 | Property | 144 | 441 |
 |---|---:|---:|
 | Digit reversal | `144` ↔ `441` | Exact reversal pair |
-| Prime factorization | (2^4\times3^2) | (3^2\times7^2) |
-| Perfect-square form | (12^2) | (21^2) |
+| Prime factorization | \(2^4\times3^2\) | \(3^2\times7^2\) |
+| Perfect-square form | \(12^2\) | \(21^2\) |
 | Digit sum | 9 | 9 |
 | Decimal digital root | 9 | 9 |
 
 Additional exact relations:
 
-[
+\[
 441-144=297=9\times33=3^3\times11.
-]
+\]
 
-The square roots, 12 and 21, are themselves digit reversals. Under the standard Fibonacci indexing (F_0=0, F_1=1), **144 is (F_{12})**. These are exact number-theoretic properties; the Fibonacci fact applies to 144 and does not imply that 441 is a Fibonacci number.
+The square roots, 12 and 21, are themselves digit reversals. Under the standard Fibonacci indexing \(F_0=0, F_1=1\), **144 is \(F_{12}\)**. These are exact number-theoretic properties; the Fibonacci fact applies to 144 and does not imply that 441 is a Fibonacci number.
 
 As with the other reversal pairs, the identical digit sums and digital roots are a consequence of preserving the same three digits. They are not independent pieces of statistical evidence. The square and Fibonacci classifications are separate exact properties, but their appearance in a dossier does not explain why a person encounters either string.
 
