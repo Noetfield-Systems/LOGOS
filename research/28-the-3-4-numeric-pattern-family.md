@@ -6,7 +6,7 @@
 
 ## Abstract
 
-The Founder has proposed a recurring numerical family organized around the digits **3** and **4**, including the strings `34`, `43`, `113`, `311`, `114`, `411`, `3.13`, `3.14`, `4.13`, `314`, `413`, `144` and `441`. The Founder describes this family as carrying particular energetic significance.
+The Founder has proposed a recurring numerical family organized around the digits **3** and **4**, including the strings `34`, `43`, `113`, `311`, `114`, `411`, `3.13`, `3.14`, `4.13`, `314`, `413`, `144` and `441`. The Founder describes this family, including the especially salient 144 and occasional 441, as carrying particular energetic significance.
 
 R028 separates five questions that must not be collapsed:
 
@@ -48,7 +48,7 @@ These are **strings with their original punctuation**, not one undifferentiated 
 | `3.14` ↔ `4.13` | Remove the decimal separator, then reverse | `314` ↔ `413` |
 | `313` | Derived from `3.13` by removing the decimal separator | `313` is a palindrome |
 
-The decimal-separator operation is a **representation transform**, not a statement that the decimal values are equal. Numerically, 3.14 and 4.13 differ by 0.99. Similarly, 3.14 and the integer 314 differ by a factor of 100. A report must name the transform whenever it uses a normalized digit sequence.
+The decimal-separator operation is a **representation transform**, not a statement that the decimal values are equal. The 144/441 pair is separately audited in §2.4. Numerically, 3.14 and 4.13 differ by 0.99. Similarly, 3.14 and the integer 314 differ by a factor of 100. A report must name the transform whenever it uses a normalized digit sequence.
 
 The colon in a clock time is also semantically meaningful. For example, `3:14`, `3.14` and `314` must not be treated as the same observation. Clock times belong to a time-of-day process; decimal values and identifiers belong to other source classes.
 
@@ -62,6 +62,7 @@ Reversing a digit sequence preserves the multiset of its digits. Therefore it ne
 | `113` | `311` | 5 | 5 | 198 = 9 × 22 |
 | `114` | `411` | 6 | 6 | 297 = 9 × 33 |
 | `314` | `413` | 8 | 8 | 99 = 9 × 11 |
+| `144` | `441` | 9 | 9 | 297 = 9 × 33 |
 
 For a base-10 integer (n=sum_{i=0}^{k}d_i10^i), because (10equiv1pmod 9),
 
