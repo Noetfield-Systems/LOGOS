@@ -102,7 +102,7 @@ assert.throws(() => validateSchedule(tampered), /Schedule SHA-256 mismatch/);
 const tzdbMismatch = { ...scheduleA, runtime: { ...scheduleA.runtime, tzdb: 'intentionally-different' } };
 delete tzdbMismatch.schedule_sha256;
 tzdbMismatch.schedule_sha256 = sha256(canonicalJson(tzdbMismatch));
-assert.throws(() => validateSchedule(tzdbMismatch), /different ICU\\/tzdb runtime/);
+assert.throws(() => validateSchedule(tzdbMismatch), /different ICU\/tzdb runtime/);
 assert.throws(() => buildSchedule(config('g34-invalid-date','2035-02-30T08:00:00.000Z',end,1), {
   seedHex:'e'.repeat(64),generatedAt:'2026-12-30T00:00:00.000Z'
 }), /explicit timezone|minute/);
