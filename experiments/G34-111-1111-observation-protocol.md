@@ -1,132 +1,209 @@
-# G34 — Prospective observation protocol for 111, 1111 and 11:11
+# G34 — Exact-string observation protocol for 111, 1111 and 11:11
 
-**Status:** Protocol proposal only · 30 December 2026  
-**Related research:** [R027 — 111 and 1111](../research/27-111-and-1111.md)  
-**Canonical recorder/analyzer:** [G17/G18](../observatory/README.md)  
-**Non-duplication rule:** Do not alter the frozen G32 target family or treat G34 as an extension of G32's primary endpoint.
+**Protocol version:** 2.0 · 30 December 2026  
+**Status:** Prospective design plus deterministic clock-baseline calculator; not preregistered, not field-executed, and no observation result is claimed.  
+**Research note:** [R027 — 111 and 1111](../research/27-111-and-1111.md)  
+**Canonical ambient-observation instrument:** [G17/G18](../observatory/README.md)  
+**G34 clock model:** [Calculator](../observatory/G34-clock-baseline.mjs) · [Tests](../observatory/G34-clock-baseline.test.mjs)  
+**Non-duplication rule:** G34 is a separate protocol. Do not alter the frozen G32 target family, reuse a G32 receipt as a G34 receipt, or merge clock-time and ambient-number outcomes.
 
-## 1. Question
+## 1. Research objective
 
-In a prospectively and consistently sampled stream of eligible number-bearing observations, do the exact forms 111, 1111 and the clock string 11:11 occur at different rates across matched observation windows after accounting for exposure, source type, capture method and observation effort?
+G34 separates two different observation processes:
 
-This is a descriptive/observational question. It is not a direct test of angels, manifestation, consciousness, nonlocal information or a physical field.
+- **G34-A — clock-display sampling:** how often a person sees the display 11:11 when checking a continuously running digital clock at prospectively randomized times.
+- **G34-B — ambient repdigit observations:** how often exact strings 111 and 1111 occur in sampled number-bearing sources such as receipts, signs, licence plates or documents.
 
-## 2. Frozen target strings and representations
+These streams have different sampling frames and different null models. They must be analyzed separately. The clock-time base rate must never be applied to receipts, vehicle identifiers or other ambient numbers.
 
-The G34 target set is exactly:
+G34 is an observational measurement project. It does not directly test angels, manifestation, intention acting on matter, consciousness-mediated collapse, nonlocal information or a physical “number energy.”
+
+## 2. Frozen representations and target set
+
+The primary exact-string targets are:
 
 \[
 T_{G34}=\{\texttt{"111"},\texttt{"1111"},\texttt{"11:11"}\}.
 \]
 
-Preserve the original G17 value exactly. In particular:
-- 111 is not 1111;
-- 11:11 is a clock-time string and is not the integer 1111;
-- 1:11, 01:11, 0111, 11/11, 1111.0, 1,111 and 11 11 are not exact matches to any target above;
-- do not strip punctuation, remove leading zeros, reverse digits, parse dates or convert formats in the primary analysis.
+Preserve the exact observed string, including punctuation, leading zeros, separators and case where relevant.
 
-Any transformed or normalized analysis is exploratory and must have its own frozen rule, target set and report.
+| Observed string | G34 treatment |
+|---|---|
+| **111** | Ambient numeric target A; exact three-character string. |
+| **1111** | Ambient numeric target B; exact four-character string. |
+| **11:11** | Clock-display target C; exact clock-time string. |
+| **1:11, 01:11, 0111** | Distinct strings; not primary matches. |
+| **11/11** | Date-like string; not a clock-time match. |
+| **1111.0, 1,111, 11 11** | Distinct formats; not exact matches. |
 
-## 3. Outcomes
+The primary endpoint uses exact-field matching. Substring matching is secondary and reported separately because 111 is contained inside 1111; one field containing 1111 can therefore produce two substring hits, but it is still one observed field. Those overlapping matches are not independent sightings.
 
-1. **Primary descriptive outcome:** exact-field occurrence count and rate for each target literal, by source type and capture method.
-2. **Primary confirmatory family outcome (only after compatible preregistration implementation):** exposure-level indicator that an eligible record exactly equals at least one frozen target literal.
-3. **Secondary outcome:** literal-substring match rate, reported separately. The token 111 is contained in 1111, so a single value 1111 may match both literals in substring mode. This overlap must not be interpreted as two independent sightings.
-4. **Exploratory:** time-of-day patterns, recurrence intervals, contextual co-occurrence, alternative formatting transformations and owner interpretation. These must not be promoted to confirmatory results.
+No primary matching operation may strip punctuation, remove leading zeros, reverse digits, parse dates, reformat a clock reading or apply arithmetic transformations.
 
-Do not infer that each token is individually enriched from a family-level result. Token-specific tests require a declared multiplicity plan.
+## 3. G34-A — clock-display sampling
 
-## 4. Sampling and exposure denominator
+### 3.1 Correct sample space
 
-A valid rate requires the full set of eligible opportunities, including all non-target values.
+A minute-resolution digital clock has 1,440 minute slots in an ordinary 24-hour day.
 
-Before collection, specify:
-- equal-duration focal and control windows;
-- date/time bounds with explicit timezone;
-- the sampling schedule and observation settings;
-- allowed source types and capture methods;
-- what counts as one eligible number-bearing exposure;
-- how missed opportunities and unavailable views are recorded;
-- an observation-effort ceiling and stopping rule.
+- A 24-hour display contains one 11:11 slot per day.
+- A 12-hour display contains two 11:11 slots per day: a.m. and p.m.
 
-For clock displays, do **not** check the clock only when expecting 11:11. Use predeclared scheduled or randomized observation times across the day and preserve every sampled time display, including non-target readings. For plates, receipts, documents or other sources, use the same inclusion and capture rules during both windows.
+If each check time is selected independently and uniformly from all 1,440 minute-of-day slots, with the display format held fixed:
 
-The focal and control periods must be comparable in exposure and opportunity. If only target matches are written down, there is no denominator and no valid encounter-rate estimate.
+\[
+p_{24h}=\frac{1}{1440},\qquad
+p_{12h}=\frac{2}{1440}=\frac{1}{720}.
+\]
 
-## 5. Source strata and independence
+For \(N\) independent random checks with a constant per-check probability \(p\):
 
-Retain G17 source_type and capture_method unchanged. At minimum, report:
-- clock;
-- vehicle plate;
-- receipt;
-- address/building number;
-- document/screen;
-- route identifier;
-- other, with a predeclared category rule.
+\[
+P(K\ge1)=1-(1-p)^N,\qquad E[K]=Np.
+\]
 
-Do not publish or store complete phone numbers, account identifiers, private addresses, exact routes, vehicle identities, third-party messages or sensitive personal details. Prefer a short pseudonymous event/source tag where needed.
+This is the probability of **looking at the clock during a target minute**. It is not the probability that the clock displays 11:11 at some point during the day; the clock necessarily passes through that time once or twice per day.
 
-Records from the same clock, display, document, route, location or tightly clustered time period may be dependent. G18's ordinary source-type × capture-method stratification does not by itself remove temporal, geographic or repeated-source dependence. If clustering is present, use a defensible block/cluster design or report the comparison as descriptive rather than inferential.
+### 3.2 Reproducible baseline results
 
-## 6. Analysis path and known implementation gap
+For 365 days under the assumptions above:
 
-Use the existing local-only G17 recorder and G18 analyzer. Do not create another raw-observation store. Keep all JSONL, media and analysis outputs outside the Git checkout.
+| Random checks/day | Total checks | 12-hour expected hits | 12-hour \(P(K\ge1)\) | 24-hour expected hits | 24-hour \(P(K\ge1)\) |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 365 | 0.507 | 39.79% | 0.253 | 22.40% |
+| 5 | 1,825 | 2.535 | 92.09% | 1.267 | 71.86% |
+| 10 | 3,650 | 5.069 | 99.37% | 2.535 | 92.08% |
+| 20 | 7,300 | 10.139 | 99.996% | 5.069 | 99.37% |
 
-The analyzer already supports:
-- exact-field matching;
-- literal-substring matching;
-- multi-target strings;
-- pairwise target overlap diagnostics.
+Independent random checks needed to reach at least a 50% or 95% probability of seeing one target display:
 
-The current G18 confirmatory CLI requires manifest and closeout paths and labels those paths as G32-specific. This G34 note does not claim that a G34-specific machine-verifiable registration/closeout implementation exists. Before confirmatory focal/control inference, implement and test a G34-compatible protocol receipt and closeout gate, or explicitly limit the run to descriptive G18 output. Do not bypass the existing gate or relabel a G32 registration as G34.
+| Display format | 50% threshold | 95% threshold |
+|---|---:|---:|
+| 12-hour | 499 checks | 2,156 checks |
+| 24-hour | 998 checks | 4,313 checks |
 
-A later implementation should freeze at least:
+### 3.3 Calculator and test commands
+
+The deterministic calculator is implemented without external dependencies:
+
+~~~sh
+node observatory/G34-clock-baseline.mjs 12h 365 1,5,10,20
+node observatory/G34-clock-baseline.mjs 24h 365 1,5,10,20
+node observatory/G34-clock-baseline.test.mjs
+~~~
+
+The calculator returns per-check probability, expected hits, probability of at least one hit, and sample-size thresholds. Its tests validate both display formats, annual detection probabilities, threshold counts and invalid-input handling.
+
+**Implementation boundary:** this calculator is a theoretical baseline, not an observation collector, random-schedule generator, preregistration gate, binomial test of field results or proof that a real person's checks were random.
+
+### 3.4 Clock sampling rules
+
+A valid clock sample requires:
+1. A fixed display format (12-hour or 24-hour) and fixed minute resolution.
+2. A schedule sampled independently of the target time and not chosen after noticing a near-match.
+3. Every scheduled attempt retained, including missed checks, unavailable displays and late checks.
+4. Planned check time and actual check time recorded separately.
+5. Time zone and UTC offset retained so daylight-saving transitions can be identified.
+6. No target-conditioned reminders, intentional clock checking at 11:11, or retrospective reconstruction of checks.
+7. A predeclared handling rule for daylight-saving transition days. The current calculator assumes 1,440 ordinary minute slots; exclude local transition days or use a separately specified day-specific denominator.
+
+A routine of looking at the clock at habitual times is not an independent uniform random sample. If someone checks more often at lunch, before meetings or after notifications, the uniform model does not apply without a sampling model for that behaviour.
+
+A future clock collector should record one row for every scheduled check, with at least: study ID, attempt ID, planned timestamp, actual timestamp or missed-attempt code, time zone/offset, display format, exact displayed value and protocol deviation. This attempt log is not yet implemented as a G34 field instrument. It must remain local and private.
+
+## 4. G34-B — ambient number-bearing sources
+
+### 4.1 No universal probability for 111 or 1111
+
+Under an illustrative uniform sample space of positive four-digit integers from 1000 through 9999:
+- exactly 1111 is one of 9,000 possible integers, so its probability is \(1/9000\);
+- the nine four-digit repdigits from 1111 through 9999 represent \(9/9000=1/1000\).
+
+This is a mathematical baseline for a uniform draw from that artificial sample space only. It is **not** a default probability for licence plates, receipts and prices, addresses, phone or account identifiers, route numbers, odometers, dates, clocks or documents.
+
+Real-world sources have their own generation rules, ranges, formats, exclusions, geographic constraints, pricing conventions and selection effects. Unless those rules are known and modelled, G34 must not use \(1/9000\), \(1/1000\), or an assumed uniform distribution as the ambient-source null model.
+
+### 4.2 Sampling and denominators
+
+For each declared source class, define before collection:
+- what qualifies as an eligible number-bearing opportunity;
+- which part of a source constitutes the observed field;
+- whether all fields are sampled or only a defined subset;
+- capture method and sampling effort;
+- rules for unreadable, missed or partially visible sources;
+- how repeated exposure to the same object/source is identified without retaining private identifiers.
+
+The record stream must include non-target values under the same inclusion rules. A dataset containing only target sightings has no valid denominator and cannot estimate an encounter rate.
+
+Keep sources separate unless a defensible common-generating model justifies pooling. A licence-plate series and receipt total are not interchangeable just because they contain digits.
+
+### 4.3 Analysis tiers
+
+- **Tier 1 — exact descriptive counts:** count exact 111 and exact 1111 separately by predeclared source/capture class.
+- **Tier 2 — substring description:** report embedded occurrences separately, with overlap diagnostics. Never merge them with exact-field matches.
+- **Tier 3 — source-specific statistical comparison:** allowed only when the source-generation or matched-control process is specified, the full opportunity denominator is available, and the dependence structure is addressed.
+- **Tier 4 — causal or non-ordinary interpretation:** not tested by G34. It requires a different hypothesis, prospective blinded design, leakage audit, an explicit likelihood model and independent replication.
+
+Do not derive a significant family result and then claim that every token is independently enriched. Token-specific claims need a predeclared multiplicity plan.
+
+## 5. Data integrity, privacy and non-independence
+
+G34-B should reuse the existing local-only G17 recorder and G18 descriptive analyzer. Do not create a second raw ambient-observation store. G34-A clock attempts need their own future attempt-level schema because missed checks are sampling-effort records, not ordinary positive G17 sightings.
+
+All raw JSONL, manifests, media, screenshots and analysis outputs must remain outside the Git checkout. Do not commit complete phone numbers, account identifiers, addresses, licence plates, exact routes, third-party messages or identifiable source records. Use pseudonymous source tags and retain only the minimum private context needed for analysis.
+
+Repeated checks of the same clock, the same receipt, the same vehicle, a repeated route or a time-clustered observation stream may be dependent. Source-type × capture-method stratification alone does not remove temporal, spatial or repeated-source clustering. If independence/exchangeability cannot be justified, keep the output descriptive or use a predeclared block/cluster method.
+
+## 6. Preregistration and implementation status
+
+The G32 manifest/receipt/closeout tool is explicitly G32-specific. Do not invoke it for G34, edit its frozen target family, or label a G32 receipt as G34.
+
+A G34-specific registration gate remains to be implemented and tested before confirmatory ambient focal/control inference. At minimum, it must freeze:
 - protocol version and study ID;
-- the three literal targets and their SHA-256 digest;
-- exact/substring match definitions;
-- focal/control window start and end;
-- eligibility and exposure definitions;
-- source/capture strata;
-- missingness and exclusion rules;
-- observation effort limits;
-- stopping and multiplicity rules;
-- code revision and deterministic analysis seed.
+- target literals and their digest;
+- exact/substring matching definitions;
+- source classes and eligibility rules;
+- for clock sampling, display format, random schedule-generation method, minute-slot sample space and missed-attempt handling;
+- window dates, timezone, exposure definitions, effort limits and stopping rule;
+- primary outcome and multiplicity plan;
+- dependence assumptions, exclusion rules and analysis-code revision.
+
+For G34-A, the fixed mathematical clock baseline can be evaluated without G32. Any claim that observed results depart from the baseline still requires the complete predeclared attempt log and a separately validated analysis method.
+
+For G34-B, no confirmatory test is valid until the source-specific denominator and appropriate null model are justified.
 
 ## 7. Reporting requirements
 
-A complete report should include:
-- raw count of all eligible records in each window;
-- focal/control window duration and effort;
-- target hits by exact literal;
-- exact-field and substring results in separate tables;
-- source/capture stratum counts and unmatched-stratum exclusions;
-- repeated-source and clustering diagnostics;
-- missingness, incomplete captures and deviations;
-- uncertainty intervals and a predeclared statistical procedure if inferential analysis is eligible;
-- complete negative/null outcomes, not just striking matches.
+Every G34 report must state:
+- which stream was analysed (clock or ambient);
+- exact target and display representation;
+- observation window, effort and all scheduled/eligible attempts;
+- target counts and non-target counts;
+- source/capture strata and exclusions;
+- missingness, missed attempts and protocol deviations;
+- whether the comparison is descriptive or inferential;
+- probability model and each assumption used;
+- uncertainty intervals and multiplicity correction, if inferential;
+- repeated-source and temporal/spatial dependence diagnostics;
+- all null and negative findings.
 
-A p-value does not establish a causal mechanism. The G18 exchangeability assumption must be justified at the unit of analysis; record-level shuffling is not appropriate when observations are clustered.
+A p-value or low model probability does not establish an external message, causal process, manifestation effect or physical energy mechanism.
 
-## 8. Privacy and safety
+## 8. Execution status
 
-- Keep raw G17 JSONL, photographs, screenshots and media in a private local directory outside the repository.
-- Do not commit owner-specific observation data or identifiers to LOGOS.
-- Do not record while driving or in a way that distracts from road safety.
-- Do not capture another person's private records or messages without permission.
-- Preserve contemporaneous personal interpretation in its own private field; never merge interpretation with the exact observed value.
-
-## 9. Execution status
-
-| Gate | Status |
+| Gate | Current status |
 |---|---|
-| Target literals frozen in this protocol | Complete |
-| Exact and substring outcomes separated | Complete |
-| G17/G18 reuse specified | Complete |
-| G34-specific machine-verifiable registration/closeout | Not implemented |
-| Observation windows | Not set |
-| Focal/control records | None supplied |
+| Exact strings and non-normalization rule | Complete |
+| Clock 12h/24h base-rate derivation | Complete |
+| Deterministic clock-baseline calculator | Implemented |
+| Calculator tests | Implemented and passed locally |
+| Clock attempt-level data collector / schedule generator | Not implemented |
+| Ambient source-specific sampling plan | Not set |
+| G34-specific machine-verifiable preregistration / closeout | Not implemented |
+| Observation windows and complete attempt logs | None supplied |
 | Preregistration | Not performed |
-| Analysis | Not run |
-| Findings | None |
+| Field analysis | Not run |
+| Statistical or causal findings | None |
 
-**No Founder observation data were imported or inferred for this protocol.** G34 is a design specification, not an executed experiment or a claim that these numbers occur above chance.
+**No personal observation data were imported, inferred or published.** G34 v2 is an upgraded design and a tested mathematical baseline calculator; it is not an executed human observation study.
