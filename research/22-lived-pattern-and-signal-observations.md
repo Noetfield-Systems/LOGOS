@@ -2,7 +2,7 @@
 
 **Research note R022 · 22 December 2026 · Founder-directed, AI-assisted synthesis**  
 **Status:** Public research framing and observation-method note. Founder-specific raw logs, episode details, precise locations and subjective-state notes remain private; no observation dataset or statistical result is published.  
-**Related work:** [R018 — Integrated synthesis](18-integrated-synthesis-numerical-observer-and-lived-experience.md) · [R019 — Number 34](19-number-34.md) · [R020 — Common Reference Theory](20-common-reference-theory.md) · [G17/G18 — Private recorder and analysis](../observatory/README.md) · [G31 — Seven-day pilot protocol](../experiments/G31-seven-day-pattern-and-signal-observation-protocol.md) · [G29 — Relational correspondence protocol](../experiments/G29-relational-correspondence-protocol.md).
+**Related work:** [R018 — Integrated synthesis](18-integrated-synthesis-numerical-observer-and-lived-experience.md) · [R019 — Number 34](19-number-34.md) · [R020 — Common Reference Theory](20-common-reference-theory.md) · [R028 — The 3–4 numeric-pattern family](28-the-3-4-numeric-pattern-family.md) · [G17/G18 — Private recorder and analysis](../observatory/README.md) · [G31 — Seven-day pilot protocol](../experiments/G31-seven-day-pattern-and-signal-observation-protocol.md) · [G29 — Relational correspondence protocol](../experiments/G29-relational-correspondence-protocol.md).
 
 ## 1. Observation classes
 
@@ -98,3 +98,7 @@ The existing G29 protocol provides a privacy-first route for prospective relatio
 The next question is concrete: **Can the signal-state sequences be reconstructed from complete, safe, contemporaneous records and compared with the known cycle lengths, splits, offsets and traffic-responsive behaviour of the relevant system?**
 
 **AI assistance disclosure:** This note was prepared with AI assistance from Founder- and advisor-supplied questions. Private first-person details are intentionally not reproduced in the public repository.
+
+## 9. Extension: the Founder-specified 3–4 family
+
+[R028](28-the-3-4-numeric-pattern-family.md) records the Founder-supplied 3–4 string family and distinguishes exact string transformations from physical or causal interpretations. [G35](../experiments/G35-3-4-numeric-pattern-study-protocol.md) is a separate prospective protocol draft using the canonical G17/G18 recorder and analyzer; it does not change G32. No private observation data or source media are imported by this extension. Subjective energetic salience remains a first-person construct unless independently operationalized; no physical-energy or quantum-mechanical result is claimed.
