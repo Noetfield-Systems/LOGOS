@@ -102,6 +102,46 @@
       "status": "prospective protocol only; not preregistered or executed; no Founder records or results",
       "source": "experiments/G32-predeclared-number-family-frequency-protocol.md",
       "development": "observatory/numerical-observation-analysis.mjs; observatory/numerical-observation-analysis.test.mjs"
+    },
+    {
+      "id": "R026-01",
+      "name": "QUANTUM LEAP and LOGOS structural interface",
+      "origin": "Founder-directed cross-project research synthesis; AI-assisted",
+      "status": "mathematical and methodological interface; does not establish a shared human/physical mechanism",
+      "source": "research/26-quantum-leap-structural-interface.md",
+      "development": "research/20-common-reference-theory.md; research/22-lived-pattern-and-signal-observations.md; experiments/G27-state-context-n-of-1-protocol.md"
+    },
+    {
+      "id": "R027-01",
+      "name": "111 and 1111 exact-representation and recurrence research",
+      "origin": "Founder-supplied repeated-number inquiry; AI-assisted source and method synthesis",
+      "status": "source-backed and methodological dossier; no private observation results or universal symbolic meaning claimed",
+      "source": "research/27-111-and-1111.md",
+      "development": "experiments/G34-111-1111-observation-protocol.md; observatory/G34-clock-study.mjs; observatory/G34-ambient-study.mjs"
+    },
+    {
+      "id": "R028-01",
+      "name": "Founder-originated 3–4 numeric-pattern family and energetic-significance interpretation",
+      "origin": "Project Founder; AI-assisted arithmetic audit, source reconciliation and research-method synthesis",
+      "status": "exploratory personal/conceptual hypothesis plus exact arithmetic relationships; no unusual recurrence rate, physical-energy quantity, quantum mechanism or causal result established",
+      "source": "research/28-the-3-4-numeric-pattern-family.md",
+      "development": "experiments/G35-3-4-numeric-pattern-study-protocol.md; observatory/numerical-observations.mjs; observatory/numerical-observation-analysis.mjs"
+    },
+    {
+      "id": "G34-01",
+      "name": "Separate clock and ambient repeated-number observation instruments",
+      "origin": "Founder-directed protocol and engineering work; AI-assisted",
+      "status": "instruments implemented and synthetic-test documented; not preregistered or field-executed; no Founder results",
+      "source": "experiments/G34-111-1111-observation-protocol.md",
+      "development": "observatory/G34-clock-study.mjs; observatory/G34-ambient-study.mjs"
+    },
+    {
+      "id": "G35-01",
+      "name": "Prospective 3–4 numeric-family observation study",
+      "origin": "Founder-directed study design; AI-assisted protocol synthesis",
+      "status": "protocol draft only; G35-specific preregistration/closeout and transform-aware confirmatory analysis not implemented; no collection or result",
+      "source": "experiments/G35-3-4-numeric-pattern-study-protocol.md",
+      "development": "research/28-the-3-4-numeric-pattern-family.md; observatory/numerical-observations.mjs; observatory/numerical-observation-analysis.mjs"
     }
   ]
 }
