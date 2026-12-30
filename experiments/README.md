@@ -231,3 +231,10 @@ G18 supports the predeclared family with:
 
 **Status:** G32 is prospective only; not preregistered, no matched windows or Founder records imported, no analysis run and no results. This is not a claim that the listed values already occur more often than comparable numbers.
 
+
+
+## G34 — Process-relational systems: topology and local convergence (executed synthetic demonstration)
+
+[Protocol](G34-process-relational-systems-protocol.md) and [implementation](G34-process-relational-systems.mjs) compare isolated nodes, a ring, two disconnected clusters and a complete graph under the same seeded initial states and a fixed local averaging rule. The [archived summary](G34-process-relational-systems-results.json) is checked by the main regression harness.
+
+**Status:** executed synthetic model only. It demonstrates topology-dependent convergence for the declared toy system; it is not empirical evidence about organisms, minds, cosmic consciousness, synchronicity or a universal physical law. Reproduce with the commands in the protocol.

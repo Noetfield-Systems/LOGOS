@@ -40,3 +40,11 @@ console.log('PASS G20-A Kepler-223 period-ratio arithmetic reproduced from sourc
 
 
 execFileSync(process.execPath,['experiments/G20-resonance-dynamics.test.mjs'],{stdio:'inherit'});
+
+
+const {runG34,verifyG34}=await import('./G34-process-relational-systems.mjs');
+const g34=runG34();verifyG34(g34);
+const g34Archive=JSON.parse(await readFile(new URL('./G34-process-relational-systems-results.json',import.meta.url),'utf8'));
+assert.deepEqual(g34.parameters,g34Archive.parameters);
+for(const [name,scenario] of Object.entries(g34.scenarios)) for(const field of ['componentCount','globalVariance','withinComponentVariance','betweenComponentVariance','varianceReduction']) assert.equal(scenario[field],g34Archive.summary[name][field],name+' '+field+' archived output');
+console.log('PASS G34 deterministic topology comparison, variance decomposition, bounded states and archived summary reproduction');

@@ -164,6 +164,10 @@ All outputs are bounded, reproducible experiments. No Founder observation datase
 
 
 
+## Cosmic Process-Relational Ontology interface
+
+[R027 — CPRO-001 and LOGOS](research/27-cosmic-process-relational-ontology-interface.md) defines the ownership boundary and formalization interface with INQUIRY. [G34](experiments/G34-process-relational-systems-protocol.md) is a bounded synthetic network-convergence demonstration; it does not test consciousness, cosmic information or synchronicity.
+
 ## QUANTUM LEAP mathematical / structural interface
 
 [R026 — QUANTUM LEAP and LOGOS](research/26-quantum-leap-structural-interface.md) maps QL's human state/history/input/context questions to LOGOS state-space, matrix, operator, nonlinear-dynamics, invariant, and model-comparison methods. It reuses R020, R022, G17/G18 and G27 rather than creating duplicate observation or N-of-1 systems. The note contains no private daily records and makes no claim that a mathematical analogy establishes a shared human/physical mechanism.
