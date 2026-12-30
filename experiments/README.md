@@ -231,3 +231,18 @@ G18 supports the predeclared family with:
 
 **Status:** G32 is prospective only; not preregistered, no matched windows or Founder records imported, no analysis run and no results. This is not a claim that the listed values already occur more often than comparable numbers.
 
+
+
+## G34 — 111, 1111 and 11:11: exact-string observation
+
+[R027](../research/27-111-and-1111.md) supplies the source-backed research dossier. [G34 v2](G34-111-1111-observation-protocol.md) separates random clock-display sampling from ambient number-bearing sources. The two streams use different sampling frames and must not share a null model.
+
+The theoretical minute-slot baseline is implemented in [G34-clock-baseline.mjs](../observatory/G34-clock-baseline.mjs), with deterministic tests in [G34-clock-baseline.test.mjs](../observatory/G34-clock-baseline.test.mjs). Example commands:
+
+~~~sh
+node observatory/G34-clock-baseline.mjs 12h 365 1,5,10,20
+node observatory/G34-clock-baseline.mjs 24h 365 1,5,10,20
+node observatory/G34-clock-baseline.test.mjs
+~~~
+
+**Status:** baseline calculator implemented and tests passed locally. No random schedule generator, attempt-level clock recorder, G34-specific preregistration/closeout, source-specific ambient null model or field result is claimed. No Founder observations or identifying records are committed.
