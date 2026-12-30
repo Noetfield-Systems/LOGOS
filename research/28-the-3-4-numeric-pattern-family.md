@@ -31,7 +31,7 @@ R028 records the Founder-supplied family as a research input. It does not publis
 The current proposed family (expanded by Founder direction on 30 December 2026; not yet preregistered) is:
 
 [
-F={34,43,113,311,114,411,3.13,3.14,4.13,314,413}.
+F={34,43,113,311,114,411,3.13,3.14,4.13,314,413,144,441}.
 ]
 
 These are **strings with their original punctuation**, not one undifferentiated set of integers. In particular, `3.14`, `4.13` and `314` are distinct literal representations and must remain distinct in the raw observation record.
@@ -62,6 +62,7 @@ Reversing a digit sequence preserves the multiset of its digits. Therefore it ne
 | `113` | `311` | 5 | 5 | 198 = 9 × 22 |
 | `114` | `411` | 6 | 6 | 297 = 9 × 33 |
 | `314` | `413` | 8 | 8 | 99 = 9 × 11 |
+| `144` | `441` | 9 | 9 | 297 = 9 × 33 |
 | `144` | `441` | 9 | 9 | 297 = 9 × 33 |
 
 For a base-10 integer (n=sum_{i=0}^{k}d_i10^i), because (10equiv1pmod 9),
