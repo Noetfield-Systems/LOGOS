@@ -41,7 +41,7 @@ export function sendNativeCue(platform = process.platform, notify = execFileSync
         '[void][System.Windows.Forms.MessageBox]::Show($body,$title,[System.Windows.Forms.MessageBoxButtons]::OK,[System.Windows.Forms.MessageBoxIcon]::Information)'
       ].join('; ');
       const encoded = Buffer.from(ps, 'utf16le').toString('base64');
-      notify('powershell.exe', ['-NoLogo', '-NoProfile', '-NonInteractive', '-EncodedCommand', encoded],
+      notify('powershell.exe', ['-NoLogo', '-NoProfile', '-NonInteractive', '-STA', '-EncodedCommand', encoded],
         { stdio: 'ignore', timeout: 60000 });
       return { sent: true, platform, method: 'windows-message-box' };
     }
