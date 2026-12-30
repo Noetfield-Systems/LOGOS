@@ -224,6 +224,19 @@ export function validateSchedule(schedule) {
   const expectedHash = hashObject(scheduleCore(schedule));
   if (schedule.schedule_sha256 !== expectedHash) throw new Error('Schedule SHA-256 mismatch.');
   validateStudyId(schedule.study_id);
+  if (!isTimestamp(schedule.generated_at)) throw new Error('schedule.generated_at must be a valid explicit-offset timestamp.');
+  if (!schedule.runtime || typeof schedule.runtime.node !== 'string' ||
+      schedule.runtime.icu !== (process.versions.icu ?? null) ||
+      schedule.runtime.tzdb !== (process.versions.tz ?? null)) {
+    throw new Error('Schedule was generated under a different ICU/tzdb runtime. Re-run collection and analysis with the registered Node/ICU/tzdb environment.');
+  }
+  if (schedule.sampling?.selection !== 'uniform_without_replacement_from_all_eligible_UTC_minute_slots' ||
+      !Number.isSafeInteger(schedule.sampling.max_delay_seconds) ||
+      schedule.sampling.max_delay_seconds < 0 || schedule.sampling.max_delay_seconds > 59 ||
+      !Array.isArray(schedule.attempts) || !Number.isSafeInteger(schedule.checks_requested) ||
+      schedule.checks_requested < 1 || schedule.checks_requested > MAX_CHECKS) {
+    throw new Error('Schedule sampling plan or attempt list is malformed.');
+  }
   const start = minuteAligned(schedule.start_at, 'schedule.start_at');
   const end = minuteAligned(schedule.end_at, 'schedule.end_at');
   if (end <= start || schedule.attempts.length !== schedule.checks_requested) throw new Error('Schedule window or attempt count is invalid.');
@@ -231,7 +244,9 @@ export function validateSchedule(schedule) {
   if (new Set(schedule.attempts.map(item => item.attempt_id)).size !== schedule.attempts.length) throw new Error('Duplicate attempt IDs in schedule.');
   if (new Set(schedule.attempts.map(item => item.planned_at)).size !== schedule.attempts.length) throw new Error('Schedule must sample minute slots without replacement.');
   let previous = -1;
-  for (const item of schedule.attempts) {
+  for (let attemptIndex = 0; attemptIndex < schedule.attempts.length; attemptIndex += 1) {
+    const item = schedule.attempts[attemptIndex];
+    if (item.attempt_id !== 'G34A-' + String(attemptIndex + 1).padStart(6, '0')) throw new Error('Attempt IDs must follow the registered sequential identifier format.');
     const time = minuteAligned(item.planned_at, 'planned_at');
     const index = (time - start) / 60000;
     if (index < 0 || time >= end || index <= previous) throw new Error('Schedule attempts must be sorted, unique and inside the registered window.');
