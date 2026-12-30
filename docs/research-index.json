@@ -126,6 +126,21 @@
       "id": "25",
       "title": "R025 — Numerical families, 35–36 and 136–137–999",
       "file": "research/25-number-families-35-36-136-137-999.md"
+    },
+    {
+      "id": "26",
+      "title": "QUANTUM LEAP and LOGOS: a mathematical and structural interface",
+      "file": "research/26-quantum-leap-structural-interface.md"
+    },
+    {
+      "id": "27",
+      "title": "111 and 1111: exact repdigit structure, source genealogy and observation",
+      "file": "research/27-111-and-1111.md"
+    },
+    {
+      "id": "28",
+      "title": "The 3–4 numeric-pattern family: arithmetic, representations, energy claims and testable recurrence",
+      "file": "research/28-the-3-4-numeric-pattern-family.md"
     }
   ],
   "publications": [
@@ -355,6 +370,24 @@
       "status": "prospective-protocol-not-preregistered-or-executed",
       "purpose": "Predeclared 17-token number-family frequency comparison with exact-field and literal-substring outcomes kept separate, using existing private G17/G18.",
       "protocol": "experiments/G32-predeclared-number-family-frequency-protocol.md"
+    },
+    {
+      "id": "33",
+      "status": "prospective-protocol-not-preregistered-or-executed",
+      "purpose": "Same-market customer-need convergence test with frozen need/feature ontology and held-out cohort comparison.",
+      "protocol": "experiments/G33-commercial-customer-reference-protocol.md"
+    },
+    {
+      "id": "34",
+      "status": "instruments-implemented-not-preregistered-or-field-executed",
+      "purpose": "Separate exact-string clock and ambient 111/1111 observation streams; distinct sampling frames and null models.",
+      "protocol": "experiments/G34-111-1111-observation-protocol.md"
+    },
+    {
+      "id": "35",
+      "status": "prospective-protocol-draft-not-preregistered-or-executed",
+      "purpose": "Founder-specified 3–4 number-family exact-field recurrence and separately labelled reversal/decimal-normalization analysis using G17/G18.",
+      "protocol": "experiments/G35-3-4-numeric-pattern-study-protocol.md"
     }
   ]
 }
