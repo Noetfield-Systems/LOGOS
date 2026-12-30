@@ -17,7 +17,7 @@ A separate descriptive workstream documents predeclared digit reversals and deci
 The current Founder-supplied literal set (expanded to version 0.2 before registration or field collection) is:
 
 [
-F={34,43,113,311,114,411,3.13,3.14,4.13,314,413}.
+F={34,43,113,311,114,411,3.13,3.14,4.13,314,413,144,441}.
 ]
 
 The set is frozen for the first proposed G35 confirmatory period. Any additional value discovered after this version is approved must be dated and labelled exploratory; it cannot silently enter the primary outcome.
