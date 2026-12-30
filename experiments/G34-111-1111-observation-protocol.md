@@ -110,7 +110,7 @@ A valid clock sample requires:
 
 A routine of looking at the clock at habitual times is not an independent uniform random sample. If someone checks more often at lunch, before meetings or after notifications, the uniform model does not apply without a sampling model for that behaviour.
 
-A future clock collector should record one row for every scheduled check, with at least: study ID, attempt ID, planned timestamp, actual timestamp or missed-attempt code, time zone/offset, display format, exact displayed value and protocol deviation. This attempt log is not yet implemented as a G34 field instrument. It must remain local and private.
+The G34-A clock instrument now records one row for every scheduled check, including missed attempts, with study ID, attempt ID, planned timestamp, actual timestamp or missed-attempt code, IANA time zone, display format, exact displayed value and a tamper-evident hash chain. Its private schedule and log remain local. See the executable workflow in Section 9.
 
 ## 4. G34-B — ambient number-bearing sources
 
@@ -212,6 +212,12 @@ A p-value or low model probability does not establish an external message, causa
 
 
 
+
+
+
+### Historical Phase-2 status note
+
+The execution-status table and statements in Sections 3–8 record the project state when G34 v2 was published. They are historical snapshots, not the current implementation status. The later **G34 v3** section below supersedes any earlier statement that the clock collector, schedule generator or G34-specific preregistration/closeout had not been implemented.
 
 
 ---
@@ -333,7 +339,13 @@ Closeout verifies every scheduled attempt has exactly one observed or missed ent
 
 ### 9.6 Operational limitation
 
-G34-A includes schedule generation, exact attempt recording, closeout and analysis. It does not yet include an always-on desktop/mobile notification service. The operator must arrange neutral, non-target-revealing prompts from the private schedule and keep the schedule itself concealed until each cue. A terminal process or external reminder that reveals future target times would weaken the design. If the registered time is missed, record it as missed; never reconstruct a result from memory.
+G34-A includes schedule generation, exact attempt recording, closeout and analysis. The neutral-cue runner is implemented at [G34-clock-runner.mjs](../observatory/G34-clock-runner.mjs). Start it only after the private manifest is sealed to the pre-window receipt:
+
+~~~sh
+node observatory/G34-clock-runner.mjs /private/G34-clock-schedule.json /private/G34-clock-manifest.json /private/G34-clock-attempts.jsonl
+~~~
+
+The runner verifies the seal, keeps future sample times hidden, prompts only when each sample is due, records responses and missed checks, and safely skips previously recorded attempt IDs on restart. It requires the process to remain running and a live operator; it does not install persistent desktop/mobile notifications or run as a background service. A terminal process or external reminder that reveals future target times would weaken the design. If the registered time is missed, it is recorded as missed; never reconstruct a result from memory.
 
 ## 10. G34-B — executable source-specific ambient-number analysis
 
@@ -434,7 +446,7 @@ The analysis verifies G17 hash chains, exact registered windows, source/capture 
 | G34-A append-only attempt hash chain and strict local-minute validation | Implemented |
 | G34-A complete-capture closeout and hypergeometric analysis | Implemented |
 | G34-A missed-attempt fail-closed rule | Implemented |
-| G34-A notification/alert runner | Not implemented; use neutral external prompts without exposing future target times |
+| G34-A neutral interactive cue runner | Implemented; no always-on OS notification service or mobile client |
 | G34-B exact literal source-specific sampling plan | Implemented as a configurable pre-registration schema |
 | G34-B cluster-level stratified permutation and bootstrap interval | Implemented |
 | G34-B source-type/capture stratification, cluster separation and effort gate | Implemented |
