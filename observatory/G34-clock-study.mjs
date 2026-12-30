@@ -339,7 +339,8 @@ export function validateAttemptRecords(schedule, rows, requireComplete = true) {
     if (row.status === 'observed') {
       if (!isTimestamp(row.actual_at) || typeof row.observed_value !== 'string') throw new Error('Observed attempt is missing its actual time/value.');
       const delay = Math.abs(Date.parse(row.actual_at) - Date.parse(planned.planned_at)) / 1000;
-      if (delay > schedule.sampling.max_delay_seconds ||
+      if (Date.parse(row.actual_at) < Date.parse(planned.planned_at) ||
+          delay > schedule.sampling.max_delay_seconds ||
           displayValueAt(row.actual_at, schedule.time_zone, schedule.display_format) !==
           displayValueAt(planned.planned_at, schedule.time_zone, schedule.display_format) ||
           row.observed_value !== displayValueAt(row.actual_at, schedule.time_zone, schedule.display_format) ||
@@ -348,6 +349,7 @@ export function validateAttemptRecords(schedule, rows, requireComplete = true) {
       }
     } else if (row.status === 'missed') {
       requireString(row.missed_reason, 'missed_reason');
+      if (Date.parse(row.recorded_at) <= Date.parse(planned.planned_at)) throw new Error('A missed attempt must be recorded after its planned cue time.');
       if (row.actual_at !== null || row.observed_value !== null) throw new Error('Missed attempts cannot contain an observed time/value.');
     } else {
       throw new Error('Unknown attempt status.');
@@ -404,7 +406,8 @@ export function appendAttempt(schedulePath, logPath, attemptId, result, reposito
     const plannedMinute = displayValueAt(attempt.planned_at, schedule.time_zone, schedule.display_format);
     const actualMinute = displayValueAt(result.actual_at, schedule.time_zone, schedule.display_format);
     const delay = Math.abs(Date.parse(result.actual_at) - Date.parse(attempt.planned_at)) / 1000;
-    if (delay > schedule.sampling.max_delay_seconds || plannedMinute !== actualMinute) {
+    if (Date.parse(result.actual_at) < Date.parse(attempt.planned_at) ||
+        delay > schedule.sampling.max_delay_seconds || plannedMinute !== actualMinute) {
       throw new Error('Actual observation must occur within the registered delay and the same local displayed minute.');
     }
     if (result.observed_value !== actualMinute) {
