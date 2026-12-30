@@ -114,6 +114,8 @@ try{
   const linuxCue=sendNativeCue('linux',(command,args)=>{simulatedCommands.push({command,args});return {};});
   assert.equal(linuxCue.sent,true);
   assert.equal(simulatedCommands[2].command,'notify-send');
+  const allNativePayloads=JSON.stringify(simulatedCommands);
+  assert.ok(!allNativePayloads.includes('11:11') && !allNativePayloads.includes('111'));
   const unsupported=sendNativeCue('android',()=>{throw new Error('must not call');});
   assert.equal(unsupported.sent,false);
   const unavailable=sendNativeCue('linux',()=>{const error=new Error('not installed');error.code='ENOENT';throw error;});
