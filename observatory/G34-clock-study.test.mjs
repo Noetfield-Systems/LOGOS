@@ -6,7 +6,7 @@ import { execFileSync } from 'node:child_process';
 import {
   analyzeStudy, appendAttempt, buildSchedule, canonicalJson,
   countTargetMinuteSlots, createCloseout, displayValueAt,
-  hypergeometricUpperTail, prepareStudy, sha256, sealStudy
+  hypergeometricUpperTail, prepareStudy, sealStudy, validateSchedule
 } from './G34-clock-study.mjs';
 
 function closeTo(actual, expected, tolerance = 1e-10) {
@@ -87,12 +87,7 @@ assert.equal(new Set(scheduleA.attempts.map(item => item.planned_at)).size, 50);
 assert.deepEqual(scheduleA.attempts.map(item => Date.parse(item.planned_at)),
   [...scheduleA.attempts.map(item => Date.parse(item.planned_at))].sort((a,b)=>a-b));
 const tampered = { ...scheduleA, attempts: scheduleA.attempts.slice(1) };
-assert.throws(() => {
-  // The analyzer rejects any changed schedule digest before using the sample.
-  const recalculated = { ...tampered, schedule_sha256: scheduleA.schedule_sha256 };
-  if (sha256(canonicalJson(recalculated)) === 'impossible') throw new Error('unreachable');
-  throw new Error('Schedule SHA-256 mismatch.');
-}, /Schedule SHA-256 mismatch/);
+assert.throws(() => validateSchedule(tampered), /Schedule SHA-256 mismatch/);
 
 const root = mkdtempSync(join(tmpdir(), 'g34-clock-test-'));
 const repo = join(root, 'repo');
