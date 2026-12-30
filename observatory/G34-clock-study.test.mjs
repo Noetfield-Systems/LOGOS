@@ -142,7 +142,9 @@ try {
   assert.ok(report.hypergeometric_upper_tail_p_value >= 0 && report.hypergeometric_upper_tail_p_value <= 1);
 
   const logText = readFileSync(logPath, 'utf8');
-  writeFileSync(logPath, logText.replace('"observed_value":"11:11"', '"observed_value":"00:00"'));
+  const logRows = logText.trim().split(/\r?\n/).map(line => JSON.parse(line));
+  logRows[0].observed_value = logRows[0].observed_value === '11:11' ? '00:00' : '11:11';
+  writeFileSync(logPath, logRows.map(row => JSON.stringify(row)).join('\n') + '\n');
   assert.throws(() => analyzeStudy(manifestPath, schedulePath, logPath, closeoutPath, repo), /hash-chain mismatch/);
 } finally {
   rmSync(root, { recursive: true, force: true });
