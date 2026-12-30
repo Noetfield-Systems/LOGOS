@@ -102,14 +102,14 @@ try{
   assert.equal(simulatedCommands[0].command,'osascript');
   const appleScript=simulatedCommands[0].args.join(' ');
   assert.ok(appleScript.includes('LOGOS G34 research'));
-  assert.ok(!appleScript.includes('11:11') && !appleScript.includes('1111'));
+  assert.ok(!appleScript.includes('11:11') && !appleScript.includes('1111') && !appleScript.includes('111'));
   const windowsCue=sendNativeCue('win32',(command,args)=>{simulatedCommands.push({command,args});return {};});
   assert.equal(windowsCue.sent,true);
   assert.equal(simulatedCommands[1].command,'powershell.exe');
   assert.ok(simulatedCommands[1].args.includes('-EncodedCommand'));
   const windowsScript=Buffer.from(simulatedCommands[1].args.at(-1),'base64').toString('utf16le');
   assert.ok(windowsScript.includes('LOGOS G34 research'));
-  assert.ok(!windowsScript.includes('11:11') && !windowsScript.includes('1111'));
+  assert.ok(!windowsScript.includes('11:11') && !windowsScript.includes('1111') && !windowsScript.includes('111'));
   const linuxCue=sendNativeCue('linux',(command,args)=>{simulatedCommands.push({command,args});return {};});
   assert.equal(linuxCue.sent,true);
   assert.equal(simulatedCommands[2].command,'notify-send');
@@ -118,6 +118,26 @@ try{
   const unavailable=sendNativeCue('linux',()=>{const error=new Error('not installed');error.code='ENOENT';throw error;});
   assert.equal(unavailable.sent,false);
   assert.equal(unavailable.error,'ENOENT');
+
+  const fallbackStudy=makeStudy(repo,privateDir,'g34-runner-notify-fallback','f'.repeat(64));
+  const fallbackLogPath=join(privateDir,'fallback-attempts.jsonl');
+  const fallbackPlanned=Date.parse(fallbackStudy.schedule.attempts[0].planned_at);
+  const fallbackValue=displayValueAt(fallbackStudy.schedule.attempts[0].planned_at,
+    fallbackStudy.schedule.time_zone,fallbackStudy.schedule.display_format);
+  const fallbackOutput=[];
+  const fallback=await runClockSchedule(fallbackStudy.schedulePath,fallbackStudy.manifestPath,fallbackLogPath,{
+    repositoryRoot:repo,
+    ask:async()=>fallbackValue,
+    now:()=>fallbackPlanned,
+    wait:async()=>{},
+    notify:()=>({sent:false,reason:'simulated notification daemon missing'}),
+    output:{write:value=>fallbackOutput.push(String(value))}
+  });
+  assert.equal(fallback.native_notifications_sent,0);
+  assert.equal(fallback.native_notifications_unavailable,1);
+  assert.equal(fallback.observed_this_run,1);
+  assert.ok(fallbackOutput.join('').includes('\u0007'));
+
 
   await assert.rejects(runClockSchedule(study.schedulePath,join(privateDir,'bad-manifest.json'),logPath,{
     repositoryRoot:repo,ask:async()=>'',now:()=>planned,wait:async()=>{},output:{write:()=>{}}
