@@ -235,3 +235,11 @@ See [R027](research/27-111-and-1111.md) for source roles, evidence levels, claim
 - Whitson & Galinsky (2008), [“Lacking control increases illusory pattern perception”](https://doi.org/10.1126/science.1159845): retain with the December 10, 2026 PubMed erratum flag already recorded under R027; inspect the correction before relying on the original paper without qualification.
 
 The R027 and G34 files distinguish primary practitioner sources, secondary source genealogy, mathematical references and empirical psychology. Do not treat any one source category as authority for another.
+
+
+## G34 software and execution environment
+
+- Node.js Release Working Group, [Node.js release schedule](https://github.com/nodejs/Release): as of 30 December 2026, Node 26 is Active LTS (LTS since 28 October 2026); Node 24 and 22 are Maintenance LTS. The G34 validation workflow targets Node 26.
+- G34 uses only Node built-in modules: crypto hashing/randomness, Intl time-zone formatting, filesystem append/write operations and child-process Git receipt verification. No third-party runtime dependencies are required.
+- [G34 clock engine](observatory/G34-clock-study.mjs), [G34 ambient engine](observatory/G34-ambient-study.mjs), and their end-to-end test files are documented in the [G34 protocol](experiments/G34-111-1111-observation-protocol.md).
+
