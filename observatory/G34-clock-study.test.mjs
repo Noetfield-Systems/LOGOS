@@ -176,7 +176,7 @@ try {
   });
   const missedLogPath = join(privateDir, 'missed-attempts.jsonl');
   const missedCloseoutPath = join(privateDir, 'missed-closeout.json');
-  writeFileSync(missedLogPath, missedRows.map(row => JSON.stringify(row)).join('\n') + '\\n');
+  writeFileSync(missedLogPath, missedRows.map(row => JSON.stringify(row)).join('\n') + '\n');
   createCloseout(manifestPath, schedulePath, missedLogPath, missedCloseoutPath, repo, closedAt);
   const missedReport = analyzeStudy(manifestPath, schedulePath, missedLogPath, missedCloseoutPath, repo);
   assert.equal(missedReport.status, 'descriptive_only_due_to_missed_attempts');
