@@ -187,6 +187,6 @@ All outputs are bounded, reproducible experiments. No Founder observation datase
 
 ## 3–4 numeric-pattern family
 
-- [R028 — The 3–4 numeric-pattern family](research/28-the-3-4-numeric-pattern-family.md) audits the Founder-supplied forms (34/43, 113/311, 114/411, 3.13/3.14/4.13, 314/413), separates exact reversals and punctuation transforms from numerical equality, and distinguishes physical energy, frequency, subjective energetic salience and symbolic meaning.
+- [R028 — The 3–4 numeric-pattern family](research/28-the-3-4-numeric-pattern-family.md) audits the Founder-supplied forms (34/43, 113/311, 114/411, 3.13/3.14/4.13, 314/413, 144/441), separates exact reversals (including 144↔441, where 144=12²=F12 and 441=21²) and punctuation transforms from numerical equality, and distinguishes physical energy, frequency, subjective energetic salience and symbolic meaning.
 - [G35 — Prospective 3–4 numeric-family observation study](experiments/G35-3-4-numeric-pattern-study-protocol.md) proposes a new, privacy-first study using the existing private G17/G18 path. It does not alter G32. G35 remains a protocol draft: no separate preregistration gate, field collection or results yet.
 - No private Founder observation logs or source media are included in the public corpus. No physical-energy, quantum-mechanical or causal result is claimed.
