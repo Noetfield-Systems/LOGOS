@@ -37,9 +37,20 @@ export function sha256(value) {
 }
 function hashObject(value) { return sha256(canonicalJson(value)); }
 function isTimestamp(value) {
-  return typeof value === 'string' &&
-    /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{1,9})?(?:Z|[+-]\d{2}:\d{2})$/.test(value) &&
-    Number.isFinite(Date.parse(value));
+  if (typeof value !== 'string') return false;
+  const match = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2}):(\d{2})(?:\.\d{1,9})?(Z|([+-])(\d{2}):(\d{2}))$/.exec(value);
+  if (!match) return false;
+  const [, yearText, monthText, dayText, hourText, minuteText, secondText, , , offsetHourText, offsetMinuteText] = match;
+  const year = Number(yearText), month = Number(monthText), day = Number(dayText);
+  const hour = Number(hourText), minute = Number(minuteText), second = Number(secondText);
+  const date = new Date(Date.UTC(year, month - 1, day));
+  if (date.getUTCFullYear() !== year || date.getUTCMonth() + 1 !== month || date.getUTCDate() !== day ||
+      hour > 23 || minute > 59 || second > 59) return false;
+  if (offsetHourText !== undefined) {
+    const offsetHour = Number(offsetHourText), offsetMinute = Number(offsetMinuteText);
+    if (offsetHour > 14 || offsetMinute > 59 || (offsetHour === 14 && offsetMinute !== 0)) return false;
+  }
+  return Number.isFinite(Date.parse(value));
 }
 function requireString(value, field) {
   if (typeof value !== 'string' || value.trim().length === 0) throw new Error(field + ' must be a nonempty string.');
@@ -265,6 +276,7 @@ export function prepareStudy(schedulePath, manifestPath, repositoryRoot = proces
     max_delay_seconds: schedule.sampling.max_delay_seconds,
     schedule_algorithm: SCHEDULE_ALGORITHM,
     analysis_model: MODEL_ID,
+    runtime: schedule.runtime,
     schedule_sha256: schedule.schedule_sha256,
     total_minute_slots: schedule.total_minute_slots,
     target_minute_slots: schedule.target_minute_slots,
