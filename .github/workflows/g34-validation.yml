@@ -6,6 +6,8 @@ on:
       - "observatory/G34-clock-*.mjs"
       - "observatory/G34-clock-study.mjs"
       - "observatory/G34-clock-study.test.mjs"
+      - "observatory/G34-ambient-study.mjs"
+      - "observatory/G34-ambient-study.test.mjs"
       - "experiments/G34-111-1111-observation-protocol.md"
       - ".github/workflows/g34-validation.yml"
   push:
@@ -37,10 +39,13 @@ jobs:
           node --check observatory/G34-clock-study.mjs
           node --check observatory/G34-clock-baseline.test.mjs
           node --check observatory/G34-clock-study.test.mjs
+          node --check observatory/G34-ambient-study.mjs
+          node --check observatory/G34-ambient-study.test.mjs
       - name: Run baseline and end-to-end tests
         run: |
           node observatory/G34-clock-baseline.test.mjs
           node observatory/G34-clock-study.test.mjs
+          node observatory/G34-ambient-study.test.mjs
       - name: Smoke-test the clock baseline CLI
         run: |
           node observatory/G34-clock-baseline.mjs 12h 365 1,5,10,20
