@@ -566,6 +566,7 @@ export function analyzeStudy(manifestPath, schedulePath, logPath, closeoutPath, 
       closeout.manifest_sha256 !== manifest.manifest_sha256 ||
       closeout.schedule_sha256 !== schedule.schedule_sha256 ||
       closeout.attempt_log_sha256 !== log.raw_sha256 ||
+      closeout.last_attempt_hash !== log.last_hash ||
       closeout.attempts_recorded !== log.rows.length ||
       closeout.attempts_planned !== schedule.attempts.length ||
       closeout.attempts_observed !== log.rows.filter(row => row.status === 'observed').length ||
