@@ -112,7 +112,7 @@ Next empirical steps: acquire and checksum a suitable high-resolution river imag
 
 ## R028 / G35 — 3–4 numeric-pattern family (Phase 0 · 30 December 2026)
 
-- [R028](research/28-the-3-4-numeric-pattern-family.md) consolidates the Founder-specified literals, digit-reversal and decimal-separator transformations, arithmetic invariants, existing LOGOS source dossiers, and the distinction between physical energy, frequency, subjective salience and symbolic interpretation.
-- [G35](experiments/G35-3-4-numeric-pattern-study-protocol.md) defines a separate prospective family study using G17/G18. G32 remains unchanged.
+- [R028](research/28-the-3-4-numeric-pattern-family.md) consolidates the Founder-specified literals, digit-reversal (including 144↔441) and decimal-separator transformations, arithmetic invariants including 144=12²=F12 and 441=21², existing LOGOS source dossiers, and the distinction between physical energy, frequency, subjective salience and symbolic interpretation.
+- [G35](experiments/G35-3-4-numeric-pattern-study-protocol.md) defines a separate prospective family study using G17/G18. G32 remains unchanged. G35 v0.2 adds 144 and 441 before preregistration.
 - Before confirmatory inference: implement and test a G35-specific hash-only preregistration/closeout gate; integrate it explicitly with G18; freeze the target family, transform rules, source/capture eligibility, windows, stopping rule, clustering and multiplicity plan.
 - Until those gates are met, only private descriptive/exploratory review is permitted. No Founder dataset has been imported; no physical-energy, quantum-mechanical, statistical-excess or causal result is claimed.
