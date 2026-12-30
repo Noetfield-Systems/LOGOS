@@ -262,3 +262,15 @@ node observatory/G34-clock-baseline.test.mjs
 
 
 The G34-A operator-facing cue runner is [G34-clock-runner.mjs](../observatory/G34-clock-runner.mjs). It requires a sealed private manifest and never prints future scheduled timestamps. It uses native Windows/macOS/Linux desktop cues when available, with a terminal fallback; it is manually launched, foreground and not an Android app or auto-start service.
+
+## G35 — 3–4 numeric-family observation study
+
+[R028](../research/28-the-3-4-numeric-pattern-family.md) documents the Founder-supplied family, exact digit reversals, decimal-separator transformations, digital-root invariants and the boundary between physical energy, frequency and first-person energetic salience.
+
+[G35](G35-3-4-numeric-pattern-study-protocol.md) proposes:
+- G35-A: exact-field family comparison as the primary endpoint, with literal-substring hits reported separately;
+- G35-B: predeclared reversal and decimal-normalization relationships, kept descriptive until a transform-aware analyzer and suitable baseline are implemented.
+
+G35 reuses the existing local-only G17 recorder and G18 analyzer. It does not modify or reuse the G32 frozen target family or receipt. A G35-specific hash-only preregistration/closeout gate and explicit G18 integration are prerequisites for confirmatory inference.
+
+**Status:** protocol draft only; no G35 preregistration, observation windows, Founder records, field analysis or results. No physical-energy, quantum-mechanical or causal result is claimed.
