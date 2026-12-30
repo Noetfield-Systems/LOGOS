@@ -68,7 +68,7 @@ For a base-10 integer \(n=\sum_{i=0}^{k}d_i10^i\), because \(10\equiv1\pmod 9\),
 
 \[
 n\equiv\sum_{i=0}^{k}d_i\pmod 9.
-]
+\]
 
 Thus digit sum and digital root describe a residue class modulo 9. They are useful exact arithmetic summaries, but they compress many different integers into the same equivalence class. Equality of digital roots is much weaker than equality of values and does not identify a shared generator.
 
