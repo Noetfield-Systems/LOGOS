@@ -110,3 +110,9 @@ Next empirical steps: acquire and checksum a suitable high-resolution river imag
 - [G34-A tests](observatory/G34-clock-study.test.mjs) and [G34-B tests](observatory/G34-ambient-study.test.mjs) include DST, exact matching, receipt sealing, record integrity, closeout and tamper tests. [G34 validation workflow](.github/workflows/g34-validation.yml) targets Node 26 Active LTS.
 - G34-A neutral cue runner is implemented and requires a sealed manifest; it is not a persistent OS notification service. Remaining operational gaps: no real observation windows, preregistration receipts, private datasets or field analysis. Source-generation nulls for a particular ambient class must be justified by its own sampling process. No Founder observation result or causal/physical claim is made.
 
+## R028 / G35 — 3–4 numeric-pattern family (Phase 0 · 30 December 2026)
+
+- [R028](research/28-the-3-4-numeric-pattern-family.md) consolidates the Founder-specified literals, digit-reversal and decimal-separator transformations, arithmetic invariants, existing LOGOS source dossiers, and the distinction between physical energy, frequency, subjective salience and symbolic interpretation.
+- [G35](experiments/G35-3-4-numeric-pattern-study-protocol.md) defines a separate prospective family study using G17/G18. G32 remains unchanged.
+- Before confirmatory inference: implement and test a G35-specific hash-only preregistration/closeout gate; integrate it explicitly with G18; freeze the target family, transform rules, source/capture eligibility, windows, stopping rule, clustering and multiplicity plan.
+- Until those gates are met, only private descriptive/exploratory review is permitted. No Founder dataset has been imported; no physical-energy, quantum-mechanical, statistical-excess or causal result is claimed.
