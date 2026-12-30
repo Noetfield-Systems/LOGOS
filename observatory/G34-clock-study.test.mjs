@@ -48,7 +48,7 @@ assert.equal(spring.target_minute_slots, 2);
 const fall = countTargetMinuteSlots({
   start_at: '2026-11-01T07:00:00.000Z',
   end_at: '2026-11-02T08:00:00.000Z',
-  time_zone: 'America/Vancouver',
+  time_zone: 'America/New_York',
   display_format: '24h'
 });
 assert.equal(fall.total_minute_slots, 25 * 60);
@@ -61,9 +61,17 @@ const ordinary = countTargetMinuteSlots({
 });
 assert.equal(ordinary.total_minute_slots, 1440);
 assert.equal(ordinary.target_minute_slots, 2);
-assert.equal(displayValueAt('2026-12-01T19:11:00.000Z', 'America/Vancouver', '12h'), '11:11');
-assert.equal(displayValueAt('2026-12-01T19:11:00.000Z', 'America/Vancouver', '24h'), '11:11');
-assert.equal(displayValueAt('2026-12-01T09:11:00.000Z', 'America/Vancouver', '12h'), '1:11');
+assert.equal(displayValueAt('2026-12-01T19:11:00.000Z', 'America/Vancouver', '12h'), '12:11');
+assert.equal(displayValueAt('2026-12-01T19:11:00.000Z', 'America/Vancouver', '24h'), '12:11');
+assert.equal(displayValueAt('2026-12-01T09:11:00.000Z', 'America/Vancouver', '12h'), '2:11');
+const bcPermanentTime = countTargetMinuteSlots({
+  start_at: '2026-11-01T07:00:00.000Z',
+  end_at: '2026-11-02T07:00:00.000Z',
+  time_zone: 'America/Vancouver',
+  display_format: '24h'
+});
+assert.equal(bcPermanentTime.total_minute_slots, 1440);
+assert.equal(bcPermanentTime.target_minute_slots, 1);
 
 const pop = 10, targets = 2, draws = 3;
 closeTo(hypergeometricUpperTail(pop, targets, draws, 1), 8 / 15);
