@@ -5,6 +5,7 @@
  * A clock attempt is timestamped when the operator submits the display value.
  */
 import { createInterface } from 'node:readline/promises';
+import { loadAndVerifyAttempts, validateAttemptRecords } from './G34-clock-study.mjs';
 import { readFileSync, existsSync } from 'node:fs';
 import { resolve, relative, sep, isAbsolute } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -17,24 +18,6 @@ function privatePath(path, label, root) {
   }
   return full;
 }
-function loadAttemptIds(path) {
-  if(!existsSync(path)) return new Set();
-  const lines=readFileSync(path,'utf8').split(/\r?\n/).filter(Boolean);
-  const rows=lines.map(line=>JSON.parse(line));
-  let previous=null;
-  const ids=new Set();
-  for(let i=0;i<rows.length;i+=1) {
-    const {hash,...body}=rows[i];
-    const {createHash}=awaitImportUnavailable();
-    if(body.previous!==previous || typeof hash!=='string') {
-      throw new Error('Attempt log hash-chain shape is invalid; use the G34 study engine to verify and repair the source.');
-    }
-    previous=hash;
-    if(ids.has(body.attempt_id)) throw new Error('Duplicate attempt ID in existing log.');
-    ids.add(body.attempt_id);
-  }
-  return ids;
-}
 function delay(ms) { return new Promise(resolvePromise=>setTimeout(resolvePromise,Math.max(0,Math.min(ms,60000)))); }
 
 export async function runClockSchedule(schedulePath,logPath,io={}) {
@@ -43,23 +26,14 @@ export async function runClockSchedule(schedulePath,logPath,io={}) {
   const logFile=privatePath(logPath,'Private G34 attempt log',root);
   const schedule=JSON.parse(readFileSync(scheduleFile,'utf8'));
   validateSchedule(schedule);
-  if(!io.input && !process.stdin.isTTY) throw new Error('G34 neutral-cue runner requires an interactive terminal.');
+  if(!ask && !io.input && !process.stdin.isTTY) throw new Error('G34 neutral-cue runner requires an interactive terminal.');
   const input=io.input??process.stdin, output=io.output??process.stdout;
   const now=io.now??(()=>Date.now());
   const wait=io.wait??delay;
   const ask=io.ask;
-  const ids=new Set();
-  if(existsSync(logFile)) {
-    const lines=readFileSync(logFile,'utf8').split(/\r?\n/).filter(Boolean);
-    let previous=null;
-    for(let i=0;i<lines.length;i+=1) {
-      const row=JSON.parse(lines[i]); const {hash,...body}=row;
-      const expected=(await import('node:crypto')).createHash('sha256').update(JSON.stringify(body)).digest('hex');
-      if(body.previous!==previous || hash!==expected) throw new Error('Existing attempt log hash-chain mismatch.');
-      if(body.study_id!==schedule.study_id || ids.has(body.attempt_id)) throw new Error('Existing attempt log contains a foreign or duplicate attempt.');
-      ids.add(body.attempt_id); previous=hash;
-    }
-  }
+  const existing=existsSync(logFile)?loadAndVerifyAttempts(logFile):{rows:[]};
+  validateAttemptRecords(schedule,existing.rows,false);
+  const ids=new Set(existing.rows.map(row=>row.attempt_id));
   const rl=ask?null:createInterface({input,output});
   let observed=0,missed=0,already=0;
   try {
