@@ -77,7 +77,7 @@ assert.equal(synthetic.cluster_analysis.status,'cluster_level_observational_perm
 assert.ok(Number.isFinite(synthetic.cluster_analysis.permutation_p_value_two_sided));
 assert.equal(synthetic.cluster_analysis.bootstrap_replicates,1000);
 
-const crossWindowDuplicate=g17Rows(['111','222'],'same',syntheticConfig.windows.control.start_at);
+const crossWindowDuplicate=g17Rows(['111','222'],'foc',syntheticConfig.windows.control.start_at);
 assert.throws(()=>analyzeG34BData(focalSynthetic,crossWindowDuplicate,syntheticConfig,3600,3600),/Same cluster/);
 const noCluster=[appendG17ChainRecord([],{
   observed_at:'2035-01-01T00:00:00.000Z',value:'111',source_type:'receipt',capture_method:'direct',related_tags:[]
