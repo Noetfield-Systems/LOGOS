@@ -325,7 +325,7 @@ export function sealStudy(manifestPath, commitSha, repositoryRoot = process.cwd(
   return manifest.registration_receipt;
 }
 
-function validateAttemptRecords(schedule, rows, requireComplete = true) {
+export function validateAttemptRecords(schedule, rows, requireComplete = true) {
   const byId = new Map(schedule.attempts.map(item => [item.attempt_id, item]));
   const seen = new Set();
   for (const row of rows) {
@@ -358,7 +358,7 @@ function validateAttemptRecords(schedule, rows, requireComplete = true) {
 }
 
 function logCore(row) { const copy = { ...row }; delete copy.hash; return copy; }
-function loadAndVerifyAttempts(path) {
+export function loadAndVerifyAttempts(path) {
   if (!existsSync(path)) throw new Error('Attempt log not found: ' + path);
   const raw = readFileSync(path);
   const lines = raw.toString('utf8').split(/\r?\n/).filter(Boolean);
