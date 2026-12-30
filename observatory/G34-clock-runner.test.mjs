@@ -106,6 +106,7 @@ try{
   const windowsCue=sendNativeCue('win32',(command,args)=>{simulatedCommands.push({command,args});return {};});
   assert.equal(windowsCue.sent,true);
   assert.equal(simulatedCommands[1].command,'powershell.exe');
+  assert.ok(simulatedCommands[1].args.includes('-STA'));
   assert.ok(simulatedCommands[1].args.includes('-EncodedCommand'));
   const windowsScript=Buffer.from(simulatedCommands[1].args.at(-1),'base64').toString('utf16le');
   assert.ok(windowsScript.includes('LOGOS G34 research'));
