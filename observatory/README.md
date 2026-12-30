@@ -111,3 +111,14 @@ G34-A requires a complete record for each scheduled attempt. Any missed attempt 
 
 No Founder data or field result is stored in this repository. The instruments and tests are implemented; no real study is preregistered or executed.
 
+
+
+- [G34 clock runner](G34-clock-runner.mjs) verifies the sealed registration, waits for scheduled cues without printing future timestamps, records exact operator responses and explicit misses, and can resume without duplicating recorded attempt IDs.
+
+Run the neutral-cue runner only after the schedule has been registered and sealed:
+
+~~~sh
+node observatory/G34-clock-runner.mjs /private/G34-clock-schedule.json /private/G34-clock-manifest.json /private/G34-clock-attempts.jsonl
+~~~
+
+This requires an active terminal and a human observer. It is not an OS-level notification service. It must not be run before the preregistration receipt commit is pushed and visible.
