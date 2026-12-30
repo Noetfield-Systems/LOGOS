@@ -171,7 +171,17 @@ All outputs are bounded, reproducible experiments. No Founder observation datase
 
 ## 111, 1111 and repeated-number observation
 
-- [R027 — 111 and 1111](research/27-111-and-1111.md) now includes the Phase-2 repunit theorem, edition-specific source genealogy, repdigit psychology, clock-time base rates and explicit claim/evidence boundaries.
-- [G34 v2 — exact-string observation protocol](experiments/G34-111-1111-observation-protocol.md) separates random clock-display sampling from source-specific ambient-number observation; it preserves exact forms and does not modify G32.
-- [G34 clock baseline calculator](observatory/G34-clock-baseline.mjs) and [tests](observatory/G34-clock-baseline.test.mjs) implement reproducible 12h/24h display probabilities. The calculator is a mathematical baseline, not a field collector or preregistration gate. No personal observations have been imported and no field result is claimed.
+- [R027 — 111 and 1111](research/27-111-and-1111.md) includes exact repunit structure, source genealogy, repdigit psychology, clock base rates and claim/evidence boundaries.
+- [G34 v3 protocol](experiments/G34-111-1111-observation-protocol.md) defines independent executable streams for clock sampling (G34-A) and ambient source records (G34-B); G32 remains unchanged.
+- [G34-A clock instrument](observatory/G34-clock-study.mjs) implements schedule generation, hash-only preregistration/seal, attempt capture, closeout and finite-population analysis. [Neutral cue runner](observatory/G34-clock-runner.mjs) performs sealed, target-blind prompting without exposing future sample times. [End-to-end tests](observatory/G34-clock-study.test.mjs) and [runner tests](observatory/G34-clock-runner.test.mjs).
+- [G34-B ambient instrument](observatory/G34-ambient-study.mjs) implements source-specific preregistration, G17 provenance validation, pseudonymous cluster analysis, stratified permutation and bootstrap intervals. [End-to-end tests](observatory/G34-ambient-study.test.mjs).
+- [G34 validation workflow](.github/workflows/g34-validation.yml) checks Node 26 compatibility and runs all G34 tests. No real observation data have been imported; no field result is claimed.
+
+
+
+### G34-A runner and timezone reproducibility
+
+- [Neutral cue runner](observatory/G34-clock-runner.mjs) now verifies the sealed pre-registration manifest before prompting, keeps future timestamps private, records observed/missed attempts, and avoids duplicate prompts on restart. It is an interactive process, not a persistent OS notification service.
+- Schedule metadata includes Node, ICU and tzdb versions; schedule validation requires the same ICU/tzdb environment, because time-zone rules alter the actual local 11:11 population.
+- The 2026 British Columbia switch to permanent UTC−7 Pacific Time is covered in the R027 timezone note. The G34 regression tests cover Vancouver's permanent-time transition and the autumn DST fallback in New York.
 

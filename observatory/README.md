@@ -97,3 +97,28 @@ node observatory/G34-clock-baseline.test.mjs
 ~~~
 
 The model assumes independent, uniform sampling over the 1,440 minute-of-day slots and a fixed display format. It is not a schedule generator, observation collector or inferential test of actual field data. Do not use it for routine or target-conditioned checks, or as a probability model for licence plates, receipts, addresses or other ambient numeric sources. The calculator's tests use synthetic deterministic inputs only; no Founder data is involved.
+
+
+## G34-A / G34-B — operational instruments
+
+- [G34-A clock engine](G34-clock-study.mjs) generates a cryptographically seeded, unique UTC-minute schedule; maps it to the registered IANA timezone and display format; seals a hash-only preregistration receipt; records observed/missed attempts in a private hash chain; and performs a finite-population hypergeometric analysis after validated closeout.
+- [G34-B ambient engine](G34-ambient-study.mjs) verifies G17 records, requires a pseudonymous cluster tag in each eligible record, separates exact 111/1111 matches from substring diagnostics, and performs source/capture-stratified cluster-label permutation with cluster bootstrap uncertainty.
+- Tests: [G34-A](G34-clock-study.test.mjs) · [G34-B](G34-ambient-study.test.mjs) · [quick baseline](G34-clock-baseline.test.mjs).
+
+All configs, seeds, schedules, manifests, raw observations, cluster tags, attempt logs, closeouts and reports must remain outside the Git checkout. Only hash-only preregistration receipts are committed before collection. Git commit timestamps provide repository provenance, not trusted third-party timestamping.
+
+G34-A requires a complete record for each scheduled attempt. Any missed attempt suppresses the inferential p-value. G34-B requires one opaque cluster tag per eligible G17 record, no cluster reused in both windows, at least two clusters in each common source/capture stratum, and effort difference within the predeclared limit; otherwise the report is descriptive only.
+
+No Founder data or field result is stored in this repository. The instruments and tests are implemented; no real study is preregistered or executed.
+
+
+
+- [G34 clock runner](G34-clock-runner.mjs) verifies the sealed registration, waits for scheduled cues without printing future timestamps, records exact operator responses and explicit misses, and can resume without duplicating recorded attempt IDs.
+
+Run the neutral-cue runner only after the schedule has been registered and sealed:
+
+~~~sh
+node observatory/G34-clock-runner.mjs /private/G34-clock-schedule.json /private/G34-clock-manifest.json /private/G34-clock-attempts.jsonl
+~~~
+
+This requires an active terminal and a human observer. It is not an OS-level notification service. It must not be run before the preregistration receipt commit is pushed and visible.

@@ -232,6 +232,22 @@ See [R027](research/27-111-and-1111.md) for source roles, evidence levels, claim
 - Solara / NVisible, [The 11:11 Doorway](https://1111doorway.org/): primary source for the movement's clock-time / Doorway account.
 - Walter D. Pullen, archived Usenet repost, [“The Next Major Planetary Activation — 11:11 January 11, 1992”](https://www.v-j-enterprises.com/gate1111.html), timestamped 11 November 1991: contemporaneous evidence that the activation announcement circulated by that date; not proof of sole origin.
 - Ben Zimmer (2019), [“Frequency illusion” in the OED](https://languagelog.ldc.upenn.edu/nll/?p=42180): account of Arnold Zwicky's term and selective-attention phenomenon.
-- Whitson & Galinsky (2008), [“Lacking control increases illusory pattern perception”](https://doi.org/10.1126/science.1159845): retain with the December 10, 2026 PubMed erratum flag already recorded under R027; inspect the correction before relying on the original paper without qualification.
+- Whitson & Galinsky (2008), [“Lacking control increases illusory pattern perception”](https://doi.org/10.1126/science.1159845): its [10 December 2026 erratum](https://pubmed.ncbi.nlm.nih.gov/43165693/) is indexed by PubMed (DOI 10.1126/science.aeo7900). The full correction text was not available in the reviewed indexed records; do not rely on the original report without checking the publisher's notice.
 
 The R027 and G34 files distinguish primary practitioner sources, secondary source genealogy, mathematical references and empirical psychology. Do not treat any one source category as authority for another.
+
+
+## G34 software and execution environment
+
+- Node.js Release Working Group, [Node.js release schedule](https://github.com/nodejs/Release): as of 30 December 2026, Node 26 is Active LTS (LTS since 28 October 2026); Node 24 and 22 are Maintenance LTS. The G34 validation workflow targets Node 26.
+- G34 uses only Node built-in modules: crypto hashing/randomness, Intl time-zone formatting, filesystem append/write operations and child-process Git receipt verification. No third-party runtime dependencies are required.
+- [G34 clock engine](observatory/G34-clock-study.mjs), [G34 ambient engine](observatory/G34-ambient-study.mjs), and their end-to-end test files are documented in the [G34 protocol](experiments/G34-111-1111-observation-protocol.md).
+
+
+
+- Government of British Columbia (2 March 2026), [Adopting permanent daylight saving time](https://news.gov.bc.ca/releases/2026AG0013-000209): confirms the final spring-forward on 8 March 2026 and no fallback on 1 November 2026 for the majority of B.C.
+- Government of British Columbia (17 September 2026), [No falling back with B.C.'s new time zone code, Pacific Time: PCT](https://news.gov.bc.ca/releases/2026CITZ0009-001073): confirms the province-wide Pacific Time designation and PCT abbreviation for the UTC−7 year-round standard; notes local exceptions.
+- Province of British Columbia, [Order in Council 63/2026](https://www.bclaws.gov.bc.ca/civix/document/id/oic/oic_cur/0063_2026): brings the Interpretation Amendment Act into force effective 9 March 2026 and repeals the former Daylight Saving Time Regulation.
+- National Research Council Canada, [Time zones and daylight saving time](https://www.cnrc.canada.ca/en/certifications-evaluations-standards/canadas-official-time/time-zones-daylight-saving-time): official current summary of Canadian time standards, including B.C. Pacific Time at UTC−7 year-round.
+- G34 timezone regression coverage uses the IANA America/New_York zone for the conventional autumn fallback; the clock engine reads timezone rules from the registered runtime's ICU/tzdb version.
+

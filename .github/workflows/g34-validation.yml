@@ -1,0 +1,55 @@
+name: G34 validation
+
+on:
+  pull_request:
+    paths:
+      - "observatory/G34-clock-*.mjs"
+      - "observatory/G34-clock-runner.mjs"
+      - "observatory/G34-clock-runner.test.mjs"
+      - "observatory/G34-ambient-study.mjs"
+      - "observatory/G34-ambient-study.test.mjs"
+      - "experiments/G34-111-1111-observation-protocol.md"
+      - ".github/workflows/g34-validation.yml"
+  push:
+    branches: [main]
+    paths:
+      - "observatory/G34-clock-*.mjs"
+      - ".github/workflows/g34-validation.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  g34-clock-validation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Set up active Node.js LTS
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: "26"
+      - name: Syntax-check G34 instruments
+        run: |
+          node --check observatory/G34-clock-baseline.mjs
+          node --check observatory/G34-clock-study.mjs
+          node --check observatory/G34-clock-baseline.test.mjs
+          node --check observatory/G34-clock-study.test.mjs
+          node --check observatory/G34-clock-runner.mjs
+          node --check observatory/G34-clock-runner.test.mjs
+          node --check observatory/G34-ambient-study.mjs
+          node --check observatory/G34-ambient-study.test.mjs
+      - name: Run baseline and end-to-end tests
+        run: |
+          node observatory/G34-clock-baseline.test.mjs
+          node observatory/G34-clock-study.test.mjs
+          node observatory/G34-clock-runner.test.mjs
+          node observatory/G34-ambient-study.test.mjs
+      - name: Smoke-test the clock baseline CLI
+        run: |
+          node observatory/G34-clock-baseline.mjs 12h 365 1,5,10,20
+          node observatory/G34-clock-baseline.mjs 24h 365 1,5,10,20
