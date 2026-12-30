@@ -6,7 +6,7 @@ import { execFileSync } from 'node:child_process';
 import {
   buildSchedule, displayValueAt, loadAndVerifyAttempts, prepareStudy, sealStudy
 } from './G34-clock-study.mjs';
-import { runClockSchedule } from './G34-clock-runner.mjs';
+import { runClockSchedule, sendNativeCue } from './G34-clock-runner.mjs';
 
 function git(root,args) {
   return execFileSync('git',args,{cwd:root,encoding:'utf8',stdio:'pipe'}).trim();
@@ -52,15 +52,19 @@ try{
   const planned=Date.parse(study.schedule.attempts[0].planned_at);
   const value=displayValueAt(study.schedule.attempts[0].planned_at,study.schedule.time_zone,study.schedule.display_format);
   const outputText=[];
+  const cueCalls=[];
   const summary=await runClockSchedule(study.schedulePath,study.manifestPath,logPath,{
     repositoryRoot:repo,
     ask:async()=>value,
     now:()=>planned,
     wait:async()=>{},
+    notify:()=>{cueCalls.push('notify');return {sent:true,platform:'test',method:'mock-native'};},
     output:{write:value=>{outputText.push(String(value));}}
   });
   assert.equal(summary.observed_this_run,1);
   assert.equal(summary.missed_this_run,0);
+  assert.equal(summary.native_notifications_sent,1);
+  assert.deepEqual(cueCalls,['notify']);
   assert.equal(summary.remaining,0);
   assert.ok(existsSync(logPath));
   const log=loadAndVerifyAttempts(logPath);
@@ -92,10 +96,33 @@ try{
   assert.equal(missed.missed_this_run,1);
   assert.equal(loadAndVerifyAttempts(missedLogPath).rows[0].status,'missed');
 
+  const simulatedCommands=[];
+  const darwinCue=sendNativeCue('darwin',(command,args)=>{simulatedCommands.push({command,args});return {};});
+  assert.equal(darwinCue.sent,true);
+  assert.equal(simulatedCommands[0].command,'osascript');
+  const appleScript=simulatedCommands[0].args.join(' ');
+  assert.ok(appleScript.includes('LOGOS G34 research'));
+  assert.ok(!appleScript.includes('11:11') && !appleScript.includes('1111'));
+  const windowsCue=sendNativeCue('win32',(command,args)=>{simulatedCommands.push({command,args});return {};});
+  assert.equal(windowsCue.sent,true);
+  assert.equal(simulatedCommands[1].command,'powershell.exe');
+  assert.ok(simulatedCommands[1].args.includes('-EncodedCommand'));
+  const windowsScript=Buffer.from(simulatedCommands[1].args.at(-1),'base64').toString('utf16le');
+  assert.ok(windowsScript.includes('LOGOS G34 research'));
+  assert.ok(!windowsScript.includes('11:11') && !windowsScript.includes('1111'));
+  const linuxCue=sendNativeCue('linux',(command,args)=>{simulatedCommands.push({command,args});return {};});
+  assert.equal(linuxCue.sent,true);
+  assert.equal(simulatedCommands[2].command,'notify-send');
+  const unsupported=sendNativeCue('android',()=>{throw new Error('must not call');});
+  assert.equal(unsupported.sent,false);
+  const unavailable=sendNativeCue('linux',()=>{const error=new Error('not installed');error.code='ENOENT';throw error;});
+  assert.equal(unavailable.sent,false);
+  assert.equal(unavailable.error,'ENOENT');
+
   await assert.rejects(runClockSchedule(study.schedulePath,join(privateDir,'bad-manifest.json'),logPath,{
     repositoryRoot:repo,ask:async()=>'',now:()=>planned,wait:async()=>{},output:{write:()=>{}}
   }),/G34 manifest not found/);
 }finally{
   rmSync(root,{recursive:true,force:true});
 }
-console.log('PASS G34 neutral clock runner: sealed preregistration, no schedule leakage, observed capture, missed-attempt recording and replay idempotency');
+console.log('PASS G34 neutral clock runner: sealed preregistration, native cue adapters, target secrecy, observed/missed capture and replay idempotency');
