@@ -232,9 +232,8 @@ export function createAmbientCloseout(manifestPath, focalPath, controlPath, foca
     [controlPath,'Private control G17 log'],[closeoutPath,'Private G34-B closeout']]) privatePath(path,label,repositoryRoot);
   if (captureComplete !== true) throw new Error('G34-B closeout requires explicit complete-capture attestation.');
   const manifest = readJson(manifestPath,'G34-B manifest');
-  if (manifest.manifest_sha256 !== hashObject(manifestCore(manifest)) || !manifest.registration_receipt) {
-    throw new Error('G34-B must be sealed to a committed preregistration receipt before closeout.');
-  }
+  validateConfig(manifest);
+  validateManifestAndReceipt(manifest,repositoryRoot);
   if (!isTimestamp(closedAt) || Date.parse(closedAt) < Math.max(
     Date.parse(manifest.windows.focal.end_at), Date.parse(manifest.windows.control.end_at))) {
     throw new Error('Closeout must occur after both registered windows end.');
@@ -424,7 +423,9 @@ export function analyzeAmbientStudy(manifestPath,focalPath,controlPath,closeoutP
     closeout.study_id!==manifest.study_id || closeout.manifest_sha256!==manifest.manifest_sha256 ||
     closeout.focal.log_sha256!==focal.raw_sha256 || closeout.control.log_sha256!==control.raw_sha256 ||
     closeout.focal.records!==focal.rows.length || closeout.control.records!==control.rows.length ||
-    closeout.capture_complete!==true || !isTimestamp(closeout.closed_at)) {
+    closeout.capture_complete!==true || !isTimestamp(closeout.closed_at) ||
+    Date.parse(closeout.closed_at)<Math.max(Date.parse(manifest.windows.focal.end_at),Date.parse(manifest.windows.control.end_at)) ||
+    closeout.focal.last_hash!==focal.last_hash || closeout.control.last_hash!==control.last_hash) {
     throw new Error('G34-B closeout does not match manifest and raw G17 logs.');
   }
   rowsWithinWindow(focal.rows,manifest.windows.focal,'focal',manifest.sampling_plan);
