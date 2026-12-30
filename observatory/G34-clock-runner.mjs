@@ -5,7 +5,7 @@
  * A clock attempt is timestamped when the operator submits the display value.
  */
 import { createInterface } from 'node:readline/promises';
-import { appendAttempt, loadAndVerifyAttempts, validateAttemptRecords, validateSchedule } from './G34-clock-study.mjs';
+import { appendAttempt, loadAndVerifyAttempts, validateAttemptRecords, validateSchedule, verifySealedStudy } from './G34-clock-study.mjs';
 import { readFileSync, existsSync } from 'node:fs';
 import { resolve, relative, sep, isAbsolute } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -19,12 +19,14 @@ function privatePath(path, label, root) {
 }
 function delay(ms) { return new Promise(resolvePromise=>setTimeout(resolvePromise,Math.max(0,Math.min(ms,60000)))); }
 
-export async function runClockSchedule(schedulePath,logPath,io={}) {
-  const root=process.cwd();
+export async function runClockSchedule(schedulePath,manifestPath,logPath,io={}) {
+  const root=io.repositoryRoot??process.cwd();
   const scheduleFile=privatePath(schedulePath,'Private G34 schedule',root);
+  const manifestFile=privatePath(manifestPath,'Private G34 manifest',root);
   const logFile=privatePath(logPath,'Private G34 attempt log',root);
   const schedule=JSON.parse(readFileSync(scheduleFile,'utf8'));
   validateSchedule(schedule);
+  verifySealedStudy(manifestFile,schedule,root);
   const ask=io.ask;
   if(!ask && !io.input && !process.stdin.isTTY) throw new Error('G34 neutral-cue runner requires an interactive terminal.');
   const input=io.input??process.stdin, output=io.output??process.stdout;
@@ -103,11 +105,11 @@ export async function runClockSchedule(schedulePath,logPath,io={}) {
   return summary;
 }
 async function main() {
-  const [schedulePath,logPath,...extra]=process.argv.slice(2);
-  if(!schedulePath || !logPath || extra.length) {
-    throw new Error('Usage: node observatory/G34-clock-runner.mjs <private-schedule.json> <private-attempts.jsonl>');
+  const [schedulePath,manifestPath,logPath,...extra]=process.argv.slice(2);
+  if(!schedulePath || !manifestPath || !logPath || extra.length) {
+    throw new Error('Usage: node observatory/G34-clock-runner.mjs <private-schedule.json> <private-manifest.json> <private-attempts.jsonl>');
   }
-  await runClockSchedule(schedulePath,logPath);
+  await runClockSchedule(schedulePath,manifestPath,logPath);
 }
 if(process.argv[1] && import.meta.url===pathToFileURL(resolve(process.argv[1])).href) {
   try{await main();}catch(error){process.stderr.write(error.message+'\n');process.exitCode=1;}
