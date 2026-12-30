@@ -121,4 +121,4 @@ Run the neutral-cue runner only after the schedule has been registered and seale
 node observatory/G34-clock-runner.mjs /private/G34-clock-schedule.json /private/G34-clock-manifest.json /private/G34-clock-attempts.jsonl
 ~~~
 
-This requires an active terminal and a human observer. It is not an OS-level notification service. It must not be run before the preregistration receipt commit is pushed and visible.
+This requires an active terminal and a human observer. At each due attempt it tries a native Windows PowerShell dialog, macOS AppleScript notification, or Linux `notify-send`; if unavailable it falls back to a terminal bell and prompt. The process must be launched manually and remain running; there is no auto-start-at-login daemon or Android client. It must not be run before the preregistration receipt commit is pushed and visible.
