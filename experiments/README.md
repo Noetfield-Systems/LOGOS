@@ -235,14 +235,27 @@ G18 supports the predeclared family with:
 
 ## G34 — 111, 1111 and 11:11: exact-string observation
 
-[R027](../research/27-111-and-1111.md) supplies the source-backed research dossier. [G34 v2](G34-111-1111-observation-protocol.md) separates random clock-display sampling from ambient number-bearing sources. The two streams use different sampling frames and must not share a null model.
+[R027](../research/27-111-and-1111.md) supplies the research dossier. [G34 v3](G34-111-1111-observation-protocol.md) separates the clock stream (G34-A) from ambient sources (G34-B); the two use different sampling frames and null models.
 
-The theoretical minute-slot baseline is implemented in [G34-clock-baseline.mjs](../observatory/G34-clock-baseline.mjs), with deterministic tests in [G34-clock-baseline.test.mjs](../observatory/G34-clock-baseline.test.mjs). Example commands:
+### G34-A — clock display
+
+- [Engine](../observatory/G34-clock-study.mjs): IANA time zone, actual UTC minute population, DST-aware target-slot counting, uniform without-replacement schedule, hash-only registration receipt, local append-only attempts, closeout and exact hypergeometric test.
+- [End-to-end tests](../observatory/G34-clock-study.test.mjs): timezone/DST, deterministic schedule, receipt seal, hash chain, closeout, analysis and tamper checks.
+- [Quick baseline calculator](../observatory/G34-clock-baseline.mjs) remains a simple with-replacement illustration; the study engine is authoritative for registered field studies.
+
+### G34-B — ambient sources
+
+- [Engine](../observatory/G34-ambient-study.mjs): predeclared exact tokens, G17 chain verification, source/capture strata, pseudonymous cluster units, source-cluster permutation and bootstrap interval, effort balance and closeout.
+- [End-to-end tests](../observatory/G34-ambient-study.test.mjs): exact/substring separation, overlapping token diagnostics, cluster overlap rejection, receipts, closeout and raw-log tamper detection.
+
+Run the test suite:
 
 ~~~sh
-node observatory/G34-clock-baseline.mjs 12h 365 1,5,10,20
-node observatory/G34-clock-baseline.mjs 24h 365 1,5,10,20
+node --check observatory/G34-clock-study.mjs
+node --check observatory/G34-ambient-study.mjs
+node observatory/G34-clock-study.test.mjs
+node observatory/G34-ambient-study.test.mjs
 node observatory/G34-clock-baseline.test.mjs
 ~~~
 
-**Status:** baseline calculator implemented and tests passed locally. No random schedule generator, attempt-level clock recorder, G34-specific preregistration/closeout, source-specific ambient null model or field result is claimed. No Founder observations or identifying records are committed.
+**Status:** both research instruments and synthetic tests are implemented. No real G34 window is registered or executed; all private schedules, manifests, attempt logs, G17 records and reports remain outside the Git checkout. No Founder observations or result are claimed.
