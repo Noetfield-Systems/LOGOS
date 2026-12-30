@@ -120,7 +120,9 @@ Under an illustrative uniform sample space of positive four-digit integers from 
 - exactly 1111 is one of 9,000 possible integers, so its probability is \(1/9000\);
 - the nine four-digit repdigits from 1111 through 9999 represent \(9/9000=1/1000\).
 
-This is a mathematical baseline for a uniform draw from that artificial sample space only. It is **not** a default probability for licence plates, receipts and prices, addresses, phone or account identifiers, route numbers, odometers, dates, clocks or documents.
+For comparison, in a uniform sample space of positive three-digit integers from 100 through 999, exactly 111 is one of 900 possibilities (1/900), and all nine three-digit repdigits represent 9/900 (1/100).
+
+These are mathematical baselines for uniform draws from artificial sample spaces only. They are **not** default probabilities for licence plates, receipts and prices, addresses, phone or account identifiers, route numbers, odometers, dates, clocks or documents.
 
 Real-world sources have their own generation rules, ranges, formats, exclusions, geographic constraints, pricing conventions and selection effects. Unless those rules are known and modelled, G34 must not use \(1/9000\), \(1/1000\), or an assumed uniform distribution as the ambient-source null model.
 
